@@ -1,6 +1,142 @@
 {
-  "updated": "09.12.2026 · Erste Inhaltsübernahme",
+  "updated": "09.12.2026 · Session 3 vorbereitet",
   "sessions": [
+    {
+      "title": "Session 3 · Hufebene",
+      "text": "AKTUELL · Einstieg im laufenden Wal-Kampf. Danach frei wählbare Interaktionen und Schauplätze auf der Hufebene; keine verbindliche Reihenfolge.",
+      "scenes": [
+        {
+          "id": "s3-wal",
+          "title": "1 · Einstieg: laufender Wal-Kampf",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs."
+            },
+            {
+              "type": "character",
+              "text": "Aellyssra (Mauro) und Cranio Sakral (Res) befinden sich weiterhin in der Sphäre. Sie nehmen den Kampf ausserhalb wahr und können eingreifen, wenn sie es für richtig halten.\nAustritt: auf ein Feld innerhalb von 5 ft um den Träger der Sphäre. Danach kein Movement mehr; Action und Bonus Action bleiben verfügbar."
+            },
+            {
+              "type": "character",
+              "text": "Ti / Titianella (Laura) beobachtet den Kampf von ausserhalb und kann eingreifen, wann immer sie es für richtig hält."
+            },
+            {
+              "type": "narrative",
+              "text": "Grung-Gruppe (ursprünglich sechs):\n• Violetter Häuptling (Purple): Flüssigkeit/Matsch.\n• Goldene rechte Hand (Gold): bezaubert, spricht Grung.\n• Zwei rote Zwillinge (Red): essen.\n• Orangefarbener Bogenschütze: fürchtet Verbündete.\n• Blauer Bogenschütze: schreit laut."
+            },
+            {
+              "type": "loot",
+              "text": "Grung-Häuptling: 3 × Potion of Polymorph. Schwacher Zauber, der eine Kreatur für unbegrenzte Zeit in ein anderes Beast verwandeln kann (Aufhebung noch offen).\nWeiterer Grung-Loot: Individual Treasure – CR 0–4, ursprünglicher D&D 5e Dungeon Master’s Guide."
+            },
+            {
+              "type": "gm",
+              "text": "In der ersten Kampfrunde soll der Häuptling unbedingt einen Trank einsetzen und versuchen, einen Spielercharakter zu verwandeln. Da der Kampf bereits läuft: bisherigen Einsatzstand berücksichtigen. Zweck: Hinweis, dass auch der Wal vorübergehend in ein anderes Tier verwandelt werden könnte."
+            },
+            {
+              "type": "open",
+              "text": "Noch offen: tatsächlicher Stand der Kampfrunden und der Tränke; genaue Aufhebung der Verwandlung."
+            }
+          ]
+        },
+        {
+          "id": "s3-wal-rettung",
+          "title": "2 · Interaktion: der gestrandete Wal",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Falls die Gruppe mit dem Wal kommunizieren kann:"
+            },
+            {
+              "type": "dialogue",
+              "text": "Wal: «Ich denke, dass ich hier auf dieser Wiese noch etwa eine Woche überleben kann.»"
+            },
+            {
+              "type": "gm",
+              "text": "Die Gruppe hat ungefähr eine Woche Zeit, den Wal lebend ins Salzwasser zurückzubringen, falls sie ihn retten möchte."
+            },
+            {
+              "type": "open",
+              "text": "Belohnung ausarbeiten, falls der Wal lebend ins Salzwasser zurückgebracht wird. Bisherige eigene Ansätze: Herkunft aus einer anderen Existenzebene, besondere Macht/Kräfte oder eine Art Avatar."
+            }
+          ]
+        },
+        {
+          "id": "s3-centaur",
+          "title": "3 · Zentaurengrab / Kampfspuren",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Kampfspuren, kaputte Waffen und ein Zentaurengrab."
+            },
+            {
+              "type": "loot",
+              "text": "Zentauren-Charm; Net +1 bei 16+."
+            }
+          ]
+        },
+        {
+          "id": "s3-cyclops",
+          "title": "4 · Ziegenherde / schlafender Zyklop",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Er kann eingeschüchtert werden, aber auch wütend reagieren."
+            },
+            {
+              "type": "loot",
+              "text": "Keoghtom’s Ointment."
+            }
+          ]
+        },
+        {
+          "id": "s3-battle",
+          "title": "5 · Dämonen-/Teufelsschlachtfeld",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Spined Devils plündern das Schlachtfeld. Die Gruppe hat sich bereits unentdeckt angenähert und sich wegen der Spined Devils wieder zurückgezogen."
+            },
+            {
+              "type": "loot",
+              "text": "Alchemist’s Fire Flask; Soul Coin; Net +1.\nZufällige Magic Items aus den Tabellen A–D.\nSpell Scrolls: Mage Hand, Insidious Rhythm, Animal Messenger, Ashardalon’s Stride."
+            },
+            {
+              "type": "open",
+              "text": "Genaue Zuordnung der Würfe 10/15/20 und Loot-Details noch offen."
+            }
+          ]
+        },
+        {
+          "id": "s3-object",
+          "title": "6 · Mysteriöses Objekt",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Mögliche weitere Interaktion mit einem mysteriösen Objekt auf der Hufebene."
+            },
+            {
+              "type": "open",
+              "text": "Konkrete Interaktion noch offen."
+            }
+          ]
+        },
+        {
+          "id": "s3-seed",
+          "title": "7 · Optionale Begegnung: erste Spuren des Befalls",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Ein Pony oder Pferd könnte angetroffen werden, dessen Körper teilweise von einem fremdartigen, fleischlichen, virusartigen Gewächs überwuchert ist."
+            },
+            {
+              "type": "gm",
+              "text": "Noch keine grössere Gefahr. Erste mögliche Spur der langfristigen Weltentwicklung durch den fremdartigen Samen; die übergeordnete Weltidee bleibt getrennt."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Session 2 · Hufebene",
       "text": "Mögliche Begegnungen, keine festgelegte Reihenfolge. Nur die Annäherung ans Schlachtfeld und der unentdeckte Rückzug sind als bereits geschehen bestätigt.",
@@ -226,25 +362,33 @@
   "encounters": [
     {
       "title": "Wal und sechs Grung",
-      "text": "Siehe Session 2."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
     },
     {
       "title": "Zentaurengrab",
-      "text": "Siehe Session 2."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
     },
     {
       "title": "Schlafender Zyklop",
-      "text": "Siehe Session 2."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
     },
     {
       "title": "Dämonen-/Teufelsschlachtfeld",
-      "text": "Siehe Session 2."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
+    },
+    {
+      "title": "Erste Spuren des Befalls",
+      "text": "Optional: Pony oder Pferd mit fleischlichem Wachstum; noch keine grössere Gefahr. Siehe Session 3."
+    },
+    {
+      "title": "Mysteriöses Objekt",
+      "text": "Mögliche Interaktion auf der Hufebene; Details offen. Siehe Session 3."
     }
   ],
   "ideas": [
     {
       "title": "Fremder Samen",
-      "text": "Seit dem Ebenensturm liegt auf der grossen grünen Ebene ein Samen aus einer anderen Existenzebene. Es handelt sich um eine lebende, fleischliche Pflanzenform, die sich mit der Zeit ausbreitet."
+      "text": "Seit dem Ebenensturm liegt auf der grossen grünen Ebene ein Samen aus einer anderen Existenzebene. Es handelt sich um eine lebende, fleischliche Pflanzenform, die sich sehr langsam über die Kampagne ausbreitet und Pflanzen sowie Tiere virusartig befällt und überwuchert. Erste Spuren können früh angetroffen werden."
     },
     {
       "title": "Akt 1.2 · Gouverneur",
