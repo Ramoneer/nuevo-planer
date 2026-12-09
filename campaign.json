@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Name des Sees am Aglior: Rosstrunk bestätigt",
+  "updated": "09.12.2026 · Hufweide: jährliche Zusammenkunft der Zentaurenstämme und ihre Bedeutung ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2683,7 +2683,7 @@
     },
     {
       "title": "Hufweide",
-      "text": "Die Hufweide ist eine gewaltige, grüne und fruchtbare Ebene, die an die westliche Küste Nuevos grenzt. Saftige Weiden, Blumenwiesen, dichte Felder mit bis zu drei Meter hohen Gräsern, kleine Wäldchen und zahlreiche kleine Flüsse prägen die Landschaft. Der Aglior, der grösste Fluss des Kontinents Nuevo, sammelt sich im See Rosstrunk auf der Hufweide, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet.\n\nDie Hufweide wird von verschiedensten Arten der Equidae bewohnt. Vor allem Herden gefleckter Pferde ziehen über die Ebene. Pegasi und noch seltener Einhörner sind ebenfalls anzutreffen und gelten als Schützer und Bewacher dieser Lande. Die anderen Equidae sind ihnen von Natur aus freundlich gesinnt, wenn nicht sogar untergeordnet.\n\nNeutrale, halbwilde Zentauren ziehen in verschiedenen nomadischen Stämmen ohne feste Wohnsitze über die Ebene. Ihre kulturelle Gestaltung ist an amerikanische Ureinwohner angelehnt. Die Stämme sind einander nicht alle wohlgesinnt, halten jedoch in regelmässigen Abständen Zusammenkünfte ab, bei denen sie sich alle versammeln.\n\nDie Hufweide war zu Beginn der Kampagne der Treffpunkt der Spielercharaktere. Der Ebenensturm war hier am stärksten. Seither prägen verschiedene Intrusionen aus anderen Existenzebenen die Region.",
+      "text": "Die Hufweide ist eine gewaltige, grüne und fruchtbare Ebene, die an die westliche Küste Nuevos grenzt. Saftige Weiden, Blumenwiesen, dichte Felder mit bis zu drei Meter hohen Gräsern, kleine Wäldchen und zahlreiche kleine Flüsse prägen die Landschaft. Der Aglior, der grösste Fluss des Kontinents Nuevo, sammelt sich im See Rosstrunk auf der Hufweide, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet.\n\nDie Hufweide wird von verschiedensten Arten der Equidae bewohnt. Vor allem Herden gefleckter Pferde ziehen über die Ebene. Pegasi und noch seltener Einhörner sind ebenfalls anzutreffen und gelten als Schützer und Bewacher dieser Lande. Die anderen Equidae sind ihnen von Natur aus freundlich gesinnt, wenn nicht sogar untergeordnet.\n\nNeutrale, halbwilde Zentauren ziehen in verschiedenen nomadischen Stämmen ohne feste Wohnsitze über die Ebene. Ihre kulturelle Gestaltung ist an amerikanische Ureinwohner angelehnt. Die Stämme sind einander nicht alle wohlgesinnt, versammeln sich jedoch ungefähr einmal im Jahr zu einer grossen Zusammenkunft. Sie tauschen sich über die Geschehnisse in den verschiedenen Stämmen aus. Zwischen den Stämmen bestehen auch familiäre Beziehungen: Wer sich in ein Mitglied eines anderen Stammes verliebt, kann den eigenen Stamm verlassen und sich dem anderen anschliessen. Bei der Zusammenkunft kommen die getrennten Familien wieder zusammen; für kurze Zeit bilden die Stämme eine grosse Familie. Das Fest dient sowohl dem Zusammensein als auch dem gegenseitigen Warnen vor Stammesfremden oder anderen Wesen, die zu weit in die Hufweide und in die von den Stämmen beherrschten Weidegebiete eindringen.\n\nDie Hufweide war zu Beginn der Kampagne der Treffpunkt der Spielercharaktere. Der Ebenensturm war hier am stärksten. Seither prägen verschiedene Intrusionen aus anderen Existenzebenen die Region.",
       "location": "Nuevo"
     },
     {
@@ -2835,7 +2835,7 @@
     },
     {
       "title": "Hufweide – Zentaurenstämme",
-      "text": "Neutrale, halbwilde Zentauren ziehen in verschiedenen nomadischen Stämmen ohne feste Wohnsitze über die Ebene. Ihre kulturelle Gestaltung ist an amerikanische Ureinwohner angelehnt. Die Stämme sind einander nicht alle wohlgesinnt, halten jedoch in regelmässigen Abständen Zusammenkünfte ab, bei denen sie sich alle versammeln.",
+      "text": "Neutrale, halbwilde Zentauren ziehen in verschiedenen nomadischen Stämmen ohne feste Wohnsitze über die Ebene. Ihre kulturelle Gestaltung ist an amerikanische Ureinwohner angelehnt. Die Stämme sind einander nicht alle wohlgesinnt, versammeln sich jedoch ungefähr einmal im Jahr zu einer grossen Zusammenkunft. Sie tauschen sich über die Geschehnisse in den verschiedenen Stämmen aus. Zwischen den Stämmen bestehen auch familiäre Beziehungen: Wer sich in ein Mitglied eines anderen Stammes verliebt, kann den eigenen Stamm verlassen und sich dem anderen anschliessen. Bei der Zusammenkunft kommen die getrennten Familien wieder zusammen; für kurze Zeit bilden die Stämme eine grosse Familie. Das Fest dient sowohl dem Zusammensein als auch dem gegenseitigen Warnen vor Stammesfremden oder anderen Wesen, die zu weit in die Hufweide und in die von den Stämmen beherrschten Weidegebiete eindringen.",
       "location": "Hufweide",
       "category": "Geografie & Reisen"
     },
@@ -3253,7 +3253,7 @@
     {
       "title": "Hufweide – noch nicht definierte Details",
       "location": "Hufweide",
-      "text": "Anzahl der Zentaurenstämme sowie Ort und Rhythmus ihrer Zusammenkünfte sind bisher nicht festgelegt. Keine Zahlen oder Orte erfinden."
+      "text": "Die Anzahl der Zentaurenstämme ist bewusst noch nicht festgelegt. Die grosse Zusammenkunft findet ungefähr einmal pro Jahr statt. Ihr genauer Ort bleibt offen."
     },
     {
       "title": "Reiseregeln – Gelände",
