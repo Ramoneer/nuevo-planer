@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Königsfamilie Karmin und königlicher Rat ergänzt",
+  "updated": "09.12.2026 · Amethyst-Orden ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2570,7 +2570,7 @@
     },
     {
       "title": "Valdemar Kupfinger",
-      "text": "Hüter der Gerechtigkeit; Oberhaupt des Ordens. Rang III im königlichen Rat.",
+      "text": "Hüter der Gerechtigkeit; Oberhaupt des Amethyst-Ordens. Rang III im königlichen Rat.",
       "location": "Karmanisches Reich"
     },
     {
@@ -2610,7 +2610,7 @@
     },
     {
       "title": "Karmanisches Reich",
-      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nKönigsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur."
+      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nKönigsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Amethyst-Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.\n\nDer Amethyst-Orden, benannt nach dem violetten Edelstein, ist der Hüter des Rechts im Karmanischen Reich. Sein Oberhaupt ist Valdemar Kupfinger, Hüter der Gerechtigkeit.\n\nGerechtigkeit ist stark\nEin hungernder Dieb, der aus Not jemandem etwas stiehlt, begeht dennoch eine Straftat und wird gleich behandelt wie jemand, der sich nicht in einer Notlage befindet.\n\nGerechtigkeit ist blind\nRitter des Amethyst-Ordens haben kein Recht, sich durch ihre Handlungen unnötig zu bereichern. Das Durchsetzen der Gerechtigkeit ist Reichtum genug. Dennoch werden fortgeschrittene Mitglieder reichlich entlohnt, wohnen fürstlich und verfügen über die beste im Karmanischen Reich verfügbare Ausrüstung.\n\nGerechtigkeit ist demütig\nNiemand ausser dem Königshaus ist von der gerechten Hand des Amethyst-Ordens ausgenommen."
     }
   ],
   "lore": [
@@ -2697,7 +2697,13 @@
     },
     {
       "title": "Karmanisches Reich – Königsfamilie und Rat",
-      "text": "Königsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.",
+      "text": "Königsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Amethyst-Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.",
+      "category": "Völker & Reiche",
+      "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Der Amethyst-Orden",
+      "text": "Der Amethyst-Orden, benannt nach dem violetten Edelstein, ist der Hüter des Rechts im Karmanischen Reich. Sein Oberhaupt ist Valdemar Kupfinger, Hüter der Gerechtigkeit.\n\nGerechtigkeit ist stark\nEin hungernder Dieb, der aus Not jemandem etwas stiehlt, begeht dennoch eine Straftat und wird gleich behandelt wie jemand, der sich nicht in einer Notlage befindet.\n\nGerechtigkeit ist blind\nRitter des Amethyst-Ordens haben kein Recht, sich durch ihre Handlungen unnötig zu bereichern. Das Durchsetzen der Gerechtigkeit ist Reichtum genug. Dennoch werden fortgeschrittene Mitglieder reichlich entlohnt, wohnen fürstlich und verfügen über die beste im Karmanischen Reich verfügbare Ausrüstung.\n\nGerechtigkeit ist demütig\nNiemand ausser dem Königshaus ist von der gerechten Hand des Amethyst-Ordens ausgenommen.",
       "category": "Völker & Reiche",
       "location": "Karmanisches Reich"
     }
