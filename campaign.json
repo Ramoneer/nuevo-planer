@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Vulkan bei Tiefengraben: Der schnarchende Schlund",
+  "updated": "09.12.2026 · Hex-Reiseregeln und situative Reisezeit bestätigt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2823,7 +2823,7 @@
     },
     {
       "title": "Hufweide – Landschaft und Reise",
-      "text": "Die Hufweide ist eine gewaltige, grüne und fruchtbare Ebene, die an die westliche Küste Nuevos grenzt. Saftige Weiden, Blumenwiesen, dichte Felder mit bis zu drei Meter hohen Gräsern, kleine Wäldchen und zahlreiche kleine Flüsse prägen die Landschaft. Der Aglior, der grösste Fluss des Kontinents Nuevo, sammelt sich im See Rosstrunk auf der Hufweide, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet.\n\nDie aktuelle Weltkarte ist Nuevo, Version 13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt.",
+      "text": "Die Hufweide ist eine gewaltige, grüne und fruchtbare Ebene, die an die westliche Küste Nuevos grenzt. Saftige Weiden, Blumenwiesen, dichte Felder mit bis zu drei Meter hohen Gräsern, kleine Wäldchen und zahlreiche kleine Flüsse prägen die Landschaft. Der Aglior, der grösste Fluss des Kontinents Nuevo, sammelt sich im See Rosstrunk auf der Hufweide, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet.\n\nDie aktuelle Weltkarte ist Nuevo, Version 13, mit und ohne Reise-Hexraster. Bei unbeschwertem Reisen zu Fuss entspricht ein Hexagon ungefähr einem Reisetag. Erschwerte Reisebedingungen können die Reisezeit grundsätzlich verdoppeln oder verdreifachen. Der Spielleiter entscheidet situativ anhand der aktuellen Gegebenheiten über die tatsächliche Reisezeit; es gibt keine festen Modifikatoren pro Geländeart.",
       "location": "Hufweide",
       "category": "Geografie & Reisen"
     },
@@ -2922,7 +2922,7 @@
     {
       "title": "Weltkarte Nuevo · Version 13",
       "category": "Geografie & Reisen",
-      "text": "Aktuelle bekannte Kartenversion: Nuevo V13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt. Die offenen Inkarnate-Anpassungen für das Karmanische Reich bleiben separat unter Offene Punkte."
+      "text": "Aktuelle bekannte Kartenversion: Nuevo V13, mit und ohne Reise-Hexraster. Bei unbeschwertem Reisen zu Fuss entspricht ein Hexagon ungefähr einem Reisetag. Erschwerte Reisebedingungen können die Reisezeit grundsätzlich verdoppeln oder verdreifachen. Der Spielleiter entscheidet situativ anhand der aktuellen Gegebenheiten über die tatsächliche Reisezeit; es gibt keine festen Modifikatoren pro Geländeart. Die offenen Inkarnate-Anpassungen für das Karmanische Reich bleiben separat unter Offene Punkte."
     },
     {
       "title": "Potion of Polymorph – Homebrew",
@@ -3249,10 +3249,6 @@
       "title": "Hufweide – noch nicht definierte Details",
       "location": "Hufweide",
       "text": "Die Anzahl der Zentaurenstämme ist bewusst noch nicht festgelegt. Die grosse Zusammenkunft findet ungefähr einmal pro Jahr an wechselnden Orten statt (vorläufige Festlegung). Konkrete Versammlungsorte sind nicht definiert."
-    },
-    {
-      "title": "Reiseregeln – Gelände",
-      "text": "Ein Hexagon entspricht ungefähr einem Tag Fussreise; genaue Auswirkungen von Wald und anderem erschwertem Gelände noch nicht festgelegt."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
