@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Lore zum Karmanischen Reich ergänzt",
+  "updated": "09.12.2026 · Königsfamilie Karmin und königlicher Rat ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2547,7 +2547,38 @@
       ]
     }
   ],
-  "npcs": [],
+  "npcs": [
+    {
+      "title": "König Holber Karmin",
+      "text": "König des Karmanischen Reiches.",
+      "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Königin Lissarella",
+      "text": "Königin des Karmanischen Reiches.",
+      "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Prinz Germhar",
+      "text": "Bruder des Königs; Reichtumsverwalter. Rang I im königlichen Rat.",
+      "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Kassra Lenzer",
+      "text": "Meisterin der Arkanjagd. Anti-magischer Verbund, Hexenjäger und Inquisitoren. Rang II im königlichen Rat.",
+      "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Valdemar Kupfinger",
+      "text": "Hüter der Gerechtigkeit; Oberhaupt des Ordens. Rang III im königlichen Rat.",
+      "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Erika Falbert",
+      "text": "Baumeisterin; Bergbau und Infrastruktur. Rang IV im königlichen Rat.",
+      "location": "Karmanisches Reich"
+    }
+  ],
   "places": [
     {
       "title": "Nuevo",
@@ -2579,7 +2610,7 @@
     },
     {
       "title": "Karmanisches Reich",
-      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier."
+      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nKönigsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur."
     }
   ],
   "lore": [
@@ -2661,6 +2692,12 @@
     {
       "title": "Das Karmanische Reich",
       "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.",
+      "category": "Völker & Reiche",
+      "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Karmanisches Reich – Königsfamilie und Rat",
+      "text": "Königsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.",
       "category": "Völker & Reiche",
       "location": "Karmanisches Reich"
     }
