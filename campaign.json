@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Bedarfsorientierte Weltenplanung und aktuelle regionale Schwerpunkte",
+  "updated": "09.12.2026 · Sternenfall, nordöstliches Tor und Novelia präzisiert",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2679,7 +2679,7 @@
   "places": [
     {
       "title": "Nuevo",
-      "text": "Nuevo ist ein Kontinent auf einer fernen, riesigen Welt. Verschiedene kleinere Völker bewohnen diese wilden, gefährlichen und fantastischen Lande. Auf Nuevo kam die aus Erda geflohene Weltenstadt vor 800 Jahren an; sie wird Sternenfall genannt."
+      "text": "Nuevo ist der Kontinent, auf dem die Kampagne spielt, auf einer fernen, riesigen Welt in einer anderen Existenzebene als Erda. Verschiedene kleinere Völker bewohnen diese wilden, gefährlichen und fantastischen Lande. Vor 800 Jahren landeten die aus Erda geflohenen Erdanier mit ihrer Weltenstadt auf Nuevo. Die Stadt und das Ereignis werden Sternenfall genannt."
     },
     {
       "title": "Hufweide",
@@ -2778,7 +2778,17 @@
     {
       "title": "Novelia",
       "location": "Nuevo",
-      "text": "Stadt, die voraussichtlich in absehbarer Zeit für die Kampagne relevant wird. Genauere Lage, regionale Zugehörigkeit und weitere Angaben noch nicht erfasst."
+      "text": "Novelia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novelia. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Novelia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen."
+    },
+    {
+      "title": "Sternenfall",
+      "location": "Nuevo",
+      "text": "Weltenstadt und ehemalige Metropole der erdanischen Zivilisation, mit der die Erdanier vor 800 Jahren aus Erda flohen und auf Nuevo landeten. Sternenfall bezeichnet sowohl die Stadt als auch das Ereignis. Nicht identisch mit der später gegründeten Stadt Novelia."
+    },
+    {
+      "title": "Nordöstliches Tor",
+      "location": "Nuevo",
+      "text": "Nordöstlich der Weltenstadt Sternenfall gelegen. Beim Durchbruch der Ebenenbarriere während der Flucht aus Erda geöffnet; die Barriere ist dort vollständig zerbrochen. Das Böse strömt hindurch in den nordöstlichen Bereich oberhalb von Nuevo."
     }
   ],
   "lore": [
@@ -2792,11 +2802,11 @@
     },
     {
       "title": "Erda – Krieg, Untergang und Flucht",
-      "text": "Der gewaltige Reichtum und das Wissen der Zivilisation zogen böse Mächte an. Über viele Jahrtausende kämpfte die Bevölkerung Erdas gegen eine Übermacht dunkler Mächte, die zunehmend die Oberhand gewann.\n\nDie Weisesten und Mächtigsten planten deshalb die Flucht von Erda. So viele Teile der Bevölkerung wie möglich versammelten sich in der gewaltigen Metropole, dem Herzen ihrer Zivilisation.\n\nWährend der finalen Schlacht wurde die Stadt durch ein magisches Ritual aus der Realität ihrer Ebene entankert und durch Zeit und Raum geschleudert. Das Ritual konnte in den letzten Stunden nicht vollständig fehlerfrei durchgeführt werden."
+      "text": "Der gewaltige Reichtum und das Wissen der Zivilisation zogen böse Mächte an. Über viele Jahrtausende kämpfte die Bevölkerung Erdas gegen eine Übermacht dunkler Mächte, die zunehmend die Oberhand gewann.\n\nDie Weisesten und Mächtigsten planten deshalb die Flucht von Erda. So viele Teile der Bevölkerung wie möglich versammelten sich in der gewaltigen Metropole, dem Herzen ihrer Zivilisation.\n\nWährend der finalen Schlacht wurde die Stadt durch ein magisches Ritual aus der Realität ihrer Ebene entankert und durch Zeit und Raum geschleudert. Das Ritual konnte in den letzten Stunden nicht vollständig fehlerfrei durchgeführt werden.\n\nDie Erdanier flohen mit dieser Weltenstadt aus der Existenzebene Erda. Durch das missglückte Fluchtritual durchbrachen sie die bereits schwache Barriere der anderen Existenzebene, auf der Nuevo liegt."
     },
     {
       "title": "Nuevo – Kontinent und Ureinwohner",
-      "text": "Nuevo ist ein Kontinent auf einer fernen, riesigen Welt. Verschiedene kleinere Völker bewohnen diese noch wilden, gefährlichen, aber auch wunderschönen und fantastischen Lande."
+      "text": "Nuevo ist der Kontinent, auf dem die Kampagne spielt, auf einer fernen, riesigen Welt in einer anderen Existenzebene als Erda. Verschiedene kleinere Völker bewohnen diese noch wilden, gefährlichen, aber auch wunderschönen und fantastischen Lande."
     },
     {
       "title": "Ebenenbarrieren, Intrusionen und Machtorte",
@@ -2804,11 +2814,11 @@
     },
     {
       "title": "Sternenfall – Ankunft der Weltenstadt",
-      "text": "Vor 800 Jahren wurde die Ebenenbarriere im Nordosten Nuevos durch die aus Erda geflohene Weltenstadt regelrecht durchbrochen. Die Stadt krachte in die neue Ebene und kam am Fusse eines gewaltigen Berges zum Stillstand. Die Ureinwohner nannten die Weltenstadt Sternenfall.\n\nDas Ritual, welches die Flucht aus Erda ermöglicht hatte, schwächte die Ebenenbarrieren in diesem Teil der neuen Welt erheblich."
+      "text": "Vor 800 Jahren flohen die Erdanier mit ihrer Weltenstadt durch ein missglücktes Ritual aus der Existenzebene Erda. Dabei durchbrachen sie die bereits schwache Ebenenbarriere der anderen Existenzebene, auf der Nuevo liegt. Die Stadt krachte in die neue Ebene und kam auf Nuevo am Fusse eines gewaltigen Berges zum Stillstand. Die Ureinwohner nannten die Weltenstadt Sternenfall; auch das Ereignis trägt diesen Namen.\n\nBeim Durchbruch öffnete sich das nordöstliche Tor. Dort ist die Ebenenbarriere vollständig zerbrochen."
     },
     {
       "title": "Das nordöstliche Tor und der Verteidigungskrieg",
-      "text": "Nordöstlich der Weltenstadt öffnete sich nach ihrer Ankunft ein Tor, aus welchem fortlaufend die Mächte des Bösen strömten.\n\nZusätzlich verhielten sich die Regeln der Magie auf der neuen Existenzebene anders als auf Erda. Die Neuankömmlinge mussten deshalb den grössten Teil ihrer Ressourcen in die Verteidigung der Weltenstadt investieren.\n\n500 Jahre bekämpften sie die dunklen Mächte, bis sich die Situation stabilisierte. Die Invasion aus dem Nordosten dauert weiterhin an."
+      "text": "Beim Durchbruch der Ebenenbarriere durch die aus Erda fliehende Weltenstadt öffnete sich nordöstlich der Weltenstadt das nordöstliche Tor. Die Barriere ist dort vollständig zerbrochen; durch das Tor strömen weiterhin die Mächte des Bösen in den nordöstlichen Bereich oberhalb von Nuevo.\n\nZusätzlich verhielten sich die Regeln der Magie auf der neuen Existenzebene anders als auf Erda. Die Neuankömmlinge mussten deshalb den grössten Teil ihrer Ressourcen in die Verteidigung der Weltenstadt investieren.\n\n500 Jahre bekämpften sie die dunklen Mächte, bis sich die Situation stabilisierte. Die Invasion aus dem Nordosten dauert weiterhin an."
     },
     {
       "title": "Die Ausbreitung der Neuankömmlinge",
@@ -2824,7 +2834,7 @@
     },
     {
       "title": "Historische Zeitlinie",
-      "text": "Vor dem Sternenfall: Erda erreicht den magisch-technischen Zenit; jahrtausendelanger Krieg gegen dunkle Mächte; Vorbereitung der Flucht.\n\nVor 800 Jahren: Flucht der Weltenstadt, Ankunft auf Nuevo und Öffnung des nordöstlichen Tors.\n\nVor 800 bis 300 Jahren: 500 Jahre Verteidigung der Weltenstadt.\n\nVor rund 300 Jahren: Stabilisierung der Situation und Beginn der Ausbreitung der Neuankömmlinge.\n\nGegenwart: Die Invasion aus dem Nordosten dauert an.\n\nDie Angabe von rund 300 Jahren ergibt sich rechnerisch aus den festgelegten 800 und 500 Jahren."
+      "text": "Vor dem Sternenfall: Erda erreicht den magisch-technischen Zenit; jahrtausendelanger Krieg gegen dunkle Mächte; Vorbereitung der Flucht.\n\nVor 800 Jahren: Missglücktes Fluchtritual der Erdanier aus Erda, Durchbruch der Ebenenbarriere und Öffnung des nordöstlichen Tors; Landung der Weltenstadt auf Nuevo. Stadt und Ereignis heissen Sternenfall.\n\nVor 800 bis 300 Jahren: 500 Jahre Verteidigung der Weltenstadt.\n\nVor rund 300 Jahren: Stabilisierung der Situation und Beginn der Ausbreitung der Neuankömmlinge; erdanische Entdecker gründen Novelia am westlichen Ende von Nuevo.\n\nGegenwart: Die Invasion aus dem Nordosten dauert an.\n\nDie Angabe von rund 300 Jahren ergibt sich rechnerisch aus den festgelegten 800 und 500 Jahren."
     },
     {
       "title": "Hufweide – Landschaft und Reise",
@@ -2937,6 +2947,12 @@
       "sceneIds": [
         "s3-wal"
       ]
+    },
+    {
+      "title": "Novelia – Gründung und Entwicklung",
+      "text": "Novelia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novelia. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Novelia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.",
+      "location": "Novelia",
+      "category": "Geografie & Reisen"
     }
   ],
   "encounters": [
