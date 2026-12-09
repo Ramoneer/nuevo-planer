@@ -1,9 +1,9 @@
 {
-  "updated": "09.12.2026 · Session 3: Kampfstand der Grung aktualisiert",
+  "updated": "09.12.2026 · Session 3 vorbereitet – noch nicht begonnen",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
-      "text": "AKTUELL · Einstieg im laufenden Wal-Kampf. Danach freies Spiel; optionale Begegnungen stehen im Sandbox-Schnellzugriff zur Verfügung, ohne feste Reihenfolge.",
+      "text": "VORBEREITET · Session 3 hat noch nicht begonnen. Geplanter Einstieg: Fortsetzung des in Session 2 begonnenen Wal-Kampfes. Danach freies Spiel; optionale Begegnungen stehen im Sandbox-Schnellzugriff zur Verfügung, ohne feste Reihenfolge.",
       "scenes": [
         {
           "id": "s3-wal",
@@ -53,7 +53,8 @@
         }
       ],
       "act": "I",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "status": "preparing"
     },
     {
       "title": "Session 2 · Hufweide",
@@ -2958,7 +2959,7 @@
   "encounters": [
     {
       "title": "Wal und sechs Grung",
-      "text": "Laufender Kampf beim gestrandeten Wal und mögliche Rettung.",
+      "text": "In Session 2 begonnener, noch nicht abgeschlossener Kampf beim gestrandeten Wal. Fortsetzung für Session 3 vorbereitet; Session 3 hat noch nicht begonnen.",
       "links": [
         {
           "label": "Grung – Monstersuche (Legacy auswählen)",
@@ -2991,7 +2992,7 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs.\n\nAktueller Kampfstand zu Beginn von Session 3:\n• Violetter Grung-Anführer – lebt.\n• Ein roter Grung – lebt und schützt den Anführer.\n• Orangefarbener Grung (Bogenschütze) – lebt.\n\nDer Kampf nähert sich stark dem Ende; die Grung sind bereits sehr niedergeschlagen."
+              "text": "Der in Session 2 begonnene Kampf gegen die Grung beim lebenden Wal ist noch nicht abgeschlossen und wird zu Beginn von Session 3 fortgesetzt. Schauplatz: kleiner Bach nördlich des Unterschlupfs.\n\nBestätigter Kampfstand am Ende von Session 2 (Ausgangslage für Session 3):\n• Violetter Grung-Anführer – lebt.\n• Ein roter Grung – lebt und schützt den Anführer.\n• Orangefarbener Grung (Bogenschütze) – lebt.\n\nDer Kampf nähert sich stark dem Ende; die Grung sind bereits sehr niedergeschlagen."
             },
             {
               "type": "character",
