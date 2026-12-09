@@ -1,11 +1,276 @@
 {
-  "updated": "2026-12-09",
-  "sessions": [],
-  "characters": [],
+  "updated": "09.12.2026 · Erste Inhaltsübernahme",
+  "sessions": [
+    {
+      "title": "Session 2 · Hufebene",
+      "text": "Mögliche Begegnungen, keine festgelegte Reihenfolge. Nur die Annäherung ans Schlachtfeld und der unentdeckte Rückzug sind als bereits geschehen bestätigt.",
+      "scenes": [
+        {
+          "id": "s2-start",
+          "title": "Ausgangslage",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Die Gruppe hat sich kurz an das Schlachtfeld der Dämonen und Teufel herangepirscht. Wegen der Spined Devils zog sie sich unentdeckt zurück."
+            }
+          ]
+        },
+        {
+          "id": "s2-wal",
+          "title": "Der gestrandete Wal und die Grung",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "In einem Bach nördlich des Unterschlupfs liegt ein lebender Wal. Sechs Grung untersuchen bzw. stören ihn.\nVioletter Anführer: Purple; Flüssigkeit/Matsch.\nGoldene rechte Hand: Gold; bezaubert, spricht Grung.\nZwei rote Zwillinge: Red; essen.\nOrangefarbener Bogenschütze: Orange; fürchtet Verbündete.\nBlauer Bogenschütze: Blue; schreit laut."
+            },
+            {
+              "type": "dialogue",
+              "text": "Wal: «Ich denke, dass ich hier auf dieser Wiese noch etwa eine Woche überleben kann.» Der Wal muss ins Salzwasser zurückgebracht werden."
+            },
+            {
+              "type": "gm",
+              "text": "SL: Der Anführer besitzt drei schwache Potions of Polymorph. In Runde 1 einen Spieler verwandeln – Hinweis auf eine mögliche Rettung des Wals. Die Verwandlung in ein Beast ist nach bisheriger Planung unbegrenzt möglich."
+            },
+            {
+              "type": "character",
+              "text": "Aellyssra und Cranio Sakral befinden sich in der Sphäre. Sie nehmen die Umgebung wahr und können eingreifen. Austritt innerhalb von 5 ft um den Träger; danach keine Bewegung, aber Action und Bonus Action. Ti beobachtet und kann jederzeit eingreifen."
+            },
+            {
+              "type": "loot",
+              "text": "Loot: Individual Treasure CR 0–4 aus dem ursprünglichen D&D-5e-DMG."
+            },
+            {
+              "type": "open",
+              "text": "Offen: Dauer/Aufhebung des Polymorph-Effekts; Belohnung für die Rettung des Wals."
+            }
+          ]
+        },
+        {
+          "id": "s2-centaur",
+          "title": "Zentaurengrab",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Kampfspuren, kaputte Waffen und ein Zentaurengrab."
+            },
+            {
+              "type": "loot",
+              "text": "Funde: Zentauren-Charm, Net +1 (16+)."
+            }
+          ]
+        },
+        {
+          "id": "s2-cyclops",
+          "title": "Schlafender Zyklop",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Mögliche Reaktionen: Unsicherheit, Einschüchterung oder Wut."
+            },
+            {
+              "type": "loot",
+              "text": "Fund: Keoghtom's Ointment."
+            }
+          ]
+        },
+        {
+          "id": "s2-battle",
+          "title": "Dämonen-/Teufelsschlachtfeld",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Schlachtfeld mit Spined Devils. Gruppe bereits unentdeckt zurückgewichen."
+            },
+            {
+              "type": "open",
+              "text": "Loot-Details und Würfe 10/15/20 noch klären; Objekt-Interaktion offen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Session 1 · Konvergenzsturm",
+      "text": "Rekonstruierte Szenenübersicht; vollständiges Originalskript und Pocket-Bard-Cues fehlen noch.",
+      "scenes": [
+        {
+          "id": "s1-travel",
+          "title": "Reise und Unterschlupf",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Die Gruppe reist seit Tagen durch die hohen Wiesen der Hufebene. Ein Wetter- und Lichtsturm zieht auf. Zuflucht unter einem Steinvorsprung / in einer Höhle."
+            }
+          ]
+        },
+        {
+          "id": "s1-survival",
+          "title": "Survival-Ereignisse",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Sieben notierte Ereignisse:\nBlitz und Höhle\nFische / Walregen\nVier Zentauren\nSonnenstrahl\nInsektenklumpen\nErdbeben / Riese\nPegasus\nPferde sammeln sich um ein geflügeltes weisses Pferd."
+            }
+          ]
+        },
+        {
+          "id": "s1-storm",
+          "title": "Konvergenzsturm und schwarzes Objekt",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Der Konvergenzsturm zeigt u. a. einen Drachen, einen Dämonen-/Teufelstorkampf und ein gigantisches Auge oder einen Feuerblitztornado. Ein schwarzes obsidian- bzw. vulkanglasartiges Ei / ein Stein mit silbernen Elementen tritt in den Fokus. Ein Portal oder Transportereignis folgt."
+            }
+          ]
+        },
+        {
+          "id": "s1-night",
+          "title": "Nachtmahr und nächster Morgen",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Nachtmahr-Kampf, Aufenthalt «im Objekt», anschliessend der nächste Morgen."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "title": "Mathilda Esther",
+      "text": "Tili"
+    },
+    {
+      "title": "Aellyssra",
+      "text": ""
+    },
+    {
+      "title": "Gizmo",
+      "text": ""
+    },
+    {
+      "title": "Titianella",
+      "text": "Ti"
+    },
+    {
+      "title": "Sun Wuko",
+      "text": "Sunny"
+    },
+    {
+      "title": "Rodrik Häberle",
+      "text": ""
+    },
+    {
+      "title": "Al Lalaria Nilo",
+      "text": ""
+    },
+    {
+      "title": "Cranio Sakral",
+      "text": ""
+    },
+    {
+      "title": "Pablo der Vogelmann",
+      "text": ""
+    }
+  ],
   "npcs": [],
-  "places": [],
-  "lore": [],
-  "encounters": [],
-  "ideas": [],
-  "open": []
+  "places": [
+    {
+      "title": "Nuevo",
+      "text": "Kampagnenwelt und Ort des Sternenfalls."
+    },
+    {
+      "title": "Hufebene / Hufweide",
+      "text": "Aktuelle Reise- und Begegnungsregion."
+    },
+    {
+      "title": "Unterschlupf / Höhle",
+      "text": "Schutzort aus Session 1; Bezugspunkt für den Bach mit dem Wal."
+    },
+    {
+      "title": "Schlachtfeld",
+      "text": "Auseinandersetzung zwischen Dämonen und Teufeln."
+    },
+    {
+      "title": "Zentaurengrab",
+      "text": "Möglicher Erkundungsort auf der Hufebene."
+    },
+    {
+      "title": "Ziegenherde",
+      "text": "Mögliche Begegnung mit einem schlafenden Zyklopen."
+    }
+  ],
+  "lore": [
+    {
+      "title": "Existenzebenen",
+      "text": "Existenzebenen sind durch Barrieren getrennt. Portale verbinden sie; an bestimmten Machtorten sind die Grenzen schwächer."
+    },
+    {
+      "title": "Erda und Sternenfall",
+      "text": "Erda erreichte einen magisch-technologischen Zenit und ging durch dunkle Mächte unter. Eine entankerte Weltenstadt erreichte Nuevo vor ungefähr 800 Jahren als Sternenfall."
+    },
+    {
+      "title": "Konflikt und nordöstliches Tor",
+      "text": "Auf den Sternenfall folgten 500 Jahre Verteidigung. Ein nordöstliches Tor und eine Invasion gehören zur Weltgeschichte."
+    },
+    {
+      "title": "Magie und Götter",
+      "text": "Magische Regeln können sich zwischen Ebenen unterscheiden. Götter stehen mit Glauben und Macht in Verbindung."
+    },
+    {
+      "title": "Hufebene",
+      "text": "Das Karten-Hexraster entspricht ungefähr einem Tag Fussreise; schwieriges Gelände verlängert die Reisezeit."
+    }
+  ],
+  "encounters": [
+    {
+      "title": "Wal und sechs Grung",
+      "text": "Siehe Session 2."
+    },
+    {
+      "title": "Zentaurengrab",
+      "text": "Siehe Session 2."
+    },
+    {
+      "title": "Schlafender Zyklop",
+      "text": "Siehe Session 2."
+    },
+    {
+      "title": "Dämonen-/Teufelsschlachtfeld",
+      "text": "Siehe Session 2."
+    }
+  ],
+  "ideas": [
+    {
+      "title": "Fremder Samen",
+      "text": "Seit dem Ebenensturm liegt auf der grossen grünen Ebene ein Samen aus einer anderen Existenzebene. Es handelt sich um eine lebende, fleischliche Pflanzenform, die sich mit der Zeit ausbreitet."
+    },
+    {
+      "title": "Akt 1.2 · Gouverneur",
+      "text": "Pferde wurden von Grung oder einem anderen Low-Level-Gegner entführt. Darunter ein sprechender schwarzer Hengst. Gouverneur trägt ein verzaubertes Amulett, das Intelligenz und Charisma erhöht und ihm erlaubt, mit allen Arten von Kreaturen zu sprechen. Als Idee, nicht als bestätigter Spielverlauf."
+    }
+  ],
+  "open": [
+    {
+      "title": "Polymorph",
+      "text": "Dauer und Aufhebung festlegen."
+    },
+    {
+      "title": "Wal",
+      "text": "Belohnung für die Rettung klären."
+    },
+    {
+      "title": "Schlachtfeld",
+      "text": "Loot-Details, Würfe 10/15/20 und Objekt-Interaktion klären."
+    },
+    {
+      "title": "Session 1",
+      "text": "Vollständiges Originalskript inklusive Pocket Bard übernehmen."
+    },
+    {
+      "title": "Charaktere",
+      "text": "Klassen, Spezies und weitere Charakterwerte fehlen in verfügbarer Referenz."
+    }
+  ]
 }
