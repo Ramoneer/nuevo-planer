@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Homebrew-Regelstandard ergänzt",
+  "updated": "09.12.2026 · Titianella, Sunwuko, Rodrik und Tilly importiert",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -344,8 +344,226 @@
   ],
   "characters": [
     {
-      "title": "Mathilda Esther",
-      "text": "Tili"
+      "title": "Matilda (Tilly) Aster",
+      "text": "Lightfoot Halfling · Rogue 2 · Charlatan",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "15"
+          ],
+          [
+            "Max. HP",
+            "14"
+          ],
+          [
+            "Initiative",
+            "+4"
+          ],
+          [
+            "Passive Perception",
+            "8"
+          ],
+          [
+            "Passive Insight",
+            "10"
+          ],
+          [
+            "Passive Investigation",
+            "12"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "25 ft."
+          ],
+          [
+            "Hit Dice",
+            "2d8"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "12",
+            "+1"
+          ],
+          [
+            "DEX",
+            "18",
+            "+4"
+          ],
+          [
+            "CON",
+            "14",
+            "+2"
+          ],
+          [
+            "INT",
+            "15",
+            "+2"
+          ],
+          [
+            "WIS",
+            "7",
+            "−2"
+          ],
+          [
+            "CHA",
+            "16",
+            "+3"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR +1 · DEX +6 (P) · CON +2 · INT +4 (P) · WIS −2 · CHA +3"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Acrobatics +6 · Insight +0 · Persuasion +5 · Sleight of Hand +6 · Stealth +6"
+              ],
+              [
+                "Expertise",
+                "Deception +7. Zweite Expertise-Auswahl nicht ersichtlich."
+              ],
+              [
+                "Weitere Skills",
+                "Animal Handling −2 · Arcana +2 · Athletics +1 · History +2 · Intimidation +3 · Investigation +2 · Medicine −2 · Nature +2 · Perception −2 · Performance +3 · Religion +2 · Survival −2"
+              ],
+              [
+                "Armor / Weapons",
+                "Light Armor · Hand Crossbow, Longsword, Rapier, Shortsword, Simple Weapons"
+              ],
+              [
+                "Tools",
+                "Disguise Kit · Forgery Kit · Thieves’ Tools"
+              ],
+              [
+                "Sprachen",
+                "Common · Halfling · Thieves’ Cant"
+              ],
+              [
+                "Defenses",
+                "Advantage auf Saves gegen Frightened."
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Expertise · PHB 96",
+                "Doppelter Proficiency Bonus bei zwei gewählten Proficiencies; im Export nur Deception eindeutig markiert."
+              ],
+              [
+                "Sneak Attack · PHB 96",
+                "1d6 einmal pro Zug bei Treffer mit Finesse- oder Ranged-Waffe und Advantage, alternativ bei nicht incapacitated anderem Gegner des Ziels innerhalb 5 ft. und ohne Disadvantage."
+              ],
+              [
+                "Cunning Action · PHB 96",
+                "Dash, Disengage oder Hide als Bonus Action."
+              ],
+              [
+                "Thieves’ Cant · PHB 96",
+                "Geheimsprache; verdeckte Nachrichten benötigen viermal so lange wie normale Mitteilung."
+              ],
+              [
+                "Lucky · BR 28",
+                "Bei natürlicher 1 auf d20 Attack Roll, Ability Check oder Save erneut würfeln, neues Ergebnis verwenden."
+              ],
+              [
+                "Brave · BR 28",
+                "Advantage gegen Frightened."
+              ],
+              [
+                "Halfling Nimbleness · BR 28",
+                "Durch Felder grösserer Kreaturen bewegen."
+              ],
+              [
+                "Naturally Stealthy · BR 28",
+                "Hide auch möglich, wenn nur durch eine mindestens eine Grössenkategorie grössere Kreatur verdeckt."
+              ],
+              [
+                "Daggers",
+                "+6 · 1d4+4 Piercing · 20/60 ft."
+              ],
+              [
+                "Shortsword",
+                "+6 · 1d6+4 Piercing"
+              ],
+              [
+                "Unarmed Strike",
+                "+3 · 2 Bludgeoning"
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & Persönlichkeit",
+            "rows": [
+              [
+                "Background",
+                "Charlatan · Small. Ausrichtung und weitere Biografie nicht eingetragen."
+              ],
+              [
+                "Personality",
+                "Steckt Wertgegenstände ein, trägt mehrere heilige Symbole und ruft unterschiedliche Gottheiten an (zweiter Satz im Export unvollständig)."
+              ],
+              [
+                "Ideal",
+                "Unabhängigkeit und Selbstbestimmung (Chaotic)."
+              ],
+              [
+                "Flaw",
+                "Gier; geht Risiken ein, wenn Geld im Spiel ist."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "Leather, 2 Daggers, Shortbow, Shortsword, 20 Arrows, Backpack, Fine Clothes, Disguise Kit, Thieves’ Tools, 1'000 Ball Bearings, Bell, 5 Candles, Crowbar, Hammer, Hooded Lantern, 2 Oil Flasks, 10 Pitons, 4 Rations, 50 ft. Hempen Rope, Tinderbox, Waterskin, 10 String."
+              ],
+              [
+                "Geld",
+                "15 GP"
+              ],
+              [
+                "Traglast",
+                "72.5 lb. getragen; Grenzwerte 0 lb. im Export zur Prüfung."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF · Level 2 · Current HP leer."
+              ],
+              [
+                "Regelbasis",
+                "Nick und Vex nicht als aktive 2014-Mechaniken übernommen. Name nach Bogen korrigiert (vormals Mathilda Esther / Tili)."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168092760",
+          "source": "Charakter-ID aus PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     },
     {
       "title": "Aelyssra",
@@ -922,16 +1140,700 @@
       ]
     },
     {
-      "title": "Titianella",
-      "text": "Ti"
+      "title": "Titianella \"Ti\"",
+      "text": "Tabaxi · Bard 3 – College of Swords · Entertainer · Chaotic Neutral",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "14"
+          ],
+          [
+            "Max. HP",
+            "19"
+          ],
+          [
+            "Initiative",
+            "+4"
+          ],
+          [
+            "Passive Perception",
+            "13"
+          ],
+          [
+            "Passive Insight",
+            "13"
+          ],
+          [
+            "Passive Investigation",
+            "9"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "30 ft."
+          ],
+          [
+            "Hit Dice",
+            "3d8"
+          ],
+          [
+            "Climbing",
+            "20 ft."
+          ],
+          [
+            "Darkvision",
+            "60 ft."
+          ],
+          [
+            "Spell Save DC",
+            "13"
+          ],
+          [
+            "Spell Attack",
+            "+5"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "12",
+            "+1"
+          ],
+          [
+            "DEX",
+            "17",
+            "+3"
+          ],
+          [
+            "CON",
+            "14",
+            "+2"
+          ],
+          [
+            "INT",
+            "6",
+            "−2"
+          ],
+          [
+            "WIS",
+            "13",
+            "+1"
+          ],
+          [
+            "CHA",
+            "17",
+            "+3"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR +1 · DEX +5 (P) · CON +2 · INT −2 · WIS +1 · CHA +5 (P)"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Acrobatics +5 · Insight +3 · Perception +3 · Performance +5 · Persuasion +5 · Sleight of Hand +5 · Stealth +5"
+              ],
+              [
+                "Weitere Skills (Jack of All Trades)",
+                "Animal Handling +2 · Arcana −1 · Athletics +2 · Deception +4 · History −1 · Intimidation +4 · Investigation −1 · Medicine +2 · Nature −1 · Religion −1 · Survival +2"
+              ],
+              [
+                "Armor / Weapons",
+                "Light Armor · Medium Armor · Hand Crossbow, Longsword, Rapier, Scimitar, Shortsword, Simple Weapons"
+              ],
+              [
+                "Tools",
+                "Disguise Kit · Drum · Fiddle · Flute · Hand Drum"
+              ],
+              [
+                "Sprachen",
+                "Common"
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Bardic Inspiration · PHB 53",
+                "3 / Long Rest · Bonus Action · andere Kreatur innerhalb 60 ft., die Ti hört; 1d6 innerhalb von 10 min. für Ability Check, Attack Roll oder Save, vor Bekanntgabe des Ergebnisses."
+              ],
+              [
+                "Jack of All Trades · PHB 54",
+                "+1 auf Ability Checks ohne Proficiency; Initiative +4 laut Bogen."
+              ],
+              [
+                "Song of Rest · PHB 54",
+                "Bei Short Rest mit Hit Dice zusätzliche 1d6 HP für Ti bzw. hörende Verbündete."
+              ],
+              [
+                "Expertise · PHB 54",
+                "Zwei Proficiencies vorgesehen, konkrete Auswahl im Export nicht ersichtlich; keine Skills als Expertise markiert."
+              ],
+              [
+                "Bonus Proficiencies · XGtE 15",
+                "Medium Armor, Scimitar; geübte Waffen als Spellcasting Focus laut Bogen."
+              ],
+              [
+                "Fighting Style · XGtE 15",
+                "Auswahl nicht angegeben."
+              ],
+              [
+                "Blade Flourish · XGtE 15",
+                "Attack Action: +10 ft. Walking Speed bis Zugende. Ein Flourish pro Zug bei Treffer mit Waffenangriff; verbraucht Bardic Inspiration."
+              ],
+              [
+                "Defensive Flourish",
+                "Zusatzschaden in Höhe des Inspiration-Wurfs; derselbe Bonus auf AC bis zum Beginn des nächsten eigenen Zuges."
+              ],
+              [
+                "Slashing Flourish",
+                "Zusatzschaden in Höhe des Inspiration-Wurfs für getroffenes Ziel und weitere gewählte Kreaturen innerhalb 5 ft. gemäss Bogen/Regelwerk."
+              ],
+              [
+                "Mobile Flourish",
+                "Zusatzschaden; Ziel bis zu 5 ft. + Inspiration-Wurf wegstossen. Reaction für Bewegung bis Walking Speed auf freien Platz innerhalb 5 ft. des Ziels."
+              ],
+              [
+                "Tabaxi · VGtM",
+                "Darkvision 60 ft. · Climbing 20 ft. · Cat’s Talent (Perception, Stealth) · Feline Agility: Bewegung für einen Zug verdoppeln, erneute Nutzung nach Zug mit 0 ft. Bewegung."
+              ],
+              [
+                "Light Crossbow",
+                "+5 · 1d8+3 Piercing · 80/320 ft."
+              ],
+              [
+                "Claws",
+                "+3 · 1d4+1 Slashing"
+              ],
+              [
+                "Unarmed Strike",
+                "+3 · 2 Bludgeoning"
+              ]
+            ]
+          },
+          {
+            "title": "Spells",
+            "rows": [
+              [
+                "Spellcasting",
+                "CHA · DC 13 · Attack +5 · bekannte Bard-Spells mit Ritual-Tag als Ritual möglich; Musikinstrument als Fokus."
+              ],
+              [
+                "Offen",
+                "Zauberliste und Spell Slots im PDF nicht ausgefüllt. Keine Auswahl ergänzt."
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & Aussehen",
+            "rows": [
+              [
+                "Aussehen",
+                "Weiblich · 17 Jahre · Medium · Grösse 190 und Gewicht 70 (Einheiten im Export nicht angegeben) · orange Augen · grau-violettes Fell."
+              ],
+              [
+                "Persönlichkeit",
+                "Kennt zu fast jeder Situation eine Geschichte."
+              ],
+              [
+                "Ideal",
+                "Kreativität, neue Ideen und mutiges Handeln."
+              ],
+              [
+                "Bond",
+                "Ein gestohlenes, wertvolles Instrument soll zurückgeholt werden."
+              ],
+              [
+                "Flaw",
+                "Ein Skandal verhindert die Rückkehr nach Hause; ähnliche Schwierigkeiten verfolgen Ti."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "Leather, Dagger, Light Crossbow, Backpack, 3 Costumes (1 + 2), Flute, Bedroll, 5 Candles, 5 Rations, Waterskin, Disguise Kit. Fiddle: Menge 0."
+              ],
+              [
+                "Geld",
+                "15 GP"
+              ],
+              [
+                "Traglast",
+                "59 lb. getragen · 180 lb. Encumbered · 360 lb. Push/Drag/Lift laut Export."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF · Level 3 (abweichend von bisherigen Level-2-Bögen, unverändert übernommen). Current HP leer."
+              ],
+              [
+                "Regelbasis",
+                "Slow ist ein 2024-Waffenmerkmal und nicht als aktive Mechanik übernommen. VGtM-Tabaxi-Werte beibehalten; nicht mit MotM-Tabaxi vereinheitlicht."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168676376",
+          "source": "Charakter-ID aus PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     },
     {
-      "title": "Sun Wuko",
-      "text": "Sunny"
+      "title": "Sunwuko",
+      "text": "Sunny · Fire Genasi · Monk 2 · Far Traveler · Chaotic Neutral",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "16"
+          ],
+          [
+            "Max. HP",
+            "14"
+          ],
+          [
+            "Initiative",
+            "+3"
+          ],
+          [
+            "Passive Perception",
+            "15"
+          ],
+          [
+            "Passive Insight",
+            "15"
+          ],
+          [
+            "Passive Investigation",
+            "10"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "40 ft."
+          ],
+          [
+            "Hit Dice",
+            "2d8"
+          ],
+          [
+            "Darkvision",
+            "60 ft."
+          ],
+          [
+            "Ki Save DC",
+            "13"
+          ],
+          [
+            "Ki Points",
+            "2"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "10",
+            "+0"
+          ],
+          [
+            "DEX",
+            "16",
+            "+3"
+          ],
+          [
+            "CON",
+            "13",
+            "+1"
+          ],
+          [
+            "INT",
+            "11",
+            "+0"
+          ],
+          [
+            "WIS",
+            "16",
+            "+3"
+          ],
+          [
+            "CHA",
+            "9",
+            "−1"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR +2 (P) · DEX +5 (P) · CON +1 · INT +0 · WIS +3 · CHA −1"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Acrobatics +5 · Athletics +2 · Insight +5 · Perception +5"
+              ],
+              [
+                "Weitere Skills",
+                "Animal Handling +3 · Arcana +0 · Deception −1 · History +0 · Intimidation −1 · Investigation +0 · Medicine +3 · Nature +0 · Performance −1 · Persuasion −1 · Religion +0 · Sleight of Hand +3 · Stealth +3 · Survival +3"
+              ],
+              [
+                "Weapons / Tools",
+                "Shortsword · Simple Weapons · Alchemist’s Supplies"
+              ],
+              [
+                "Sprachen",
+                "Common · Deep Speech · Draconic"
+              ],
+              [
+                "Resistance",
+                "Fire"
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Unarmored Defense · PHB 78",
+                "AC 10 + DEX + WIS ohne Rüstung und Schild (16)."
+              ],
+              [
+                "Martial Arts · PHB 78",
+                "DEX statt STR für geeignete Angriffe, Martial Arts d4 laut Bogen; bei Attack Action mit Unarmed Strike/Monk Weapon unter den üblichen Bedingungen zusätzlicher Unarmed Strike per Bonus Action."
+              ],
+              [
+                "Ki · PHB 78",
+                "2 / Short Rest · Save DC 13."
+              ],
+              [
+                "Flurry of Blows",
+                "Nach Attack Action 1 Ki für 2 Unarmed Strikes als Bonus Action."
+              ],
+              [
+                "Patient Defense",
+                "1 Ki für Dodge als Bonus Action."
+              ],
+              [
+                "Step of the Wind",
+                "1 Ki für Dash oder Disengage als Bonus Action; Sprungweite für den Zug verdoppelt."
+              ],
+              [
+                "Unarmored Movement · PHB 78",
+                "+10 ft. ohne Rüstung oder Schild."
+              ],
+              [
+                "Fire Genasi · MotM 17",
+                "Medium · Humanoid · Darkvision 60 ft. · Fire Resistance · Grundbewegung 30 ft."
+              ],
+              [
+                "Reach to the Blaze · MotM 17",
+                "WIS · Produce Flame; ab Level 3 Burning Hands, ab Level 5 Flame Blade, je 1 / Long Rest ohne Materialkomponenten (zusätzlich mit passenden Slots wirkbar)."
+              ],
+              [
+                "Quarterstaff",
+                "+5 · 1d6+3 Bludgeoning · Versatile"
+              ],
+              [
+                "Unarmed Strike / Flurry of Blows",
+                "+5 · 1d4+3 Bludgeoning (Angriffstabelle); eine separate Aktionszeile nennt 4 Schaden, zur Prüfung markiert."
+              ],
+              [
+                "Produce Flame",
+                "+5 · 1d8 Fire"
+              ]
+            ]
+          },
+          {
+            "title": "Spells",
+            "rows": [
+              [
+                "Produce Flame · Cantrip",
+                "Reach to the Blaze · PHB 269 · +5 · 1 Action · Self · 10 min."
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & SL-Notizen",
+            "rows": [
+              [
+                "Persönlichkeit",
+                "Beginnt oder beendet den Tag mit für andere ungewohnten traditionellen Ritualen. Ein starker Ehrenkodex wird erwähnt; Text bricht ab."
+              ],
+              [
+                "Beobachtungen zu Verbündeten (Spielersicht)",
+                "Aelyssra: kleine fliegende/schwebende Fee, buntes Pflanzenkleid, laut Sunny pinke Haare (abweichend von ihrem eigenen Bogen), goldene Augen, Holzstab. Al’lalaria: Waldelfin, hellbraunes Haar, grüne Augen, helle Tunika, verliess ihren Clan und sucht Bestimmung. Pablo: farbenfroher papageienartiger Aarakocra mit gestutzten Flügeln, untersucht Magisches. Rodrik: muskulöser Mensch in Kettenhemd mit Schwert, angehender Ritter mit Aufgaben seines Ordens aus Marburg (Kabinsches Reich; Notiz endet). Diese Angaben sind Spielerbeobachtungen, keine bestätigten Weltfakten."
+              ],
+              [
+                "Stein (Spielersicht)",
+                "Perfekter ovaler Stein; Vermutung Drachenei, Frage nach guter/böser Energie und wovor er geschützt werden muss. Vermutet, dass der Pegasus-Blitz aus anderer Welt stammt und der Stein die Energie absorbiert hat."
+              ],
+              [
+                "Orte (Spielernotiz)",
+                "Lanthira (Wasserfallstadt, elfische Stadt) neben dem magischen Wald Valdoras."
+              ],
+              [
+                "Session 2 (Spielernotiz)",
+                "Rodrik versuchte erfolglos ein Pferd zu zähmen. Reise nordwärts zu einem von Gizmo bemerkten Glänzen; nach ca. 3 Stunden Schlachtfeld mit toten unbekannten Kreaturen und noch bewegten Wesen."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "10 Darts, Backpack, Traveler’s Clothes, Dice Set, Pan Flute, Quarterstaff, Bedroll, Mess Kit, 9 Rations, 50 ft. Hempen Rope, Tinderbox, 10 Torches, Waterskin."
+              ],
+              [
+                "Geld",
+                "5 GP"
+              ],
+              [
+                "Traglast",
+                "69.5 lb. getragen; Grenzwerte stehen auf 0 lb. und sind ungeklärt."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF · Level 2 · Current HP leer."
+              ],
+              [
+                "Regelbasis",
+                "Topple nicht als aktive 2014-Mechanik übernommen; doppelter Unarmed Strike zusammengefasst; abweichende Schadensangabe markiert."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168091867",
+          "source": "Charakter-ID aus PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     },
     {
       "title": "Rodrik Häberle",
-      "text": ""
+      "text": "Variant Human · Fighter 2 · Custom Background",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "18"
+          ],
+          [
+            "Max. HP",
+            "16"
+          ],
+          [
+            "Initiative",
+            "+1"
+          ],
+          [
+            "Passive Perception",
+            "12"
+          ],
+          [
+            "Passive Insight",
+            "12"
+          ],
+          [
+            "Passive Investigation",
+            "11"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "30 ft."
+          ],
+          [
+            "Hit Dice",
+            "2d10"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "19",
+            "+4"
+          ],
+          [
+            "DEX",
+            "13",
+            "+1"
+          ],
+          [
+            "CON",
+            "16",
+            "+3"
+          ],
+          [
+            "INT",
+            "13",
+            "+1"
+          ],
+          [
+            "WIS",
+            "11",
+            "+0"
+          ],
+          [
+            "CHA",
+            "9",
+            "−1"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR +6 (P) · DEX +1 · CON +5 (P) · INT +1 · WIS +0 · CHA −1"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Athletics +6 · History +3 · Insight +2 · Intimidation +1 · Perception +2"
+              ],
+              [
+                "Weitere Skills",
+                "Acrobatics +1 · Animal Handling +0 · Arcana +1 · Deception −1 · Investigation +1 · Medicine +0 · Nature +1 · Performance −1 · Persuasion −1 · Religion +1 · Sleight of Hand +1 · Stealth +1 · Survival +0"
+              ],
+              [
+                "Armor / Weapons",
+                "Heavy, Medium, Light Armor · Shields · Martial und Simple Weapons"
+              ],
+              [
+                "Tools",
+                "Dice Set · Smith’s Tools"
+              ],
+              [
+                "Sprachen",
+                "Common · Primordial"
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Dueling · PHB 72",
+                "+2 Waffenschaden bei einhändig geführter Nahkampfwaffe ohne weitere Waffe."
+              ],
+              [
+                "Second Wind · PHB 72",
+                "1 / Short Rest · Bonus Action · 1d10+2 HP."
+              ],
+              [
+                "Action Surge · PHB 72",
+                "1 / Short Rest · zusätzliche Action im eigenen Zug."
+              ],
+              [
+                "Martial Adept · PHB 168",
+                "Feat · 1d6 Superiority Die pro Short Rest, Maneuver Save DC 14 laut Bogen."
+              ],
+              [
+                "Precision Attack",
+                "Superiority Die auf Waffenangriffswurf addieren, vor oder nach Wurf, vor Anwendung der Effekte."
+              ],
+              [
+                "Riposte",
+                "Reaction bei verfehltem Nahkampfangriff gegen Rodrik: Superiority Die ausgeben, eigener Nahkampfwaffenangriff, bei Treffer Würfel zum Schaden addieren."
+              ],
+              [
+                "Variant Human · BR 31",
+                "Zusätzliche Sprache, Skill-Proficiency und Feat; Medium."
+              ],
+              [
+                "Longsword",
+                "+6 · 1d8+6 Slashing (mit Dueling laut Bogen)"
+              ],
+              [
+                "Unarmed Strike",
+                "+6 · 5 Bludgeoning"
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund",
+            "rows": [
+              [
+                "Background",
+                "Custom Background; eigene Biografie/Aussehen im PDF nicht ausgefüllt."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "Shield, Chain Mail, Longsword, Light Crossbow, 20 Bolts, Backpack, Bedroll, Mess Kit, 8 Rations, 50 ft. Hempen Rope, Tinderbox, 10 Torches, Waterskin."
+              ],
+              [
+                "Geld",
+                "0 GP und übrige Münzen 0"
+              ],
+              [
+                "Traglast",
+                "125.5 lb. getragen; Grenzwerte 0 lb. im PDF zur Prüfung."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF · Level 2 · Current HP leer."
+              ],
+              [
+                "Regelbasis",
+                "Sap nicht als aktive 2014-Mechanik übernommen. Maneuvers stammen vom Feat Martial Adept, keine Fighter-Subklasse eingetragen."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168091680",
+          "source": "Charakter-ID aus PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     },
     {
       "title": "Al'lalaria Naïlo",
@@ -1607,7 +2509,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "4 von 9 Charakterbögen übernommen. Die übrigen vollständigen Bögen fehlen noch."
+      "text": "8 von 9 Charakterbögen übernommen. Pablo der Vogelmann fehlt noch. Offene Punkte: Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den jeweiligen Charakterdetails."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
