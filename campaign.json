@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Schlachtfeld: Loot-Stufen bestätigt",
+  "updated": "09.12.2026 · Pablo: Flügelmechanik in Ausarbeitung; Schlachtfeld: Regelwerkverweise ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2472,7 +2472,7 @@
             ]
           },
           {
-            "title": "Homebrew · Flügel (SL-Freigabe offen)",
+            "title": "Homebrew · Flügel (in Ausarbeitung)",
             "rows": [
               [
                 "Widerspruch",
@@ -3108,7 +3108,19 @@
             },
             {
               "type": "loot",
-              "text": "Alchemist’s Fire Flask; Soul Coin; Net +1.\nBestätigte Loot-Stufen (Magic Item Tables, Dungeon Master's Guide 2014):\n1–9: 1× Table A\n10–14: 1× Table B\n15–19: 1× Table B und 1× Table C\nAb 20: 1× Table D\nEs gilt ausschliesslich die höchste erreichte Stufe; keine Kumulation mit niedrigeren Stufen. Die Schwellenwerte 10, 15 und 20 zählen jeweils zur höheren Stufe.\nSpell Scrolls: Mage Hand, Insidious Rhythm, Animal Messenger, Ashardalon’s Stride."
+              "text": "Alchemist’s Fire Flask; Soul Coin; Net +1.\nBestätigte Loot-Stufen (Magic Item Tables, Dungeon Master's Guide 2014):\n1–9: 1× Table A (S. 144)\n10–14: 1× Table B (S. 144)\n15–19: 1× Table B (S. 144) und 1× Table C (S. 145)\nAb 20: 1× Table D (S. 145)\nEs gilt ausschliesslich die höchste erreichte Stufe; keine Kumulation mit niedrigeren Stufen. Die Schwellenwerte 10, 15 und 20 zählen jeweils zur höheren Stufe.\nSpell Scrolls: Mage Hand, Insidious Rhythm, Animal Messenger, Ashardalon’s Stride.",
+              "links": [
+                {
+                  "label": "Magic Item Tables A–D – D&D Beyond, Kapitel 7: Random Magic Items (Buchzugriff erforderlich)",
+                  "url": "https://www.dndbeyond.com/sources/dmg/treasure#RandomMagicItems",
+                  "source": "Dungeon Master's Guide (2014), S. 144–145"
+                },
+                {
+                  "label": "Magic Item Tables C und D – offizielles PDF, S. 145",
+                  "url": "https://media.wizards.com/2014/downloads/dnd/DMG_145.pdf",
+                  "source": "Wizards of the Coast, Dungeon Master's Guide (2014)"
+                }
+              ]
             },
             {
               "type": "open",
@@ -3199,7 +3211,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel, detaillierte Untamed-Echo-Mechaniken / Surge-Tabelle, Wind Caller), Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
+      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel in Ausarbeitung, detaillierte Untamed-Echo-Mechaniken / Surge-Tabelle, Wind Caller), Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
     },
     {
       "title": "Inkarnate – Kartenanpassungen",
