@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Potion of Polymorph: Dauer und Rückverwandlung bestätigt",
+  "updated": "09.12.2026 · Schlachtfeld: Loot-Stufen bestätigt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -3085,7 +3085,7 @@
     },
     {
       "title": "Dämonen-/Teufelsschlachtfeld",
-      "text": "Bereits entdeckt; noch nicht ausgespielt. Loot-Zuordnung offen.",
+      "text": "Bereits entdeckt; noch nicht ausgespielt. Loot-Stufen bestätigt.",
       "act": "I",
       "location": "Hufweide",
       "id": "battle",
@@ -3108,11 +3108,11 @@
             },
             {
               "type": "loot",
-              "text": "Alchemist’s Fire Flask; Soul Coin; Net +1.\nZufällige Magic Items aus den Tabellen A–D.\nSpell Scrolls: Mage Hand, Insidious Rhythm, Animal Messenger, Ashardalon’s Stride."
+              "text": "Alchemist’s Fire Flask; Soul Coin; Net +1.\nBestätigte Loot-Stufen (Magic Item Tables, Dungeon Master's Guide 2014):\n1–9: 1× Table A\n10–14: 1× Table B\n15–19: 1× Table B und 1× Table C\nAb 20: 1× Table D\nEs gilt ausschliesslich die höchste erreichte Stufe; keine Kumulation mit niedrigeren Stufen. Die Schwellenwerte 10, 15 und 20 zählen jeweils zur höheren Stufe.\nSpell Scrolls: Mage Hand, Insidious Rhythm, Animal Messenger, Ashardalon’s Stride."
             },
             {
               "type": "open",
-              "text": "Genaue Zuordnung der Würfe 10/15/20 und Loot-Details noch offen."
+              "text": "Loot-Stufen bestätigt. Weitere Loot-Details und Objekt-Interaktion noch offen."
             }
           ]
         }
@@ -3190,7 +3190,7 @@
     },
     {
       "title": "Schlachtfeld",
-      "text": "Loot-Details, Würfe 10/15/20 und Objekt-Interaktion klären.",
+      "text": "Loot-Stufen 10/15/20 bestätigt. Weitere Loot-Details und Objekt-Interaktion klären.",
       "location": "Hufweide"
     },
     {
