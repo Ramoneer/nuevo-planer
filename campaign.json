@@ -1,176 +1,25 @@
 {
-  "updated": "09.12.2026 · Encounter-Zuordnung zu Akt I und Hufweide",
+  "updated": "09.12.2026 · Sandbox-Struktur und Session-Verweise",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
-      "text": "AKTUELL · Einstieg im laufenden Wal-Kampf. Danach frei wählbare Interaktionen und Schauplätze auf der Hufebene; keine verbindliche Reihenfolge.",
+      "text": "AKTUELL · Einstieg im laufenden Wal-Kampf. Danach freies Spiel; optionale Begegnungen stehen im Sandbox-Schnellzugriff zur Verfügung, ohne feste Reihenfolge.",
       "scenes": [
         {
           "id": "s3-wal",
           "title": "1 · Einstieg: laufender Wal-Kampf",
-          "blocks": [
-            {
-              "type": "narrative",
-              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs."
-            },
-            {
-              "type": "character",
-              "text": "Aelyssra (Mauro) und Cranio Sakral (Res) befinden sich weiterhin in der Sphäre. Sie nehmen den Kampf ausserhalb wahr und können eingreifen, wenn sie es für richtig halten.\nAustritt: auf ein Feld innerhalb von 5 ft um den Träger der Sphäre. Danach kein Movement mehr; Action und Bonus Action bleiben verfügbar."
-            },
-            {
-              "type": "character",
-              "text": "Ti / Titianella (Laura) beobachtet den Kampf von ausserhalb und kann eingreifen, wann immer sie es für richtig hält."
-            },
-            {
-              "type": "narrative",
-              "text": "Grung-Gruppe (ursprünglich sechs):\n• Violetter Häuptling (Purple): Flüssigkeit/Matsch.\n• Goldene rechte Hand (Gold): bezaubert, spricht Grung.\n• Zwei rote Zwillinge (Red): essen.\n• Orangefarbener Bogenschütze: fürchtet Verbündete.\n• Blauer Bogenschütze: schreit laut.",
-              "links": [
-                {
-                  "label": "Grung – Monstersuche (Legacy auswählen)",
-                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung",
-                  "source": "Volo’s Guide to Monsters · Grung, Grung Elite Warrior, Grung Wildling"
-                },
-                {
-                  "label": "Grung Elite Warrior – Monstersuche",
-                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Elite%20Warrior",
-                  "source": "Volo’s Guide to Monsters · Legacy"
-                },
-                {
-                  "label": "Grung Wildling – Monstersuche",
-                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Wildling",
-                  "source": "Volo’s Guide to Monsters · Legacy"
-                },
-                {
-                  "label": "Volo’s Guide to Monsters – digitales Regelwerk",
-                  "url": "https://www.dndbeyond.com/sources/dnd/vgtm"
-                }
-              ]
-            },
-            {
-              "type": "loot",
-              "text": "Grung-Häuptling: 3 × Potion of Polymorph. Schwacher Zauber, der eine Kreatur für unbegrenzte Zeit in ein anderes Beast verwandeln kann (Aufhebung noch offen).\nWeiterer Grung-Loot: Individual Treasure – CR 0–4, ursprünglicher D&D 5e Dungeon Master’s Guide."
-            },
-            {
-              "type": "gm",
-              "text": "In der ersten Kampfrunde soll der Häuptling unbedingt einen Trank einsetzen und versuchen, einen Spielercharakter zu verwandeln. Da der Kampf bereits läuft: bisherigen Einsatzstand berücksichtigen. Zweck: Hinweis, dass auch der Wal vorübergehend in ein anderes Tier verwandelt werden könnte."
-            },
-            {
-              "type": "open",
-              "text": "Noch offen: tatsächlicher Stand der Kampfrunden und der Tränke; genaue Aufhebung der Verwandlung."
-            }
-          ]
+          "encounterId": "wal",
+          "encounterSceneId": "s3-wal"
         },
         {
           "id": "s3-wal-rettung",
           "title": "2 · Interaktion: der gestrandete Wal",
-          "blocks": [
-            {
-              "type": "narrative",
-              "text": "Falls die Gruppe mit dem Wal kommunizieren kann:"
-            },
-            {
-              "type": "dialogue",
-              "text": "Wal: «Ich denke, dass ich hier auf dieser Wiese noch etwa eine Woche überleben kann.»"
-            },
-            {
-              "type": "gm",
-              "text": "Die Gruppe hat ungefähr eine Woche Zeit, den Wal lebend ins Salzwasser zurückzubringen, falls sie ihn retten möchte."
-            },
-            {
-              "type": "open",
-              "text": "Belohnung ausarbeiten, falls der Wal lebend ins Salzwasser zurückgebracht wird. Bisherige eigene Ansätze: Herkunft aus einer anderen Existenzebene, besondere Macht/Kräfte oder eine Art Avatar."
-            }
-          ]
-        },
-        {
-          "id": "s3-centaur",
-          "title": "3 · Zentaurengrab / Kampfspuren",
-          "blocks": [
-            {
-              "type": "narrative",
-              "text": "Kampfspuren, kaputte Waffen und ein Zentaurengrab."
-            },
-            {
-              "type": "loot",
-              "text": "Zentauren-Charm; Net +1 bei 16+."
-            }
-          ]
-        },
-        {
-          "id": "s3-cyclops",
-          "title": "4 · Ziegenherde / schlafender Zyklop",
-          "blocks": [
-            {
-              "type": "narrative",
-              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Er kann eingeschüchtert werden, aber auch wütend reagieren.",
-              "links": [
-                {
-                  "label": "Cyclops – Monstersuche (Legacy auswählen)",
-                  "url": "https://www.dndbeyond.com/monsters?filter-search=Cyclops",
-                  "source": "Monster Manual (2014)"
-                }
-              ]
-            },
-            {
-              "type": "loot",
-              "text": "Keoghtom’s Ointment."
-            }
-          ]
-        },
-        {
-          "id": "s3-battle",
-          "title": "5 · Dämonen-/Teufelsschlachtfeld",
-          "blocks": [
-            {
-              "type": "narrative",
-              "text": "Spined Devils plündern das Schlachtfeld. Die Gruppe hat sich bereits unentdeckt angenähert und sich wegen der Spined Devils wieder zurückgezogen.",
-              "links": [
-                {
-                  "label": "Spined Devil – Monstersuche (Legacy auswählen)",
-                  "url": "https://www.dndbeyond.com/monsters?filter-search=Spined%20Devil",
-                  "source": "Monster Manual (2014)"
-                }
-              ]
-            },
-            {
-              "type": "loot",
-              "text": "Alchemist’s Fire Flask; Soul Coin; Net +1.\nZufällige Magic Items aus den Tabellen A–D.\nSpell Scrolls: Mage Hand, Insidious Rhythm, Animal Messenger, Ashardalon’s Stride."
-            },
-            {
-              "type": "open",
-              "text": "Genaue Zuordnung der Würfe 10/15/20 und Loot-Details noch offen."
-            }
-          ]
-        },
-        {
-          "id": "s3-object",
-          "title": "6 · Mysteriöses Objekt",
-          "blocks": [
-            {
-              "type": "narrative",
-              "text": "Mögliche weitere Interaktion mit einem mysteriösen Objekt auf der Hufebene."
-            },
-            {
-              "type": "open",
-              "text": "Konkrete Interaktion noch offen."
-            }
-          ]
-        },
-        {
-          "id": "s3-seed",
-          "title": "7 · Optionale Begegnung: erste Spuren des Befalls",
-          "blocks": [
-            {
-              "type": "narrative",
-              "text": "Ein Pony oder Pferd könnte angetroffen werden, dessen Körper teilweise von einem fremdartigen, fleischlichen, virusartigen Gewächs überwuchert ist."
-            },
-            {
-              "type": "gm",
-              "text": "Noch keine grössere Gefahr. Erste mögliche Spur der langfristigen Weltentwicklung durch den fremdartigen Samen; die übergeordnete Weltidee bleibt getrennt."
-            }
-          ]
+          "encounterId": "wal",
+          "encounterSceneId": "s3-wal-rettung"
         }
-      ]
+      ],
+      "act": "I",
+      "location": "Hufweide"
     },
     {
       "title": "Session 2 · Hufebene",
@@ -2710,19 +2559,23 @@
     },
     {
       "title": "Unterschlupf / Höhle",
-      "text": "Schutzort aus Session 1; Bezugspunkt für den Bach mit dem Wal."
+      "text": "Schutzort aus Session 1; Bezugspunkt für den Bach mit dem Wal.",
+      "location": "Hufweide"
     },
     {
       "title": "Schlachtfeld",
-      "text": "Auseinandersetzung zwischen Dämonen und Teufeln."
+      "text": "Auseinandersetzung zwischen Dämonen und Teufeln.",
+      "location": "Hufweide"
     },
     {
       "title": "Zentaurengrab",
-      "text": "Möglicher Erkundungsort auf der Hufebene."
+      "text": "Möglicher Erkundungsort auf der Hufebene.",
+      "location": "Hufweide"
     },
     {
       "title": "Ziegenherde",
-      "text": "Mögliche Begegnung mit einem schlafenden Zyklopen."
+      "text": "Mögliche Begegnung mit einem schlafenden Zyklopen.",
+      "location": "Hufweide"
     }
   ],
   "lore": [
@@ -2772,7 +2625,8 @@
     },
     {
       "title": "Hufweide – Landschaft und Reise",
-      "text": "Die Hufweide ist eine gewaltige grüne Ebene und der aktuelle Aufenthaltsort der Spielergruppe. Das Skript zu Session 1 beschreibt saftige Weiden, Blumenwiesen und Felder mit Gräsern, die teilweise zwei- bis dreimal so hoch wie die Charaktere sind.\n\nDie aktuelle Weltkarte ist Nuevo, Version 13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt."
+      "text": "Die Hufweide ist eine gewaltige grüne Ebene und der aktuelle Aufenthaltsort der Spielergruppe. Das Skript zu Session 1 beschreibt saftige Weiden, Blumenwiesen und Felder mit Gräsern, die teilweise zwei- bis dreimal so hoch wie die Charaktere sind.\n\nDie aktuelle Weltkarte ist Nuevo, Version 13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt.",
+      "location": "Hufweide"
     },
     {
       "title": "Konvergenzsturm – Beobachtete und mögliche Phänomene",
@@ -2786,7 +2640,7 @@
   "encounters": [
     {
       "title": "Wal und sechs Grung",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "text": "Laufender Kampf beim gestrandeten Wal und mögliche Rettung.",
       "links": [
         {
           "label": "Grung – Monstersuche (Legacy auswählen)",
@@ -2809,17 +2663,116 @@
         }
       ],
       "act": "I",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "id": "wal",
+      "status": "active",
+      "scenes": [
+        {
+          "id": "s3-wal",
+          "title": "1 · Einstieg: laufender Wal-Kampf",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs."
+            },
+            {
+              "type": "character",
+              "text": "Aelyssra (Mauro) und Cranio Sakral (Res) befinden sich weiterhin in der Sphäre. Sie nehmen den Kampf ausserhalb wahr und können eingreifen, wenn sie es für richtig halten.\nAustritt: auf ein Feld innerhalb von 5 ft um den Träger der Sphäre. Danach kein Movement mehr; Action und Bonus Action bleiben verfügbar."
+            },
+            {
+              "type": "character",
+              "text": "Ti / Titianella (Laura) beobachtet den Kampf von ausserhalb und kann eingreifen, wann immer sie es für richtig hält."
+            },
+            {
+              "type": "narrative",
+              "text": "Grung-Gruppe (ursprünglich sechs):\n• Violetter Häuptling (Purple): Flüssigkeit/Matsch.\n• Goldene rechte Hand (Gold): bezaubert, spricht Grung.\n• Zwei rote Zwillinge (Red): essen.\n• Orangefarbener Bogenschütze: fürchtet Verbündete.\n• Blauer Bogenschütze: schreit laut.",
+              "links": [
+                {
+                  "label": "Grung – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung",
+                  "source": "Volo’s Guide to Monsters · Grung, Grung Elite Warrior, Grung Wildling"
+                },
+                {
+                  "label": "Grung Elite Warrior – Monstersuche",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Elite%20Warrior",
+                  "source": "Volo’s Guide to Monsters · Legacy"
+                },
+                {
+                  "label": "Grung Wildling – Monstersuche",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Wildling",
+                  "source": "Volo’s Guide to Monsters · Legacy"
+                },
+                {
+                  "label": "Volo’s Guide to Monsters – digitales Regelwerk",
+                  "url": "https://www.dndbeyond.com/sources/dnd/vgtm"
+                }
+              ]
+            },
+            {
+              "type": "loot",
+              "text": "Grung-Häuptling: 3 × Potion of Polymorph. Schwacher Zauber, der eine Kreatur für unbegrenzte Zeit in ein anderes Beast verwandeln kann (Aufhebung noch offen).\nWeiterer Grung-Loot: Individual Treasure – CR 0–4, ursprünglicher D&D 5e Dungeon Master’s Guide."
+            },
+            {
+              "type": "gm",
+              "text": "In der ersten Kampfrunde soll der Häuptling unbedingt einen Trank einsetzen und versuchen, einen Spielercharakter zu verwandeln. Da der Kampf bereits läuft: bisherigen Einsatzstand berücksichtigen. Zweck: Hinweis, dass auch der Wal vorübergehend in ein anderes Tier verwandelt werden könnte."
+            },
+            {
+              "type": "open",
+              "text": "Noch offen: tatsächlicher Stand der Kampfrunden und der Tränke; genaue Aufhebung der Verwandlung."
+            }
+          ]
+        },
+        {
+          "id": "s3-wal-rettung",
+          "title": "2 · Interaktion: der gestrandete Wal",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Falls die Gruppe mit dem Wal kommunizieren kann:"
+            },
+            {
+              "type": "dialogue",
+              "text": "Wal: «Ich denke, dass ich hier auf dieser Wiese noch etwa eine Woche überleben kann.»"
+            },
+            {
+              "type": "gm",
+              "text": "Die Gruppe hat ungefähr eine Woche Zeit, den Wal lebend ins Salzwasser zurückzubringen, falls sie ihn retten möchte."
+            },
+            {
+              "type": "open",
+              "text": "Belohnung ausarbeiten, falls der Wal lebend ins Salzwasser zurückgebracht wird. Bisherige eigene Ansätze: Herkunft aus einer anderen Existenzebene, besondere Macht/Kräfte oder eine Art Avatar."
+            }
+          ]
+        }
+      ]
     },
     {
       "title": "Zentaurengrab",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "text": "Kampfspuren und Grab.",
       "act": "I",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "id": "centaur",
+      "status": "available",
+      "scenes": [
+        {
+          "id": "s3-centaur",
+          "title": "3 · Zentaurengrab / Kampfspuren",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Kampfspuren, kaputte Waffen und ein Zentaurengrab."
+            },
+            {
+              "type": "loot",
+              "text": "Zentauren-Charm; Net +1 bei 16+."
+            }
+          ]
+        }
+      ]
     },
     {
       "title": "Schlafender Zyklop",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "text": "Ziegenherde mit schlafendem Zyklopen.",
       "links": [
         {
           "label": "Cyclops – Monstersuche (Legacy auswählen)",
@@ -2828,25 +2781,115 @@
         }
       ],
       "act": "I",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "id": "cyclops",
+      "status": "available",
+      "scenes": [
+        {
+          "id": "s3-cyclops",
+          "title": "4 · Ziegenherde / schlafender Zyklop",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Er kann eingeschüchtert werden, aber auch wütend reagieren.",
+              "links": [
+                {
+                  "label": "Cyclops – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Cyclops",
+                  "source": "Monster Manual (2014)"
+                }
+              ]
+            },
+            {
+              "type": "loot",
+              "text": "Keoghtom’s Ointment."
+            }
+          ]
+        }
+      ]
     },
     {
       "title": "Dämonen-/Teufelsschlachtfeld",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "text": "Bereits entdeckt; noch nicht ausgespielt. Loot-Zuordnung offen.",
       "act": "I",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "id": "battle",
+      "status": "preparing",
+      "scenes": [
+        {
+          "id": "s3-battle",
+          "title": "5 · Dämonen-/Teufelsschlachtfeld",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Spined Devils plündern das Schlachtfeld. Die Gruppe hat sich bereits unentdeckt angenähert und sich wegen der Spined Devils wieder zurückgezogen.",
+              "links": [
+                {
+                  "label": "Spined Devil – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Spined%20Devil",
+                  "source": "Monster Manual (2014)"
+                }
+              ]
+            },
+            {
+              "type": "loot",
+              "text": "Alchemist’s Fire Flask; Soul Coin; Net +1.\nZufällige Magic Items aus den Tabellen A–D.\nSpell Scrolls: Mage Hand, Insidious Rhythm, Animal Messenger, Ashardalon’s Stride."
+            },
+            {
+              "type": "open",
+              "text": "Genaue Zuordnung der Würfe 10/15/20 und Loot-Details noch offen."
+            }
+          ]
+        }
+      ]
     },
     {
       "title": "Erste Spuren des Befalls",
-      "text": "Optional: Pony oder Pferd mit fleischlichem Wachstum; noch keine grössere Gefahr. Siehe Session 3.",
+      "text": "Optionale erste Spur des Befalls.",
       "act": "I",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "id": "seed",
+      "status": "available",
+      "scenes": [
+        {
+          "id": "s3-seed",
+          "title": "7 · Optionale Begegnung: erste Spuren des Befalls",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Ein Pony oder Pferd könnte angetroffen werden, dessen Körper teilweise von einem fremdartigen, fleischlichen, virusartigen Gewächs überwuchert ist."
+            },
+            {
+              "type": "gm",
+              "text": "Noch keine grössere Gefahr. Erste mögliche Spur der langfristigen Weltentwicklung durch den fremdartigen Samen; die übergeordnete Weltidee bleibt getrennt."
+            }
+          ]
+        }
+      ]
     },
     {
       "title": "Mysteriöses Objekt",
-      "text": "Mögliche Interaktion auf der Hufebene; Details offen. Siehe Session 3.",
+      "text": "Mögliche Interaktion; Details offen.",
       "act": "I",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "id": "object",
+      "status": "preparing",
+      "scenes": [
+        {
+          "id": "s3-object",
+          "title": "6 · Mysteriöses Objekt",
+          "blocks": [
+            {
+              "type": "narrative",
+              "text": "Mögliche weitere Interaktion mit einem mysteriösen Objekt auf der Hufebene."
+            },
+            {
+              "type": "open",
+              "text": "Konkrete Interaktion noch offen."
+            }
+          ]
+        }
+      ]
     }
   ],
   "ideas": [
@@ -2884,5 +2927,9 @@
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
   "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Homebrew-Klassen, Zauber, Gegenstände und Regeln aus bestätigten Kampagneninformationen oder Charakterbögen übernehmen und als Homebrew kennzeichnen. Unklare oder abweichende Regeln nicht eigenmächtig korrigieren oder verwerfen, sondern zur Prüfung markieren. 2024-Duplikate nicht automatisch als gültige Alternativen übernehmen. Buchquellen und Seitenzahlen nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine eigenständige Änderung der Begegnungsmechanik.",
   "currentAct": "I",
-  "encounterPolicy": "Bei jedem Encounter Akt (römische Ziffer) und Ort als eigene Felder act und location hinterlegen. Bei neuen Encounters den tatsächlich zugehörigen Akt und Ort aus der Planung übernehmen; unbekannte Angaben als offen kennzeichnen. Alle bisherigen Encounters gehören zu Akt I, Hufweide."
+  "encounterPolicy": "Bei jedem Encounter Akt (römische Ziffer) und Ort als eigene Felder act und location hinterlegen. Bei neuen Encounters den tatsächlich zugehörigen Akt und Ort aus der Planung übernehmen; unbekannte Angaben als offen kennzeichnen. Alle bisherigen Encounters gehören zu Akt I, Hufweide.",
+  "currentSession": "Session 3 · Hufebene",
+  "currentLocation": "Hufweide",
+  "sandboxPolicy": "Aktuelle Session enthält nur konkret vorbereiteten Ablauf. Optionale Encounters werden zentral mit id, act, location, status und scenes gepflegt. Session-Szenen können via encounterId und encounterSceneId auf die Originalblöcke verweisen. Historische Session-Skripte bleiben unverändert. Statuswerte: available, preparing, active, completed, unavailable. Statusannahmen vor Session bestätigen. Ortsbezogene NPCs, Orte, Lore und Hinweise nur bei expliziter Zuordnung oder bestehendem Regionsbezug anzeigen; unzugeordnete Inhalte bleiben allgemein auffindbar.",
+  "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen."
 }
