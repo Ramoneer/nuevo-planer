@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Grung-Kampfstand Ende Session 2 und mögliche Polymorph-Handlungen ergänzt",
+  "updated": "09.12.2026 · Potion of Polymorph: Dauer und Rückverwandlung bestätigt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2901,6 +2901,15 @@
       "title": "Weltkarte Nuevo · Version 13",
       "category": "Geografie & Reisen",
       "text": "Aktuelle bekannte Kartenversion: Nuevo V13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt. Die offenen Inkarnate-Anpassungen für das Karmanische Reich bleiben separat unter Offene Punkte."
+    },
+    {
+      "title": "Potion of Polymorph – Homebrew",
+      "text": "Bestätigte Homebrew-Regel: Eine Kreatur wird in ein anderes Beast verwandelt. Die Verwandlung dauert zeitlich unbegrenzt und erfordert keine Konzentration. Erreicht die Tierform 0 Hit Points, erfolgt die Rückverwandlung; überschüssiger Schaden wird auf die ursprüngliche Form übertragen. Die Verwandlung kann auch durch Dispel Magic aufgehoben werden.",
+      "category": "Kampagnen-Lore",
+      "location": "Hufweide",
+      "sceneIds": [
+        "s3-wal"
+      ]
     }
   ],
   "encounters": [
@@ -2976,7 +2985,7 @@
             },
             {
               "type": "loot",
-              "text": "Grung-Häuptling: 3 × Potion of Polymorph. Schwacher Zauber, der eine Kreatur für unbegrenzte Zeit in ein anderes Beast verwandeln kann (Aufhebung noch offen).\nWeiterer Grung-Loot: Individual Treasure – CR 0–4, ursprünglicher D&D 5e Dungeon Master’s Guide."
+              "text": "Grung-Häuptling: 3 × Potion of Polymorph. Bestätigte Homebrew-Regel: Eine Kreatur wird in ein anderes Beast verwandelt. Die Verwandlung dauert zeitlich unbegrenzt und erfordert keine Konzentration. Erreicht die Tierform 0 Hit Points, erfolgt die Rückverwandlung; überschüssiger Schaden wird auf die ursprüngliche Form übertragen. Die Verwandlung kann auch durch Dispel Magic aufgehoben werden.\nWeiterer Grung-Loot: Individual Treasure – CR 0–4, ursprünglicher D&D 5e Dungeon Master’s Guide."
             },
             {
               "type": "gm",
@@ -2984,7 +2993,7 @@
             },
             {
               "type": "open",
-              "text": "Noch offen: genaue Zahl der überlebenden Grung, bisheriger Verbrauch und aktueller Bestand der Tränke; konkrete Polymorph-Variante und genaue Aufhebung der Verwandlung."
+              "text": "Noch offen: genaue Zahl der überlebenden Grung, bisheriger Verbrauch und aktueller Bestand der Tränke; konkrete Polymorph-Variante."
             }
           ]
         },
@@ -3174,11 +3183,6 @@
     }
   ],
   "open": [
-    {
-      "title": "Polymorph",
-      "text": "Dauer und Aufhebung festlegen.",
-      "location": "Hufweide"
-    },
     {
       "title": "Wal",
       "text": "Belohnung für die Rettung klären.",
