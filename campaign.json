@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Session 3: Ti und Verbindung zur Sphäre",
+  "updated": "09.12.2026 · Wissensabgleich: Sphäre, Orte, Karte und offene Fragen",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -1270,6 +1270,19 @@
                 "Slow ist ein 2024-Waffenmerkmal und nicht als aktive Mechanik übernommen. VGtM-Tabaxi-Werte beibehalten; nicht mit MotM-Tabaxi vereinheitlicht."
               ]
             ]
+          },
+          {
+            "title": "Kampagnenbezug · Sphäre",
+            "rows": [
+              [
+                "Akt I · Hufweide · Session 3 (Planung)",
+                "Ti beobachtet zunächst den Wal-Kampf von ausserhalb und kann jederzeit eingreifen. Beim Anschluss an die Gruppe spürt sie, wer die Sphäre trägt, und verspürt starkes Interesse sowie einen Beschützerinstinkt. Der konkrete Träger ist offen."
+              ],
+              [
+                "Verbindung zur Sphäre",
+                "Geplante gemeinsame Erfahrung der Gruppe: Macht, Zusammenhalt und freiwilliges Betreten/Verlassen der Sphäre. Im Inneren ist die Selbstkontrolle nicht immer gegeben; bei Abwesenheit des Spielers befinden sich Körper und Geist im Ruhemodus. Noch nicht als ausgespielt bestätigt."
+              ]
+            ]
           }
         ]
       },
@@ -1675,6 +1688,10 @@
               [
                 "Background",
                 "Custom Background; eigene Biografie/Aussehen im PDF nicht ausgefüllt."
+              ],
+              [
+                "Herkunftsort",
+                "Schürfingen, kleines Minendorf an den niedrigen Hügeln der hellen Eisenerzberge im Karmanischen Reich."
               ]
             ]
           },
@@ -2636,35 +2653,56 @@
   "places": [
     {
       "title": "Nuevo",
-      "text": "Kampagnenwelt und Ort des Sternenfalls."
+      "text": "Nuevo ist ein Kontinent auf einer fernen, riesigen Welt. Verschiedene kleinere Völker bewohnen diese wilden, gefährlichen und fantastischen Lande. Auf Nuevo kam die aus Erda geflohene Weltenstadt vor 800 Jahren an; sie wird Sternenfall genannt."
     },
     {
       "title": "Hufweide",
-      "text": "Die Hufweide ist eine gewaltige, grüne und fruchtbare Ebene, die an die westliche Küste Nuevos grenzt. Saftige Weiden, Blumenwiesen, dichte Felder mit bis zu drei Meter hohen Gräsern, kleine Wäldchen und zahlreiche kleine Flüsse prägen die Landschaft. Der Aglior, der grösste Fluss des Kontinents Nuevo, sammelt sich in einem grösseren See auf der Hufweide, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet.\n\nDie Hufweide wird von verschiedensten Arten der Equidae bewohnt. Vor allem Herden gefleckter Pferde ziehen über die Ebene. Pegasi und noch seltener Einhörner sind ebenfalls anzutreffen und gelten als Schützer und Bewacher dieser Lande. Die anderen Equidae sind ihnen von Natur aus freundlich gesinnt, wenn nicht sogar untergeordnet.\n\nNeutrale, halbwilde Zentauren ziehen in verschiedenen nomadischen Stämmen ohne feste Wohnsitze über die Ebene. Ihre kulturelle Gestaltung ist an amerikanische Ureinwohner angelehnt. Die Stämme sind einander nicht alle wohlgesinnt, halten jedoch in regelmässigen Abständen Zusammenkünfte ab, bei denen sie sich alle versammeln.\n\nDie Hufweide war zu Beginn der Kampagne der Treffpunkt der Spielercharaktere. Der Ebenensturm war hier am stärksten. Seither prägen verschiedene Intrusionen aus anderen Existenzebenen die Region."
+      "text": "Die Hufweide ist eine gewaltige, grüne und fruchtbare Ebene, die an die westliche Küste Nuevos grenzt. Saftige Weiden, Blumenwiesen, dichte Felder mit bis zu drei Meter hohen Gräsern, kleine Wäldchen und zahlreiche kleine Flüsse prägen die Landschaft. Der Aglior, der grösste Fluss des Kontinents Nuevo, sammelt sich in einem grösseren See auf der Hufweide, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet.\n\nDie Hufweide wird von verschiedensten Arten der Equidae bewohnt. Vor allem Herden gefleckter Pferde ziehen über die Ebene. Pegasi und noch seltener Einhörner sind ebenfalls anzutreffen und gelten als Schützer und Bewacher dieser Lande. Die anderen Equidae sind ihnen von Natur aus freundlich gesinnt, wenn nicht sogar untergeordnet.\n\nNeutrale, halbwilde Zentauren ziehen in verschiedenen nomadischen Stämmen ohne feste Wohnsitze über die Ebene. Ihre kulturelle Gestaltung ist an amerikanische Ureinwohner angelehnt. Die Stämme sind einander nicht alle wohlgesinnt, halten jedoch in regelmässigen Abständen Zusammenkünfte ab, bei denen sie sich alle versammeln.\n\nDie Hufweide war zu Beginn der Kampagne der Treffpunkt der Spielercharaktere. Der Ebenensturm war hier am stärksten. Seither prägen verschiedene Intrusionen aus anderen Existenzebenen die Region.",
+      "location": "Nuevo"
     },
     {
-      "title": "Unterschlupf / Höhle",
+      "title": "Höhle unter Hinkelstein",
       "text": "Schutzort aus Session 1; Bezugspunkt für den Bach mit dem Wal.",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "sceneIds": [
+        "s1-travel",
+        "s1-survival",
+        "s1-storm",
+        "s1-night"
+      ]
     },
     {
       "title": "Schlachtfeld",
       "text": "Auseinandersetzung zwischen Dämonen und Teufeln.",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "sceneIds": [
+        "s3-battle",
+        "s2-battle",
+        "s2-start"
+      ]
     },
     {
       "title": "Zentaurengrab",
       "text": "Möglicher Erkundungsort auf der Hufweide.",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "sceneIds": [
+        "s3-centaur",
+        "s2-centaur"
+      ]
     },
     {
-      "title": "Ziegenherde",
+      "title": "Schlafender Zyklop in Ziegenherde",
       "text": "Mögliche Begegnung mit einem schlafenden Zyklopen.",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "sceneIds": [
+        "s3-cyclops",
+        "s2-cyclops"
+      ]
     },
     {
       "title": "Karmanisches Reich",
-      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nKönigsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Amethyst-Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.\n\nDer Amethyst-Orden, benannt nach dem violetten Edelstein, ist der Hüter des Rechts im Karmanischen Reich. Sein Oberhaupt ist Valdemar Kupfinger, Hüter der Gerechtigkeit.\n\nGerechtigkeit ist stark\nEin hungernder Dieb, der aus Not jemandem etwas stiehlt, begeht dennoch eine Straftat und wird gleich behandelt wie jemand, der sich nicht in einer Notlage befindet.\n\nGerechtigkeit ist blind\nRitter des Amethyst-Ordens haben kein Recht, sich durch ihre Handlungen unnötig zu bereichern. Das Durchsetzen der Gerechtigkeit ist Reichtum genug. Dennoch werden fortgeschrittene Mitglieder reichlich entlohnt, wohnen fürstlich und verfügen über die beste im Karmanischen Reich verfügbare Ausrüstung.\n\nGerechtigkeit ist demütig\nNiemand ausser dem Königshaus ist von der gerechten Hand des Amethyst-Ordens ausgenommen.\n\nArchitektur und Erscheinungsbild\nDie Farbe Rot ist im Reich besonders beliebt. Die Dächer der meisten Häuser bestehen aus roten Ziegeln. Armeen und Wachen sind ebenfalls rot geschmückt.\n\nOrtschaften und Regionen: Karburg, Karbrücken, Schürfingen, Tiefengraben, Helle Eisenerzberge, Dunkle Eisenerzberge."
+      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nKönigsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Amethyst-Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.\n\nDer Amethyst-Orden, benannt nach dem violetten Edelstein, ist der Hüter des Rechts im Karmanischen Reich. Sein Oberhaupt ist Valdemar Kupfinger, Hüter der Gerechtigkeit.\n\nGerechtigkeit ist stark\nEin hungernder Dieb, der aus Not jemandem etwas stiehlt, begeht dennoch eine Straftat und wird gleich behandelt wie jemand, der sich nicht in einer Notlage befindet.\n\nGerechtigkeit ist blind\nRitter des Amethyst-Ordens haben kein Recht, sich durch ihre Handlungen unnötig zu bereichern. Das Durchsetzen der Gerechtigkeit ist Reichtum genug. Dennoch werden fortgeschrittene Mitglieder reichlich entlohnt, wohnen fürstlich und verfügen über die beste im Karmanischen Reich verfügbare Ausrüstung.\n\nGerechtigkeit ist demütig\nNiemand ausser dem Königshaus ist von der gerechten Hand des Amethyst-Ordens ausgenommen.\n\nArchitektur und Erscheinungsbild\nDie Farbe Rot ist im Reich besonders beliebt. Die Dächer der meisten Häuser bestehen aus roten Ziegeln. Armeen und Wachen sind ebenfalls rot geschmückt.\n\nOrtschaften und Regionen: Karburg, Karbrücken, Schürfingen, Tiefengraben, Helle Eisenerzberge, Dunkle Eisenerzberge.",
+      "location": "Nuevo"
     },
     {
       "title": "Karburg",
@@ -2695,6 +2733,16 @@
       "title": "Dunkle Eisenerzberge",
       "text": "Südlich gegenüber den hellen Eisenerzbergen gelegen. Orks, Goblins und andere Kreaturen bewohnen das Gebirge und überfallen die Minen und Dörfer des Reiches.",
       "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Bach mit dem gestrandeten Wal",
+      "location": "Hufweide",
+      "text": "Kleiner Bach nördlich der Höhle unter Hinkelstein. Hier liegt der lebende Wal, bei dem der Kampf gegen die Grung bereits läuft.",
+      "sceneIds": [
+        "s3-wal",
+        "s3-wal-rettung",
+        "s2-wal"
+      ]
     }
   ],
   "lore": [
@@ -2745,7 +2793,8 @@
     {
       "title": "Hufweide – Landschaft und Reise",
       "text": "Die Hufweide ist eine gewaltige, grüne und fruchtbare Ebene, die an die westliche Küste Nuevos grenzt. Saftige Weiden, Blumenwiesen, dichte Felder mit bis zu drei Meter hohen Gräsern, kleine Wäldchen und zahlreiche kleine Flüsse prägen die Landschaft. Der Aglior, der grösste Fluss des Kontinents Nuevo, sammelt sich in einem grösseren See auf der Hufweide, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet.\n\nDie aktuelle Weltkarte ist Nuevo, Version 13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt.",
-      "location": "Hufweide"
+      "location": "Hufweide",
+      "category": "Geografie & Reisen"
     },
     {
       "title": "Hufweide – Tierwelt und Beschützer",
@@ -2771,7 +2820,13 @@
     },
     {
       "title": "Das mysteriöse Objekt – bisherige Beschreibung",
-      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen."
+      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nNeue vorgesehene Mechanik: Die Charaktere können die Sphäre aus eigenem Willen verlassen und wieder betreten. Im Inneren haben sie nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nDiese neuen Ereignisse sind für Session 3 vorgesehen, nicht als bereits ausgespielt bestätigt. Die genaue Identität des Trägers beim Anschluss von Ti und die allgemeinen Aktionskosten der neuen Mechanik sind noch nicht festgelegt.",
+      "category": "Kampagnen-Lore",
+      "location": "Hufweide",
+      "sceneIds": [
+        "s1-storm",
+        "s3-ti-sphere"
+      ]
     },
     {
       "title": "Das Karmanische Reich",
@@ -2832,6 +2887,11 @@
       "text": "Die Farbe Rot ist im Reich besonders beliebt. Die Dächer der meisten Häuser bestehen aus roten Ziegeln. Armeen und Wachen sind ebenfalls rot geschmückt.",
       "category": "Völker & Reiche",
       "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Weltkarte Nuevo · Version 13",
+      "category": "Geografie & Reisen",
+      "text": "Aktuelle bekannte Kartenversion: Nuevo V13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt. Die offenen Inkarnate-Anpassungen für das Karmanische Reich bleiben separat unter Offene Punkte."
     }
   ],
   "encounters": [
@@ -2882,7 +2942,7 @@
             },
             {
               "type": "narrative",
-              "text": "Grung-Gruppe (ursprünglich sechs):\n• Violetter Häuptling (Purple): Flüssigkeit/Matsch.\n• Goldene rechte Hand (Gold): bezaubert, spricht Grung.\n• Zwei rote Zwillinge (Red): essen.\n• Orangefarbener Bogenschütze: fürchtet Verbündete.\n• Blauer Bogenschütze: schreit laut.",
+              "text": "Grung-Gruppe (ursprünglich sechs):\n• Violetter Häuptling (Purple): Betroffene müssen Flüssigkeit/Matsch aufsuchen.\n• Goldene rechte Hand (Gold): Betroffene sind bezaubert und sprechen Grung.\n• Zwei rote Zwillinge (Red): Betroffene müssen erreichbare Nahrung essen.\n• Orangefarbener Bogenschütze: Betroffene fürchten Verbündete.\n• Blauer Bogenschütze: Betroffene müssen laut schreien.",
               "links": [
                 {
                   "label": "Grung – Monstersuche (Legacy auswählen)",
@@ -3066,7 +3126,7 @@
     },
     {
       "title": "Mysteriöses Objekt",
-      "text": "Mögliche Interaktion; Details offen.",
+      "text": "Mögliche weitere Interaktion mit dem mysteriösen Obsidian-Objekt. Die neue Verbindung und Sphärenmechanik sind in Session 3 konkret vorgesehen; darüber hinausgehende optionale Interaktionen bleiben offen.",
       "act": "I",
       "location": "Hufweide",
       "id": "object",
@@ -3086,31 +3146,39 @@
             }
           ]
         }
+      ],
+      "sceneIds": [
+        "s3-ti-sphere"
       ]
     }
   ],
   "ideas": [
     {
       "title": "Fremder Samen",
-      "text": "Seit dem Ebenensturm liegt auf der grossen grünen Ebene ein Samen aus einer anderen Existenzebene. Es handelt sich um eine lebende, fleischliche Pflanzenform, die sich sehr langsam über die Kampagne ausbreitet und Pflanzen sowie Tiere virusartig befällt und überwuchert. Erste Spuren können früh angetroffen werden."
+      "text": "Seit dem Ebenensturm liegt auf der grossen grünen Ebene ein Samen aus einer anderen Existenzebene. Es handelt sich um eine lebende, fleischliche Pflanzenform, die sich sehr langsam über die Kampagne ausbreitet und Pflanzen sowie Tiere virusartig befällt und überwuchert. Erste Spuren können früh angetroffen werden.",
+      "location": "Hufweide"
     },
     {
       "title": "Akt 1.2 · Gouverneur",
-      "text": "Pferde wurden von Grung oder einem anderen Low-Level-Gegner entführt. Darunter ein sprechender schwarzer Hengst. Gouverneur trägt ein verzaubertes Amulett, das Intelligenz und Charisma erhöht und ihm erlaubt, mit allen Arten von Kreaturen zu sprechen. Als Idee, nicht als bestätigter Spielverlauf."
+      "text": "Pferde wurden von Grung oder einem anderen Low-Level-Gegner entführt. Darunter ein sprechender schwarzer Hengst. Gouverneur trägt ein verzaubertes Amulett, das Intelligenz und Charisma erhöht und ihm erlaubt, mit allen Arten von Kreaturen zu sprechen. Als Idee, nicht als bestätigter Spielverlauf.",
+      "act": "I"
     }
   ],
   "open": [
     {
       "title": "Polymorph",
-      "text": "Dauer und Aufhebung festlegen."
+      "text": "Dauer und Aufhebung festlegen.",
+      "location": "Hufweide"
     },
     {
       "title": "Wal",
-      "text": "Belohnung für die Rettung klären."
+      "text": "Belohnung für die Rettung klären.",
+      "location": "Hufweide"
     },
     {
       "title": "Schlachtfeld",
-      "text": "Loot-Details, Würfe 10/15/20 und Objekt-Interaktion klären."
+      "text": "Loot-Details, Würfe 10/15/20 und Objekt-Interaktion klären.",
+      "location": "Hufweide"
     },
     {
       "title": "Session 1",
@@ -3129,6 +3197,20 @@
       "title": "Tiefengraben – Vulkan",
       "text": "Name des stillen Vulkans noch offen.",
       "location": "Karmanisches Reich"
+    },
+    {
+      "title": "Sphäre – Träger und neue Mechanik",
+      "location": "Hufweide",
+      "text": "Wer trägt die Sphäre, wenn Ti zur Gruppe stösst? Gelten die bisherigen Kampfregeln beim Austritt (innerhalb 5 ft. vom Träger, danach kein Movement, Action und Bonus Action verfügbar) auch nach dem neuen freiwilligen Betreten/Verlassen? Kosten und Voraussetzungen des Betretens sowie Grenzen der Selbstkontrolle im Inneren noch nicht näher festgelegt."
+    },
+    {
+      "title": "Hufweide – noch nicht definierte Details",
+      "location": "Hufweide",
+      "text": "Name des Sees am Aglior, Anzahl der Zentaurenstämme sowie Ort und Rhythmus ihrer Zusammenkünfte sind bisher nicht festgelegt. Keine Namen, Zahlen oder Orte erfinden."
+    },
+    {
+      "title": "Reiseregeln – Gelände",
+      "text": "Ein Hexagon entspricht ungefähr einem Tag Fussreise; genaue Auswirkungen von Wald und anderem erschwertem Gelände noch nicht festgelegt."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
@@ -3140,5 +3222,6 @@
   "sandboxPolicy": "Aktuelle Session enthält nur konkret vorbereiteten Ablauf. Optionale Encounters werden zentral mit id, act, location, status und scenes gepflegt. Session-Szenen können via encounterId und encounterSceneId auf die Originalblöcke verweisen. Historische Session-Skripte bleiben unverändert. Statuswerte: available, preparing, active, completed, unavailable. Statusannahmen vor Session bestätigen. Ortsbezogene NPCs, Orte, Lore und Hinweise nur bei expliziter Zuordnung oder bestehendem Regionsbezug anzeigen; unzugeordnete Inhalte bleiben allgemein auffindbar.",
   "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
   "namingPolicy": "Die Region heisst ausschliesslich Hufweide.",
-  "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden."
+  "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden.",
+  "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären."
 }
