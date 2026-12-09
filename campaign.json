@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Pablo der Vogelmann importiert",
+  "updated": "09.12.2026 · Welt & Lore erweitert",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -2727,24 +2727,60 @@
   ],
   "lore": [
     {
-      "title": "Existenzebenen",
-      "text": "Existenzebenen sind durch Barrieren getrennt. Portale verbinden sie; an bestimmten Machtorten sind die Grenzen schwächer."
+      "title": "Existenzebenen – Planes of Existence",
+      "text": "Das Universum besteht aus unzähligen Existenzebenen (Planes of Existence), darunter die Ebenen der verschiedenen Elemente, des Lichts, der Dunkelheit sowie die verschiedenen Höllen. Gewisse Ebenen sind über Portale und andere Wege miteinander verbunden. Die meisten sind jedoch durch eine Art Barriere voneinander getrennt."
     },
     {
-      "title": "Erda und Sternenfall",
-      "text": "Erda erreichte einen magisch-technologischen Zenit und ging durch dunkle Mächte unter. Eine entankerte Weltenstadt erreichte Nuevo vor ungefähr 800 Jahren als Sternenfall."
+      "title": "Erda – Höhepunkt der Zivilisation",
+      "text": "Erda war eine von vielen Arten von Leben besiedelte Existenzebene. Ihre Zivilisation erreichte den Zenit der magischen und technischen Möglichkeiten innerhalb der Fantasy- und D&D-Regeln.\n\nZu ihren Errungenschaften gehörten fliegende Städte, Unterwasserstädte, Portale zwischen Städten und Kontinenten, mechanische Kampfmaschinen und magische Relikte, welche die Realität nach ihren Vorstellungen beugten. Die Bewohner begannen, wie die Götter selbst zu leben."
     },
     {
-      "title": "Konflikt und nordöstliches Tor",
-      "text": "Auf den Sternenfall folgten 500 Jahre Verteidigung. Ein nordöstliches Tor und eine Invasion gehören zur Weltgeschichte."
+      "title": "Erda – Krieg, Untergang und Flucht",
+      "text": "Der gewaltige Reichtum und das Wissen der Zivilisation zogen böse Mächte an. Über viele Jahrtausende kämpfte die Bevölkerung Erdas gegen eine Übermacht dunkler Mächte, die zunehmend die Oberhand gewann.\n\nDie Weisesten und Mächtigsten planten deshalb die Flucht von Erda. So viele Teile der Bevölkerung wie möglich versammelten sich in der gewaltigen Metropole, dem Herzen ihrer Zivilisation.\n\nWährend der finalen Schlacht wurde die Stadt durch ein magisches Ritual aus der Realität ihrer Ebene entankert und durch Zeit und Raum geschleudert. Das Ritual konnte in den letzten Stunden nicht vollständig fehlerfrei durchgeführt werden."
     },
     {
-      "title": "Magie und Götter",
-      "text": "Magische Regeln können sich zwischen Ebenen unterscheiden. Götter stehen mit Glauben und Macht in Verbindung."
+      "title": "Nuevo – Kontinent und Ureinwohner",
+      "text": "Nuevo ist ein Kontinent auf einer fernen, riesigen Welt. Verschiedene kleinere Völker bewohnen diese noch wilden, gefährlichen, aber auch wunderschönen und fantastischen Lande."
     },
     {
-      "title": "Hufebene",
-      "text": "Das Karten-Hexraster entspricht ungefähr einem Tag Fussreise; schwieriges Gelände verlängert die Reisezeit."
+      "title": "Ebenenbarrieren, Intrusionen und Machtorte",
+      "text": "Auf Nuevo sind die Barrieren zu anderen Existenzebenen besonders schwach. Deshalb kommt es immer wieder zu Intrusionen aus anderen Ebenen.\n\nEs gibt verschiedene Machtorte, an denen die Barrieren besonders schwach sind und sich andere Existenzebenen regelrecht physisch und magisch manifestieren."
+    },
+    {
+      "title": "Sternenfall – Ankunft der Weltenstadt",
+      "text": "Vor 800 Jahren wurde die Ebenenbarriere im Nordosten Nuevos durch die aus Erda geflohene Weltenstadt regelrecht durchbrochen. Die Stadt krachte in die neue Ebene und kam am Fusse eines gewaltigen Berges zum Stillstand. Die Ureinwohner nannten die Weltenstadt Sternenfall.\n\nDas Ritual, welches die Flucht aus Erda ermöglicht hatte, schwächte die Ebenenbarrieren in diesem Teil der neuen Welt erheblich."
+    },
+    {
+      "title": "Das nordöstliche Tor und der Verteidigungskrieg",
+      "text": "Nordöstlich der Weltenstadt öffnete sich nach ihrer Ankunft ein Tor, aus welchem fortlaufend die Mächte des Bösen strömten.\n\nZusätzlich verhielten sich die Regeln der Magie auf der neuen Existenzebene anders als auf Erda. Die Neuankömmlinge mussten deshalb den grössten Teil ihrer Ressourcen in die Verteidigung der Weltenstadt investieren.\n\n500 Jahre bekämpften sie die dunklen Mächte, bis sich die Situation stabilisierte. Die Invasion aus dem Nordosten dauert weiterhin an."
+    },
+    {
+      "title": "Die Ausbreitung der Neuankömmlinge",
+      "text": "Erst nach 500 Jahren Verteidigung begann sich die Bevölkerung auszubreiten. Sie bestand hauptsächlich aus Menschen, Elfen und Zwergen sowie zu kleineren Teilen aus Halblingen, Orks, Gnomen, Dragonborn und Tieflingen.\n\nSüden: Die naturliebenden Völker, angeführt von den weisen Elfen, zogen in Richtung der blühenden Wälder und Wiesen.\n\nNorden: Die eifrigen Zwerge und andere tüftelnde Spezies zogen in die kalten, aber erzreichen Berge.\n\nDie Menschen und andere Völker suchten ihr Glück am anderen Horizont, weg von der anhaltenden Invasion aus dem Nordosten."
+    },
+    {
+      "title": "Magie – Gesetzmässigkeiten der Ebenen",
+      "text": "Die Regeln der Magie verhalten sich nicht auf jeder Existenzebene gleich. Die Neuankömmlinge mussten nach dem Sternenfall feststellen, dass sich die Magie auf ihrer neuen Ebene anders verhielt als auf Erda. Konkrete Unterschiede wurden noch nicht näher definiert."
+    },
+    {
+      "title": "Götter, Titanen und Glauben",
+      "text": "Mächtige Wesen, Titanen und Götter wandeln auf dieser magischen Welt. Je mehr Macht und/oder Glauben in einem Wesen steckt, desto mächtiger kann es sein.\n\nEin Wesen mit gewaltiger Stärke und Wissen kann selbst ohne Gläubige eine Art Gottheit sein. Umgekehrt kann ein gewöhnlicher Mensch durch den Glauben vieler Anhänger zu Stärke und Macht gelangen.\n\nGlauben und Macht stehen in einem ewigen Vortex. Wer Glauben und Macht vereint, kann zu einer wahren Gottheit aufsteigen.\n\nDa sich viele Gläubige aus der Weltenstadt nun auf dieser Existenzebene befinden, manifestieren sich durch ihren Glauben auch ihre alten Götter auf dieser Ebene."
+    },
+    {
+      "title": "Historische Zeitlinie",
+      "text": "Vor dem Sternenfall: Erda erreicht den magisch-technischen Zenit; jahrtausendelanger Krieg gegen dunkle Mächte; Vorbereitung der Flucht.\n\nVor 800 Jahren: Flucht der Weltenstadt, Ankunft auf Nuevo und Öffnung des nordöstlichen Tors.\n\nVor 800 bis 300 Jahren: 500 Jahre Verteidigung der Weltenstadt.\n\nVor rund 300 Jahren: Stabilisierung der Situation und Beginn der Ausbreitung der Neuankömmlinge.\n\nGegenwart: Die Invasion aus dem Nordosten dauert an.\n\nDie Angabe von rund 300 Jahren ergibt sich rechnerisch aus den festgelegten 800 und 500 Jahren."
+    },
+    {
+      "title": "Hufweide – Landschaft und Reise",
+      "text": "Die Hufweide ist eine gewaltige grüne Ebene und der aktuelle Aufenthaltsort der Spielergruppe. Das Skript zu Session 1 beschreibt saftige Weiden, Blumenwiesen und Felder mit Gräsern, die teilweise zwei- bis dreimal so hoch wie die Charaktere sind.\n\nDie aktuelle Weltkarte ist Nuevo, Version 13, mit und ohne Reise-Hexraster. Ein Hexagon entspricht ungefähr einem Tag Fussreise. Wälder und anderes erschwertes Gelände können die Reise verlängern. Genaue Geländemodifikatoren sind noch nicht festgelegt."
+    },
+    {
+      "title": "Konvergenzsturm – Beobachtete und mögliche Phänomene",
+      "text": "Das Skript zu Session 1 beschreibt einen Sturm mit farbigem Wetterleuchten, wechselnden Eiswinden und warmen Böen, unnatürlichen Wolkenformen und Erschütterungen.\n\nAls mögliche individuelle Survival-Ereignisse sind unter anderem ein stehenbleibender Blitz, vom Himmel fallende Fische und ein Wal, fliehende Zentauren, ein wärmender Sonnenstrahl, ein Insektenschwarm, ein Riese aus einer Erdspalte und ein landender Pegasus vorgesehen.\n\nZum geplanten Höhepunkt gehören ein rotgoldener Drache, Tore mit kämpfenden Dämonen und Teufeln, ein gigantisches Auge sowie ein Feuerblitztornado, der sich in einen Wasserstrudel verwandelt.\n\nDiese Angaben stammen aus dem Session-1-Skript. Nicht jedes mögliche Ereignis ist als tatsächlich erlebt bestätigt."
+    },
+    {
+      "title": "Das mysteriöse Objekt – bisherige Beschreibung",
+      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen."
     }
   ],
   "encounters": [
