@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Gizmo als aktueller Sphärenträger bestätigt",
+  "updated": "09.12.2026 · Sphärenmechanik: Austritt im Kampf bestätigt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -34,6 +34,10 @@
             {
               "type": "character",
               "text": "Dieses Mal können die Charaktere die Sphäre aus eigenem Willen verlassen und wieder betreten."
+            },
+            {
+              "type": "gm",
+              "text": "Beim freiwilligen Verlassen der Sphäre im Kampf erfolgt der Austritt auf ein Feld innerhalb von 5 ft. um den Träger. Danach steht in diesem Zug kein Movement mehr zur Verfügung; Action und Bonus Action bleiben verfügbar."
             },
             {
               "type": "gm",
@@ -2825,7 +2829,7 @@
     },
     {
       "title": "Das mysteriöse Objekt – bisherige Beschreibung",
-      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktueller Träger der Sphäre: Gizmo.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nNeue vorgesehene Mechanik: Die Charaktere können die Sphäre aus eigenem Willen verlassen und wieder betreten. Im Inneren haben sie nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nDiese neuen Ereignisse sind für Session 3 vorgesehen, nicht als bereits ausgespielt bestätigt. Die allgemeinen Aktionskosten der neuen Mechanik sind noch nicht festgelegt.",
+      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktueller Träger der Sphäre: Gizmo.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nNeue vorgesehene Mechanik: Die Charaktere können die Sphäre aus eigenem Willen verlassen und wieder betreten. Im Inneren haben sie nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nDiese neuen Ereignisse sind für Session 3 vorgesehen, nicht als bereits ausgespielt bestätigt. Die Kampfregel für das freiwillige Verlassen ist bestätigt: Beim freiwilligen Verlassen der Sphäre im Kampf erfolgt der Austritt auf ein Feld innerhalb von 5 ft. um den Träger. Danach steht in diesem Zug kein Movement mehr zur Verfügung; Action und Bonus Action bleiben verfügbar. Kosten und Voraussetzungen des Betretens sind noch nicht festgelegt.",
       "category": "Kampagnen-Lore",
       "location": "Hufweide",
       "sceneIds": [
@@ -3206,7 +3210,7 @@
     {
       "title": "Sphäre – Mechanik",
       "location": "Hufweide",
-      "text": "Gelten die bisherigen Kampfregeln beim Austritt (innerhalb 5 ft. vom Träger, danach kein Movement, Action und Bonus Action verfügbar) auch nach dem neuen freiwilligen Betreten/Verlassen? Kosten und Voraussetzungen des Betretens sowie Grenzen der Selbstkontrolle im Inneren noch nicht näher festgelegt."
+      "text": "Kosten und Voraussetzungen des Betretens sowie Grenzen der Selbstkontrolle im Inneren noch nicht näher festgelegt. Die Regeln für den freiwilligen Austritt im Kampf sind bestätigt."
     },
     {
       "title": "Hufweide – noch nicht definierte Details",
