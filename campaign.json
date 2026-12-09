@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Titianella, Sunwuko, Rodrik und Tilly importiert",
+  "updated": "09.12.2026 · Pablo der Vogelmann importiert",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -2374,7 +2374,328 @@
     },
     {
       "title": "Pablo der Vogelmann",
-      "text": "Komplett eigene Homebrew-Klasse; Klassenname und Mechaniken folgen mit dem Charakterbogen."
+      "text": "Aarakocra · Sorcerer 2 – Untamed Echo (Wild Magic MM, Homebrew) · Escaped Curiosity · Chaotic Good",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "12"
+          ],
+          [
+            "Max. HP",
+            "11"
+          ],
+          [
+            "Initiative",
+            "+2"
+          ],
+          [
+            "Passive Perception",
+            "11"
+          ],
+          [
+            "Passive Insight",
+            "13"
+          ],
+          [
+            "Passive Investigation",
+            "9"
+          ],
+          [
+            "Spell Save DC",
+            "14"
+          ],
+          [
+            "Spell Attack",
+            "+6"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "30 ft."
+          ],
+          [
+            "Flying",
+            "30 ft. (Bogen; strittig)"
+          ],
+          [
+            "Hit Dice",
+            "2d6"
+          ],
+          [
+            "Sorcery Points",
+            "2"
+          ],
+          [
+            "Tides of Chaos",
+            "2 / LR"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "9",
+            "−1"
+          ],
+          [
+            "DEX",
+            "15",
+            "+2"
+          ],
+          [
+            "CON",
+            "17",
+            "+3"
+          ],
+          [
+            "INT",
+            "8",
+            "−1"
+          ],
+          [
+            "WIS",
+            "13",
+            "+1"
+          ],
+          [
+            "CHA",
+            "18",
+            "+4"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR −1 · DEX +2 · CON +5 (P) · INT −1 · WIS +1 · CHA +6 (P)"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Deception +6 · Insight +3 · Performance +6 · Persuasion +6"
+              ],
+              [
+                "Weitere Skills",
+                "Acrobatics +2 · Animal Handling +1 · Arcana −1 · Athletics −1 · History −1 · Intimidation +4 · Investigation −1 · Medicine +1 · Nature −1 · Perception +1 · Religion −1 · Sleight of Hand +2 · Stealth +2 · Survival +1"
+              ],
+              [
+                "Weapons",
+                "Light Crossbow · Dagger · Dart · Quarterstaff · Sling"
+              ],
+              [
+                "Sprachen",
+                "Common · Primordial"
+              ],
+              [
+                "Resistenzen / Immunitäten",
+                "Keine im Export eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Homebrew · Untamed Echo (Wild Magic MM)",
+            "rows": [
+              [
+                "Sorcerous Origin",
+                "Untamed Echo (Wild Magic MM) laut PDF; Sorcerer-Grundklasse 2014, kampagnenspezifische Homebrew-Fähigkeiten."
+              ],
+              [
+                "Chaos Magic",
+                "Zusätzliche Zauber, die nicht zu den bekannten Sorcerer-Zaubern zählen: Color Spray und Shield (laut Zauberliste)."
+              ],
+              [
+                "Wild Magic Surge",
+                "Unkontrollierter Ausbruch magischer Energie; momentan durch Tides of Chaos ausgelöst. Weitere Auslöser können später hinzukommen."
+              ],
+              [
+                "Tides of Chaos",
+                "2 / Long Rest · No Action. Wilde Magie bis an ihre Grenzen treiben, um Erfolg zu erzwingen; die Macht hat ihren Preis. Genaue Auslösung, Würfelmechanik, Preis und Surge-Tabelle im PDF nicht definiert; separate Homebrew-Referenz erforderlich."
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Spellcasting · PHB 101",
+                "CHA · DC 14 · Attack +6. Arcane Focus: Messingring mit Kettenrest am Bein."
+              ],
+              [
+                "Font of Magic · PHB 101",
+                "2 Sorcery Points / Long Rest. Umwandlung von Slots und Sorcery Points per Bonus Action."
+              ],
+              [
+                "Aarakocra · MotM 6",
+                "Medium · Humanoid · Walking 30 ft. · Standardflug laut Bogen 30 ft., nicht mit Medium oder Heavy Armor. Flugregel aufgrund Hintergrund und SL-Notiz ungeklärt (siehe unten)."
+              ],
+              [
+                "Wind Caller · MotM 6",
+                "Gust of Wind 1 / Long Rest ohne Materialkomponente, auch mit Slots ab Grad 2 laut Feature-Text. Zauber fehlt in aktueller Zauberliste; Verfügbarkeit auf Level 2 und gewähltes Attribut nicht aus PDF eindeutig ableitbar, zur Prüfung."
+              ],
+              [
+                "Talons",
+                "+1 · 1d6−1 Slashing"
+              ],
+              [
+                "Quarterstaff",
+                "+1 · 1d6−1 Bludgeoning · Versatile"
+              ],
+              [
+                "Unarmed Strike",
+                "+1 · 0 Bludgeoning"
+              ],
+              [
+                "Chill Touch",
+                "+6 · 1d8 Necrotic"
+              ],
+              [
+                "Fire Bolt",
+                "+6 · 1d10 Fire"
+              ],
+              [
+                "Shocking Grasp",
+                "+6 · 1d8 Lightning"
+              ]
+            ]
+          },
+          {
+            "title": "Homebrew · Flügel (SL-Freigabe offen)",
+            "rows": [
+              [
+                "Widerspruch",
+                "Statblock nennt 30 ft. Flying; Hintergrund beschreibt Pablo als flugunfähig. Seite 3 enthält einen ausdrücklichen Vorschlag zur Absprache mit dem DM."
+              ],
+              [
+                "Vorgeschlagene Ersatzregel (nicht bestätigt)",
+                "Keine Aarakocra-Flugbewegung. Kein Fallschaden; Landung auf den Füssen. 1 / Short Rest per Flügelschlag bis zu 15 ft. weit oder 10 ft. hoch abstossen."
+              ]
+            ]
+          },
+          {
+            "title": "Spells · 3 Slots (Grad 1)",
+            "rows": [
+              [
+                "Chill Touch · Cantrip",
+                "PHB 221 · +6 · 1 Action · 120 ft. · 1 Runde"
+              ],
+              [
+                "Fire Bolt · Cantrip",
+                "PHB 242 · +6 · 1 Action · 120 ft."
+              ],
+              [
+                "Shocking Grasp · Cantrip",
+                "PHB 275 · +6 · 1 Action · Touch"
+              ],
+              [
+                "True Strike · Cantrip",
+                "PHB 284 · 1 Action · 30 ft. · Concentration bis 1 Runde"
+              ],
+              [
+                "Magic Missile",
+                "PHB 257 · 1 Action · 120 ft."
+              ],
+              [
+                "Witch Bolt",
+                "PHB 289 · +6 · 1 Action · 30 ft. · Concentration bis 1 Minute"
+              ],
+              [
+                "Sleep",
+                "PHB 276 · 1 Action · 90 ft. / 20-ft. Sphere · 1 Minute"
+              ],
+              [
+                "Color Spray · Chaos Magic",
+                "PHB 222 · stets vorbereitet · 1 Action · Self / 15-ft. Cone · 1 Runde"
+              ],
+              [
+                "Shield · Chaos Magic",
+                "PHB 275 · stets vorbereitet · Reaction · Self · 1 Runde"
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & Aussehen",
+            "rows": [
+              [
+                "Aussehen",
+                "Männlich · Medium · 180 cm · Gewicht 50 (Einheit nicht angegeben) · bernsteingelbe Augen mit schmalen Pupillen · leuchtend scharlachrotes, blaues und gelbes Gefieder. Alter nicht angegeben."
+              ],
+              [
+                "Escaped Curiosity",
+                "Pablo kennt seinen wahren Namen nicht. Er wurde wegen seines auffälligen Gefieders in einem Wanderzirkus als Attraktion in einem zu kleinen Käfig gehalten. Seine Schwungfedern wurden regelmässig gestutzt. Ein mitfühlender Zirkusmagier half ihm bei der Flucht: Ein Zauberschub liess seine Federn kurzzeitig nachwachsen, sodass er die Gitter durchbrechen und entkommen konnte. Danach fielen die Federn erneut aus; Pablo blieb flugunfähig. Ein ungezähmtes magisches Echo des Rettungszaubers blieb in ihm und erinnert ihn an Freiheit."
+              ],
+              [
+                "Ziele",
+                "Wieder fliegen können und eine eigene Identität sowie einen echten Namen finden."
+              ],
+              [
+                "Persönlichkeit",
+                "Staunt über Alltägliches, sammelt und wiederholt schön klingende Wörter."
+              ],
+              [
+                "Ideal",
+                "Freiheit; niemand soll ein lebendes Wesen besitzen."
+              ],
+              [
+                "Bond",
+                "Der Magier, der ihn befreite; dessen Schicksal ist unbekannt."
+              ],
+              [
+                "Flaws",
+                "Verbeugt sich reflexartig bei Applaus, knabbert nervös am Schnabel; bei Aufregung statisches Knistern und Farbschimmer der Federn."
+              ],
+              [
+                "Organisationen",
+                "Keine. Der Wanderzirkus zieht möglicherweise weiterhin durch die Lande; sein Aufenthaltsort ist unbekannt."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "2 Daggers, Quarterstaff, Light Crossbow, 20 Bolts, Backpack, Arcane Focus (Messingring mit Kettenrest am Bein), Bedroll, Mess Kit, 9 Rations, 50 ft. Hempen Rope, Tinderbox, 10 Torches, Waterskin."
+              ],
+              [
+                "Geld",
+                "6 GP"
+              ],
+              [
+                "Traglast",
+                "69.5 lb. getragen · 135 lb. Encumbered · 270 lb. Push/Drag/Lift laut Export."
+              ],
+              [
+                "Attuned Magic Items",
+                "Keine eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF, Level 2; Current HP nicht eingetragen."
+              ],
+              [
+                "Regelbasis",
+                "2014 + Homebrew. Topple als 2024-Waffenmerkmal nicht aktiv übernommen. Homebrew-Mechaniken und Flügelvorschlag nicht eigenmächtig vervollständigt."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168091596",
+          "source": "Charakter-ID aus PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     }
   ],
   "npcs": [],
@@ -2509,7 +2830,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "8 von 9 Charakterbögen übernommen. Pablo der Vogelmann fehlt noch. Offene Punkte: Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den jeweiligen Charakterdetails."
+      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel, detaillierte Untamed-Echo-Mechaniken / Surge-Tabelle, Wind Caller), Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
