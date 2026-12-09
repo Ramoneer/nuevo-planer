@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Novellia: Schreibweise und offene Fraktionen",
+  "updated": "09.12.2026 · Session 3: Kampfstand der Grung aktualisiert",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2991,7 +2991,7 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs.\n\nBestätigter Stand Ende Session 2: Der violette Anführer und mindestens einer der beiden roten Beschützer leben noch. Die genaue Anzahl der übrigen überlebenden oder besiegten Grung ist unbekannt. Der Kampf nähert sich stark dem Ende; die Grung sind bereits sehr niedergeschlagen."
+              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs.\n\nAktueller Kampfstand zu Beginn von Session 3:\n• Violetter Grung-Anführer – lebt.\n• Ein roter Grung – lebt und schützt den Anführer.\n• Orangefarbener Grung (Bogenschütze) – lebt.\n\nDer Kampf nähert sich stark dem Ende; die Grung sind bereits sehr niedergeschlagen."
             },
             {
               "type": "character",
@@ -3036,7 +3036,7 @@
             },
             {
               "type": "open",
-              "text": "Noch offen: genaue Zahl der überlebenden Grung, bisheriger Verbrauch und aktueller Bestand der Tränke; konkrete Polymorph-Variante."
+              "text": "Noch offen: bisheriger Verbrauch und aktueller Bestand der Tränke; konkrete Polymorph-Variante."
             }
           ]
         },
