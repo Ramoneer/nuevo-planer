@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Al’lalaria Naïlo Charakterbogen importiert",
+  "updated": "09.12.2026 · Gizmo und Cranio Sakral importiert",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -596,7 +596,330 @@
     },
     {
       "title": "Gizmo",
-      "text": ""
+      "text": "Kobold · Artificer 2 · Criminal / Spy · Chaotic Evil",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "12"
+          ],
+          [
+            "Max. HP",
+            "10"
+          ],
+          [
+            "Initiative",
+            "+0"
+          ],
+          [
+            "Passive Perception",
+            "13"
+          ],
+          [
+            "Passive Insight",
+            "11"
+          ],
+          [
+            "Passive Investigation",
+            "16"
+          ],
+          [
+            "Spell Save DC",
+            "14"
+          ],
+          [
+            "Spell Attack",
+            "+6"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "30 ft."
+          ],
+          [
+            "Darkvision",
+            "60 ft."
+          ],
+          [
+            "Hit Dice",
+            "2d8"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "14",
+            "+2"
+          ],
+          [
+            "DEX",
+            "10",
+            "+0"
+          ],
+          [
+            "CON",
+            "11",
+            "+0"
+          ],
+          [
+            "INT",
+            "19",
+            "+4"
+          ],
+          [
+            "WIS",
+            "13",
+            "+1"
+          ],
+          [
+            "CHA",
+            "13",
+            "+1"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR +2 · DEX +0 · CON +2 (P) · INT +6 (P) · WIS +1 · CHA +1"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Deception +3 · Investigation +6 · Perception +3 · Sleight of Hand +2 · Stealth +2"
+              ],
+              [
+                "Weitere Skills",
+                "Acrobatics +0 · Animal Handling +1 · Arcana +4 · Athletics +2 · History +4 · Insight +1 · Intimidation +1 · Medicine +1 · Nature +4 · Performance +1 · Persuasion +1 · Religion +4 · Survival +1"
+              ],
+              [
+                "Armor / Weapons",
+                "Light Armor · Medium Armor · Shields · Firearms · Simple Weapons (laut Bogen)"
+              ],
+              [
+                "Tools",
+                "Carpenter’s Tools · Dice Set · Smith’s Tools · Thieves’ Tools · Tinker’s Tools"
+              ],
+              [
+                "Sprachen",
+                "Common · Goblin"
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Magical Tinkering · TCoE 11",
+                "Bis zu 4 winzige nichtmagische Gegenstände gleichzeitig mit Licht, kurzer Tonaufnahme, Geruch/Geräusch oder statischem Bild/Text versehen."
+              ],
+              [
+                "Infuse Item · TCoE 12",
+                "Bis zu 2 gleichzeitig infundierte Gegenstände; Infusionen nach Long Rest anwenden. Bekannte und aktive Infusionen im Export nicht konkret benannt."
+              ],
+              [
+                "Spellcasting · TCoE 11",
+                "INT; vorbereitete Ritualzauber als Ritual möglich; Thieves’ Tools oder Artisan’s Tools als Fokus laut Bogen."
+              ],
+              [
+                "Draconic Cry · MotM 25",
+                "Bonus Action · 2 / Long Rest · Gegner innerhalb 10 ft., die den Ruf hören: Angriffe von Gizmo und Verbündeten gegen sie mit Advantage bis zum Beginn seines nächsten Zuges."
+              ],
+              [
+                "Kobold Legacy: Craftiness · MotM 25",
+                "Zusätzliche Skill-Proficiency; konkrete Auswahl nicht separat ausgewiesen. Small · Humanoid · Darkvision 60 ft."
+              ],
+              [
+                "Light Crossbow",
+                "+2 · 1d8 Piercing · 80/320 ft."
+              ],
+              [
+                "Dagger",
+                "+4 · 1d4+2 Piercing · 20/60 ft."
+              ],
+              [
+                "Handaxe",
+                "+4 · 1d6+2 Slashing · 20/60 ft."
+              ],
+              [
+                "Unarmed Strike",
+                "+4 · 3 Bludgeoning"
+              ],
+              [
+                "Resistenzen / Immunitäten",
+                "Keine eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Spells · 2 Slots (Grad 1)",
+            "rows": [
+              [
+                "Mending · Cantrip",
+                "PHB 259 · 1 min. · Touch"
+              ],
+              [
+                "Mage Hand · Cantrip",
+                "PHB 256 · 1 Action · 30 ft. · 1 min."
+              ],
+              [
+                "Zauberliste",
+                "Die folgenden Grad-1-Zauber sind im Export nicht als vorbereitet markiert."
+              ],
+              [
+                "Catapult",
+                "EE 150 · DEX DC 14 · 1 Action · 60 ft."
+              ],
+              [
+                "Snare",
+                "XGtE 165 · DEX DC 14 · 1 min. · Touch · 8 Stunden"
+              ],
+              [
+                "Identify [R]",
+                "PHB 252 · 1 min. · Touch"
+              ],
+              [
+                "Grease",
+                "PHB 246 · DEX DC 14 · 60 ft. · 1 min."
+              ],
+              [
+                "Alarm [R]",
+                "PHB 211 · 30 ft. · 8 Stunden (Export: 11 min.)"
+              ],
+              [
+                "Cure Wounds",
+                "PHB 230 · Touch"
+              ],
+              [
+                "Detect Magic [R]",
+                "PHB 231 · Concentration bis 10 min."
+              ],
+              [
+                "Disguise Self",
+                "PHB 233 · Self · 1 Stunde"
+              ],
+              [
+                "Expeditious Retreat",
+                "PHB 238 · Bonus Action · Concentration bis 10 min."
+              ],
+              [
+                "Faerie Fire",
+                "PHB 239 · DEX DC 14 · 60 ft. · Concentration bis 1 min."
+              ],
+              [
+                "False Life",
+                "PHB 239 · Self · 1 Stunde"
+              ],
+              [
+                "Feather Fall",
+                "PHB 239 · Reaction · 60 ft. · 1 min."
+              ],
+              [
+                "Jump",
+                "PHB 254 · Action · Touch · 1 min."
+              ],
+              [
+                "Longstrider",
+                "PHB 256 · Touch · 1 Stunde"
+              ],
+              [
+                "Purify Food and Drink [R]",
+                "PHB 270 · 10 ft."
+              ],
+              [
+                "Sanctuary",
+                "PHB 272 · WIS DC 14 · Bonus Action · 30 ft. · 1 min."
+              ],
+              [
+                "Absorb Elements",
+                "EE 150 · Reaction · Self · 1 Runde"
+              ],
+              [
+                "Tasha’s Caustic Brew",
+                "TCoE 115 · DEX DC 14 · Self / 30-ft. Line · Concentration bis 1 min."
+              ],
+              [
+                "Regelprüfung",
+                "2024-Duplikate ausgeschlossen; Quick Clothier (DDBD) bis zur Freigabe nicht übernommen."
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & Aussehen",
+            "rows": [
+              [
+                "Aussehen",
+                "Männlich · 12 Jahre · Small · 75 cm · Gewicht im Export: 66 (Einheit nicht angegeben) · rote Haut · schwarze Augen."
+              ],
+              [
+                "Der Kobold, der nicht dazugehören wollte",
+                "Einziger Kobold in einem Goblin-Clan in den Bergen vor einer mittelalterlichen Insel. Der Clan überfiel die Insel und umliegende Dörfer; Magie wird dort verachtet, möglicherweise gefürchtet. Gizmo fühlte sich fremd und baute lieber Maschinen und improvisierte Erfindungen aus Schrott. Er blieb aus Überlebensgründen, wollte jedoch seine eigene Identität finden."
+              ],
+              [
+                "Magisches Mal",
+                "Das Mal begann sich zu verändern. Eine unbekannte Macht zieht ihn aus seiner Heimat fort. Herkunft und Ziel sind ungeklärt."
+              ],
+              [
+                "Persönlichkeit",
+                "Spricht schnell, nicht immer verständlich; denkt schnell und handelt oft impulsiv. Begeistert von Mechanik und Magie. Der Hintergrundtext bricht am Ende ab."
+              ],
+              [
+                "Offene Punkte",
+                "Name der Stadt/Insel, Einstellung zur Magie und Ursprung des Mals noch offen."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "Studded Leather, Dagger, Handaxe, Light Crossbow, 20 Bolts, Backpack, Common Clothes, 2 Crowbars, Thieves’ Tools, 10 Pitons, 9 Rations, 50 ft. Hempen Rope, Tinderbox, 10 Torches, Waterskin."
+              ],
+              [
+                "Besondere Gegenstände",
+                "Scharlachrote Feder und Blatt von Aelyssras Kleidung – jeweils zweimal im Export aufgeführt; tatsächliche Menge offen."
+              ],
+              [
+                "Geld",
+                "15 GP"
+              ],
+              [
+                "Traglast",
+                "88 lb. getragen; Grenzwerte im Export 0 lb., nicht als gültig übernommen."
+              ],
+              [
+                "Attuned Magic Items",
+                "Keine eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF · Level 2 · Current HP leer."
+              ],
+              [
+                "2014-Regelbasis",
+                "2024-Waffenmeisterschaften Slow, Nick und Vex nicht übernommen; Charakterwerte unverändert. Subklasse noch nicht angegeben. Firearms-Proficiency laut Export, Einsatz nach SL-Freigabe."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168091713",
+          "source": "Charakter-ID aus PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     },
     {
       "title": "Titianella",
@@ -943,7 +1266,209 @@
     },
     {
       "title": "Cranio Sakral",
-      "text": ""
+      "text": "Tabaxi · Barbarian 2 · Athlete",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "16"
+          ],
+          [
+            "Max. HP",
+            "21"
+          ],
+          [
+            "Initiative",
+            "+2"
+          ],
+          [
+            "Passive Perception",
+            "11"
+          ],
+          [
+            "Passive Insight",
+            "9"
+          ],
+          [
+            "Passive Investigation",
+            "8"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "30 ft."
+          ],
+          [
+            "Climbing",
+            "30 ft."
+          ],
+          [
+            "Darkvision",
+            "60 ft."
+          ],
+          [
+            "Hit Dice",
+            "2d12"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "18",
+            "+4"
+          ],
+          [
+            "DEX",
+            "14",
+            "+2"
+          ],
+          [
+            "CON",
+            "18",
+            "+4"
+          ],
+          [
+            "INT",
+            "7",
+            "−2"
+          ],
+          [
+            "WIS",
+            "9",
+            "−1"
+          ],
+          [
+            "CHA",
+            "13",
+            "+1"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR +6 (P) · DEX +2 · CON +6 (P) · INT −2 · WIS −1 · CHA +1"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Acrobatics +4 · Animal Handling +1 · Athletics +6 · Perception +1 · Stealth +4 · Survival +1"
+              ],
+              [
+                "Weitere Skills",
+                "Arcana −2 · Deception +1 · History −2 · Insight −1 · Intimidation +1 · Investigation −2 · Medicine −1 · Nature −2 · Performance +1 · Persuasion +1 · Religion −2 · Sleight of Hand +2"
+              ],
+              [
+                "Armor / Weapons",
+                "Light Armor · Medium Armor · Shields · Martial Weapons · Simple Weapons"
+              ],
+              [
+                "Tools",
+                "Vehicles (Land)"
+              ],
+              [
+                "Sprachen",
+                "Common · Common Sign Language · Loxodon"
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Rage · PHB 48",
+                "2 / Long Rest · Bonus Action · bis 1 min. · Advantage auf STR-Checks und STR-Saves · +2 Schaden bei STR-Nahkampfwaffenangriffen · Resistance gegen Bludgeoning, Piercing, Slashing. Kein Zaubern oder Konzentration. Endet vorzeitig bei Bewusstlosigkeit oder wenn seit dem letzten Zug weder feindliche Kreatur angegriffen noch Schaden erlitten wurde; freiwillig per Bonus Action beendbar."
+              ],
+              [
+                "Unarmored Defense · PHB 48",
+                "AC 16 ohne Rüstung, ggf. Schildbonus zusätzlich."
+              ],
+              [
+                "Reckless Attack · PHB 48",
+                "Bei erstem Angriff im eigenen Zug wählbar: Advantage auf STR-Nahkampfwaffenangriffe in diesem Zug; Angriffe gegen Cranio mit Advantage bis zu seinem nächsten Zug."
+              ],
+              [
+                "Danger Sense · PHB 48",
+                "Advantage auf DEX-Saves gegen sichtbare Effekte, sofern nicht Blinded, Deafened oder Incapacitated."
+              ],
+              [
+                "Feline Agility · MotM 33",
+                "Bewegung im Kampf für den Zug verdoppeln; erneute Nutzung erst nach einem eigenen Zug mit 0 ft. Bewegung."
+              ],
+              [
+                "Tabaxi · MotM 33",
+                "Medium · Humanoid · Walking/Climbing 30 ft. · Darkvision 60 ft. · Cat’s Talent (Perception und Stealth)."
+              ],
+              [
+                "Cat’s Claws",
+                "+6 · 1d6+4 Slashing"
+              ],
+              [
+                "Unarmed Strike",
+                "+6 · 5 Bludgeoning"
+              ],
+              [
+                "Resistenzen",
+                "Bludgeoning, Piercing und Slashing während Rage; keine weiteren eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & Aussehen",
+            "rows": [
+              [
+                "Background",
+                "Athlete · Medium. Keine weiteren Angaben zu Biografie, Ausrichtung oder Aussehen im PDF."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "4 Javelins, Spear, Whip, Backpack, Traveler’s Clothes, Pouch, Bedroll, Mess Kit, 10 Rations, 50 ft. Hempen Rope, Tinderbox, 10 Torches, Waterskin."
+              ],
+              [
+                "Geld",
+                "10 GP"
+              ],
+              [
+                "Traglast",
+                "78 lb. getragen; Grenzwerte im Export 0 lb., nicht als gültig übernommen."
+              ],
+              [
+                "Attuned Magic Items",
+                "Keine eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF · Level 2 · Current HP leer."
+              ],
+              [
+                "Zauber / Subklasse",
+                "Keine Zauber eingetragen; Subklasse nicht angegeben."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168399813",
+          "source": "Charakter-ID aus PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     },
     {
       "title": "Pablo der Vogelmann",
@@ -1082,7 +1607,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "2 von 9 Charakterbögen übernommen. Die übrigen vollständigen Bögen fehlen noch."
+      "text": "4 von 9 Charakterbögen übernommen. Die übrigen vollständigen Bögen fehlen noch."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014)",
