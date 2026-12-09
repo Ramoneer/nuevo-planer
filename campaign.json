@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Pablo: Flugstatus und Ausarbeitungsstand Untamed Echo bestätigt",
+  "updated": "09.12.2026 · Ti: Level 2 bestätigt, neuer Charakterbogen ausstehend",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -1033,7 +1033,7 @@
     },
     {
       "title": "Titianella \"Ti\"",
-      "text": "Tabaxi · Bard 3 – College of Swords · Entertainer · Chaotic Neutral",
+      "text": "Tabaxi · Bard 2 (bestätigt; aktualisierter Bogen ausstehend) · Entertainer · Chaotic Neutral",
       "sheet": {
         "stats": [
           [
@@ -1042,7 +1042,7 @@
           ],
           [
             "Max. HP",
-            "19"
+            "Offen (alter Level-3-Bogen: 19)"
           ],
           [
             "Initiative",
@@ -1070,7 +1070,7 @@
           ],
           [
             "Hit Dice",
-            "3d8"
+            "2d8 (Bard 2; neuer Bogen ausstehend)"
           ],
           [
             "Climbing",
@@ -1139,7 +1139,7 @@
               ],
               [
                 "Armor / Weapons",
-                "Light Armor · Medium Armor · Hand Crossbow, Longsword, Rapier, Scimitar, Shortsword, Simple Weapons"
+                "Light Armor · Hand Crossbow, Longsword, Rapier, Shortsword, Simple Weapons (bisheriger Bogen; zusätzliche College-of-Swords-Proficiencies nicht aktiv, neuer Bogen ausstehend)."
               ],
               [
                 "Tools",
@@ -1165,6 +1165,31 @@
               [
                 "Song of Rest · PHB 54",
                 "Bei Short Rest mit Hit Dice zusätzliche 1d6 HP für Ti bzw. hörende Verbündete."
+              ],
+              [
+                "Tabaxi · VGtM",
+                "Darkvision 60 ft. · Climbing 20 ft. · Cat’s Talent (Perception, Stealth) · Feline Agility: Bewegung für einen Zug verdoppeln, erneute Nutzung nach Zug mit 0 ft. Bewegung."
+              ],
+              [
+                "Light Crossbow",
+                "+5 · 1d8+3 Piercing · 80/320 ft."
+              ],
+              [
+                "Claws",
+                "+3 · 1d4+1 Slashing"
+              ],
+              [
+                "Unarmed Strike",
+                "+3 · 2 Bludgeoning"
+              ]
+            ]
+          },
+          {
+            "title": "Alter Level-3-Bogen · derzeit nicht aktiv",
+            "rows": [
+              [
+                "Hinweis",
+                "Ti ist bestätigt wieder Level 2. College of Swords und die folgenden Level-3-Einträge gelten nach dem 2014-Grundregelwerk derzeit nicht als aktive Fähigkeiten; neuer Bogen ausstehend."
               ],
               [
                 "Expertise · PHB 54",
@@ -1193,22 +1218,6 @@
               [
                 "Mobile Flourish",
                 "Zusatzschaden; Ziel bis zu 5 ft. + Inspiration-Wurf wegstossen. Reaction für Bewegung bis Walking Speed auf freien Platz innerhalb 5 ft. des Ziels."
-              ],
-              [
-                "Tabaxi · VGtM",
-                "Darkvision 60 ft. · Climbing 20 ft. · Cat’s Talent (Perception, Stealth) · Feline Agility: Bewegung für einen Zug verdoppeln, erneute Nutzung nach Zug mit 0 ft. Bewegung."
-              ],
-              [
-                "Light Crossbow",
-                "+5 · 1d8+3 Piercing · 80/320 ft."
-              ],
-              [
-                "Claws",
-                "+3 · 1d4+1 Slashing"
-              ],
-              [
-                "Unarmed Strike",
-                "+3 · 2 Bludgeoning"
               ]
             ]
           },
@@ -1272,7 +1281,7 @@
             "rows": [
               [
                 "Stand",
-                "D&D Beyond PDF · Level 3 (abweichend von bisherigen Level-2-Bögen, unverändert übernommen). Current HP leer."
+                "Level 2 vom SL am 09.12.2026 bestätigt. Vorliegendes PDF zeigt noch Level 3. Übrige Werte sind vorläufig aus diesem älteren Bogen übernommen; aktualisiertes PDF, insbesondere HP und Zauberliste, ausstehend."
               ],
               [
                 "Regelbasis",
@@ -3219,7 +3228,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel / Flugentwicklung in Ausarbeitung, Untamed Echo vom Spieler soweit fertig ausgearbeitet – vollständige Regelreferenz und Surge-Tabelle für den Planer noch beschaffen, Wind Caller), Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
+      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel / Flugentwicklung in Ausarbeitung, Untamed Echo vom Spieler soweit fertig ausgearbeitet – vollständige Regelreferenz und Surge-Tabelle für den Planer noch beschaffen, Wind Caller), Ti (Level 2 bestätigt; aktualisiertes PDF mit HP und Zauberliste ausstehend; Level-3-Fähigkeiten derzeit nicht aktiv), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
     },
     {
       "title": "Inkarnate – Kartenanpassungen",
