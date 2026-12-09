@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Session 3 vorbereitet",
+  "updated": "09.12.2026 · 2014-Regelwerk-Verweise ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -23,7 +23,28 @@
             },
             {
               "type": "narrative",
-              "text": "Grung-Gruppe (ursprünglich sechs):\n• Violetter Häuptling (Purple): Flüssigkeit/Matsch.\n• Goldene rechte Hand (Gold): bezaubert, spricht Grung.\n• Zwei rote Zwillinge (Red): essen.\n• Orangefarbener Bogenschütze: fürchtet Verbündete.\n• Blauer Bogenschütze: schreit laut."
+              "text": "Grung-Gruppe (ursprünglich sechs):\n• Violetter Häuptling (Purple): Flüssigkeit/Matsch.\n• Goldene rechte Hand (Gold): bezaubert, spricht Grung.\n• Zwei rote Zwillinge (Red): essen.\n• Orangefarbener Bogenschütze: fürchtet Verbündete.\n• Blauer Bogenschütze: schreit laut.",
+              "links": [
+                {
+                  "label": "Grung – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung",
+                  "source": "Volo’s Guide to Monsters · Grung, Grung Elite Warrior, Grung Wildling"
+                },
+                {
+                  "label": "Grung Elite Warrior – Monstersuche",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Elite%20Warrior",
+                  "source": "Volo’s Guide to Monsters · Legacy"
+                },
+                {
+                  "label": "Grung Wildling – Monstersuche",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Wildling",
+                  "source": "Volo’s Guide to Monsters · Legacy"
+                },
+                {
+                  "label": "Volo’s Guide to Monsters – digitales Regelwerk",
+                  "url": "https://www.dndbeyond.com/sources/dnd/vgtm"
+                }
+              ]
             },
             {
               "type": "loot",
@@ -81,7 +102,14 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Er kann eingeschüchtert werden, aber auch wütend reagieren."
+              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Er kann eingeschüchtert werden, aber auch wütend reagieren.",
+              "links": [
+                {
+                  "label": "Cyclops – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Cyclops",
+                  "source": "Monster Manual (2014)"
+                }
+              ]
             },
             {
               "type": "loot",
@@ -95,7 +123,14 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Spined Devils plündern das Schlachtfeld. Die Gruppe hat sich bereits unentdeckt angenähert und sich wegen der Spined Devils wieder zurückgezogen."
+              "text": "Spined Devils plündern das Schlachtfeld. Die Gruppe hat sich bereits unentdeckt angenähert und sich wegen der Spined Devils wieder zurückgezogen.",
+              "links": [
+                {
+                  "label": "Spined Devil – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Spined%20Devil",
+                  "source": "Monster Manual (2014)"
+                }
+              ]
             },
             {
               "type": "loot",
@@ -157,7 +192,28 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "In einem Bach nördlich des Unterschlupfs liegt ein lebender Wal. Sechs Grung untersuchen bzw. stören ihn.\nVioletter Anführer: Purple; Flüssigkeit/Matsch.\nGoldene rechte Hand: Gold; bezaubert, spricht Grung.\nZwei rote Zwillinge: Red; essen.\nOrangefarbener Bogenschütze: Orange; fürchtet Verbündete.\nBlauer Bogenschütze: Blue; schreit laut."
+              "text": "In einem Bach nördlich des Unterschlupfs liegt ein lebender Wal. Sechs Grung untersuchen bzw. stören ihn.\nVioletter Anführer: Purple; Flüssigkeit/Matsch.\nGoldene rechte Hand: Gold; bezaubert, spricht Grung.\nZwei rote Zwillinge: Red; essen.\nOrangefarbener Bogenschütze: Orange; fürchtet Verbündete.\nBlauer Bogenschütze: Blue; schreit laut.",
+              "links": [
+                {
+                  "label": "Grung – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung",
+                  "source": "Volo’s Guide to Monsters · Grung, Grung Elite Warrior, Grung Wildling"
+                },
+                {
+                  "label": "Grung Elite Warrior – Monstersuche",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Elite%20Warrior",
+                  "source": "Volo’s Guide to Monsters · Legacy"
+                },
+                {
+                  "label": "Grung Wildling – Monstersuche",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Wildling",
+                  "source": "Volo’s Guide to Monsters · Legacy"
+                },
+                {
+                  "label": "Volo’s Guide to Monsters – digitales Regelwerk",
+                  "url": "https://www.dndbeyond.com/sources/dnd/vgtm"
+                }
+              ]
             },
             {
               "type": "dialogue",
@@ -201,7 +257,14 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Mögliche Reaktionen: Unsicherheit, Einschüchterung oder Wut."
+              "text": "Ein schlafender Zyklop befindet sich in einer Ziegenherde. Mögliche Reaktionen: Unsicherheit, Einschüchterung oder Wut.",
+              "links": [
+                {
+                  "label": "Cyclops – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Cyclops",
+                  "source": "Monster Manual (2014)"
+                }
+              ]
             },
             {
               "type": "loot",
@@ -215,7 +278,14 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Schlachtfeld mit Spined Devils. Gruppe bereits unentdeckt zurückgewichen."
+              "text": "Schlachtfeld mit Spined Devils. Gruppe bereits unentdeckt zurückgewichen.",
+              "links": [
+                {
+                  "label": "Spined Devil – Monstersuche (Legacy auswählen)",
+                  "url": "https://www.dndbeyond.com/monsters?filter-search=Spined%20Devil",
+                  "source": "Monster Manual (2014)"
+                }
+              ]
             },
             {
               "type": "open",
@@ -362,7 +432,28 @@
   "encounters": [
     {
       "title": "Wal und sechs Grung",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "links": [
+        {
+          "label": "Grung – Monstersuche (Legacy auswählen)",
+          "url": "https://www.dndbeyond.com/monsters?filter-search=Grung",
+          "source": "Volo’s Guide to Monsters · Grung, Grung Elite Warrior, Grung Wildling"
+        },
+        {
+          "label": "Grung Elite Warrior – Monstersuche",
+          "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Elite%20Warrior",
+          "source": "Volo’s Guide to Monsters · Legacy"
+        },
+        {
+          "label": "Grung Wildling – Monstersuche",
+          "url": "https://www.dndbeyond.com/monsters?filter-search=Grung%20Wildling",
+          "source": "Volo’s Guide to Monsters · Legacy"
+        },
+        {
+          "label": "Volo’s Guide to Monsters – digitales Regelwerk",
+          "url": "https://www.dndbeyond.com/sources/dnd/vgtm"
+        }
+      ]
     },
     {
       "title": "Zentaurengrab",
@@ -370,7 +461,14 @@
     },
     {
       "title": "Schlafender Zyklop",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "links": [
+        {
+          "label": "Cyclops – Monstersuche (Legacy auswählen)",
+          "url": "https://www.dndbeyond.com/monsters?filter-search=Cyclops",
+          "source": "Monster Manual (2014)"
+        }
+      ]
     },
     {
       "title": "Dämonen-/Teufelsschlachtfeld",
@@ -416,5 +514,7 @@
       "title": "Charaktere",
       "text": "Klassen, Spezies und weitere Charakterwerte fehlen in verfügbarer Referenz."
     }
-  ]
+  ],
+  "ruleset": "Dungeons & Dragons 5e (2014)",
+  "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Offizielle Buchquelle angeben; Seitenzahlen und direkte Statblock-URLs nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine Änderung der Begegnungsmechanik."
 }
