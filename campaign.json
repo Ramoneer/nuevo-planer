@@ -1,8 +1,8 @@
 {
-  "updated": "09.12.2026 · Sandbox-Struktur und Session-Verweise",
+  "updated": "09.12.2026 · Ortsname Hufweide vereinheitlicht",
   "sessions": [
     {
-      "title": "Session 3 · Hufebene",
+      "title": "Session 3 · Hufweide",
       "text": "AKTUELL · Einstieg im laufenden Wal-Kampf. Danach freies Spiel; optionale Begegnungen stehen im Sandbox-Schnellzugriff zur Verfügung, ohne feste Reihenfolge.",
       "scenes": [
         {
@@ -22,7 +22,7 @@
       "location": "Hufweide"
     },
     {
-      "title": "Session 2 · Hufebene",
+      "title": "Session 2 · Hufweide",
       "text": "Mögliche Begegnungen, keine festgelegte Reihenfolge. Nur die Annäherung ans Schlachtfeld und der unentdeckte Rückzug sind als bereits geschehen bestätigt.",
       "scenes": [
         {
@@ -154,7 +154,7 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Die Gruppe reist seit Tagen durch die hohen Wiesen der Hufebene. Ein Wetter- und Lichtsturm zieht auf. Zuflucht unter einem Steinvorsprung / in einer Höhle."
+              "text": "Die Gruppe reist seit Tagen durch die hohen Wiesen der Hufweide. Ein Wetter- und Lichtsturm zieht auf. Zuflucht unter einem Steinvorsprung / in einer Höhle."
             }
           ]
         },
@@ -2554,7 +2554,7 @@
       "text": "Kampagnenwelt und Ort des Sternenfalls."
     },
     {
-      "title": "Hufebene / Hufweide",
+      "title": "Hufweide",
       "text": "Aktuelle Reise- und Begegnungsregion."
     },
     {
@@ -2569,7 +2569,7 @@
     },
     {
       "title": "Zentaurengrab",
-      "text": "Möglicher Erkundungsort auf der Hufebene.",
+      "text": "Möglicher Erkundungsort auf der Hufweide.",
       "location": "Hufweide"
     },
     {
@@ -2881,7 +2881,7 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Mögliche weitere Interaktion mit einem mysteriösen Objekt auf der Hufebene."
+              "text": "Mögliche weitere Interaktion mit einem mysteriösen Objekt auf der Hufweide."
             },
             {
               "type": "open",
@@ -2928,8 +2928,9 @@
   "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Homebrew-Klassen, Zauber, Gegenstände und Regeln aus bestätigten Kampagneninformationen oder Charakterbögen übernehmen und als Homebrew kennzeichnen. Unklare oder abweichende Regeln nicht eigenmächtig korrigieren oder verwerfen, sondern zur Prüfung markieren. 2024-Duplikate nicht automatisch als gültige Alternativen übernehmen. Buchquellen und Seitenzahlen nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine eigenständige Änderung der Begegnungsmechanik.",
   "currentAct": "I",
   "encounterPolicy": "Bei jedem Encounter Akt (römische Ziffer) und Ort als eigene Felder act und location hinterlegen. Bei neuen Encounters den tatsächlich zugehörigen Akt und Ort aus der Planung übernehmen; unbekannte Angaben als offen kennzeichnen. Alle bisherigen Encounters gehören zu Akt I, Hufweide.",
-  "currentSession": "Session 3 · Hufebene",
+  "currentSession": "Session 3 · Hufweide",
   "currentLocation": "Hufweide",
   "sandboxPolicy": "Aktuelle Session enthält nur konkret vorbereiteten Ablauf. Optionale Encounters werden zentral mit id, act, location, status und scenes gepflegt. Session-Szenen können via encounterId und encounterSceneId auf die Originalblöcke verweisen. Historische Session-Skripte bleiben unverändert. Statuswerte: available, preparing, active, completed, unavailable. Statusannahmen vor Session bestätigen. Ortsbezogene NPCs, Orte, Lore und Hinweise nur bei expliziter Zuordnung oder bestehendem Regionsbezug anzeigen; unzugeordnete Inhalte bleiben allgemein auffindbar.",
-  "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen."
+  "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
+  "namingPolicy": "Die Region heisst ausschliesslich Hufweide."
 }
