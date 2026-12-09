@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Ortschaften und Regionen des Karmanischen Reiches ergänzt",
+  "updated": "09.12.2026 · NPC-Orts- und Gruppenzuordnung",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2551,32 +2551,52 @@
     {
       "title": "König Holber Karmin",
       "text": "König des Karmanischen Reiches.",
-      "location": "Karmanisches Reich"
+      "location": "Karmanisches Reich",
+      "groups": [
+        "Königsfamilie Karmin"
+      ]
     },
     {
       "title": "Königin Lissarella",
       "text": "Königin des Karmanischen Reiches.",
-      "location": "Karmanisches Reich"
+      "location": "Karmanisches Reich",
+      "groups": [
+        "Königsfamilie Karmin"
+      ]
     },
     {
       "title": "Prinz Germhar",
       "text": "Bruder des Königs; Reichtumsverwalter. Rang I im königlichen Rat.",
-      "location": "Karmanisches Reich"
+      "location": "Karmanisches Reich",
+      "groups": [
+        "Königsfamilie Karmin",
+        "Königlicher Rat"
+      ]
     },
     {
       "title": "Kassra Lenzer",
       "text": "Meisterin der Arkanjagd. Anti-magischer Verbund, Hexenjäger und Inquisitoren. Rang II im königlichen Rat.",
-      "location": "Karmanisches Reich"
+      "location": "Karmanisches Reich",
+      "groups": [
+        "Königlicher Rat"
+      ]
     },
     {
       "title": "Valdemar Kupfinger",
       "text": "Hüter der Gerechtigkeit; Oberhaupt des Amethyst-Ordens. Rang III im königlichen Rat.",
-      "location": "Karmanisches Reich"
+      "location": "Karmanisches Reich",
+      "groups": [
+        "Königlicher Rat",
+        "Amethyst-Orden"
+      ]
     },
     {
       "title": "Erika Falbert",
       "text": "Baumeisterin; Bergbau und Infrastruktur. Rang IV im königlichen Rat.",
-      "location": "Karmanisches Reich"
+      "location": "Karmanisches Reich",
+      "groups": [
+        "Königlicher Rat"
+      ]
     }
   ],
   "places": [
@@ -3085,5 +3105,6 @@
   "currentLocation": "Hufweide",
   "sandboxPolicy": "Aktuelle Session enthält nur konkret vorbereiteten Ablauf. Optionale Encounters werden zentral mit id, act, location, status und scenes gepflegt. Session-Szenen können via encounterId und encounterSceneId auf die Originalblöcke verweisen. Historische Session-Skripte bleiben unverändert. Statuswerte: available, preparing, active, completed, unavailable. Statusannahmen vor Session bestätigen. Ortsbezogene NPCs, Orte, Lore und Hinweise nur bei expliziter Zuordnung oder bestehendem Regionsbezug anzeigen; unzugeordnete Inhalte bleiben allgemein auffindbar.",
   "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
-  "namingPolicy": "Die Region heisst ausschliesslich Hufweide."
+  "namingPolicy": "Die Region heisst ausschliesslich Hufweide.",
+  "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden."
 }
