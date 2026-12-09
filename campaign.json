@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Sphärenmechanik: Austritt im Kampf bestätigt",
+  "updated": "09.12.2026 · Sphärenmechanik: Zweck und Kampfregeln bestätigt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -33,15 +33,15 @@
             },
             {
               "type": "character",
-              "text": "Dieses Mal können die Charaktere die Sphäre aus eigenem Willen verlassen und wieder betreten."
+              "text": "Dieses Mal können die Charaktere die Sphäre aus eigenem Willen verlassen und wieder betreten, im Rahmen der story- und anwesenheitsbezogenen Regeln."
             },
             {
               "type": "gm",
-              "text": "Beim freiwilligen Verlassen der Sphäre im Kampf erfolgt der Austritt auf ein Feld innerhalb von 5 ft. um den Träger. Danach steht in diesem Zug kein Movement mehr zur Verfügung; Action und Bonus Action bleiben verfügbar."
+              "text": "Freiwilliger Sphärenaustritt im Kampf: Nur für Spieler, die wieder am Tisch anwesend sind. Der Spieler wählt die Kampfrunde und tritt zu Beginn seines eigenen Zuges auf einem freien Feld innerhalb von 5 ft. um die aktuelle Position der Sphäre aus (beim Träger oder dort, wo sich die Sphäre befindet). Im Austrittszug ist keine freiwillige Bewegung möglich, auch nicht durch Dash. Action und Bonus Action bleiben vollständig verfügbar; die Reaction ist ab dem Austritt regulär verfügbar. Der Austritt allein gewährt weder Advantage noch Surprise. Freiwilliges Betreten oder erneutes Betreten im Kampf ist grundsätzlich nicht möglich."
             },
             {
               "type": "gm",
-              "text": "Innerhalb der Sphäre haben die Charaktere nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht an der Session anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus."
+              "text": "Innerhalb der Sphäre haben die Charaktere nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht an der Session anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus.\nDie Sphäre dient neben ihrem Storyzweck vor allem als Freeze Zone für abwesende Spieler der neunköpfigen Gruppe. Betreten und Verlassen sind an Storymomente oder die Anwesenheit der Spieler gebunden; sie sollen nicht als frei verfügbare taktische Kampffähigkeit genutzt werden."
             }
           ]
         },
@@ -1289,7 +1289,7 @@
               ],
               [
                 "Verbindung zur Sphäre",
-                "Geplante gemeinsame Erfahrung der Gruppe: Macht, Zusammenhalt und freiwilliges Betreten/Verlassen der Sphäre. Im Inneren ist die Selbstkontrolle nicht immer gegeben; bei Abwesenheit des Spielers befinden sich Körper und Geist im Ruhemodus. Noch nicht als ausgespielt bestätigt."
+                "Geplante gemeinsame Erfahrung der Gruppe: Macht, Zusammenhalt und freiwilliges Betreten/Verlassen der Sphäre im Rahmen der bestätigten story- und anwesenheitsbezogenen Regeln (siehe Welt & Lore). Im Inneren ist die Selbstkontrolle nicht immer gegeben; bei Abwesenheit des Spielers befinden sich Körper und Geist im Ruhemodus. Storyereignisse noch nicht als ausgespielt bestätigt."
               ]
             ]
           }
@@ -2829,7 +2829,7 @@
     },
     {
       "title": "Das mysteriöse Objekt – bisherige Beschreibung",
-      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktueller Träger der Sphäre: Gizmo.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nNeue vorgesehene Mechanik: Die Charaktere können die Sphäre aus eigenem Willen verlassen und wieder betreten. Im Inneren haben sie nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nDiese neuen Ereignisse sind für Session 3 vorgesehen, nicht als bereits ausgespielt bestätigt. Die Kampfregel für das freiwillige Verlassen ist bestätigt: Beim freiwilligen Verlassen der Sphäre im Kampf erfolgt der Austritt auf ein Feld innerhalb von 5 ft. um den Träger. Danach steht in diesem Zug kein Movement mehr zur Verfügung; Action und Bonus Action bleiben verfügbar. Kosten und Voraussetzungen des Betretens sind noch nicht festgelegt.",
+      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktueller Träger der Sphäre: Gizmo.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nBestätigte Homebrew-Regel – Sphäre:\nDie Sphäre dient neben ihrem Storyzweck vor allem als Freeze Zone für abwesende Spieler der neunköpfigen Gruppe. Betreten und Verlassen sind an Storymomente oder die Anwesenheit der Spieler gebunden; sie sollen nicht als frei verfügbare taktische Kampffähigkeit genutzt werden. Im Inneren haben die Charaktere nicht immer die Kontrolle über sich selbst. Bei Abwesenheit des Spielers befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nFreiwilliger Sphärenaustritt im Kampf: Nur für Spieler, die wieder am Tisch anwesend sind. Der Spieler wählt die Kampfrunde und tritt zu Beginn seines eigenen Zuges auf einem freien Feld innerhalb von 5 ft. um die aktuelle Position der Sphäre aus (beim Träger oder dort, wo sich die Sphäre befindet). Im Austrittszug ist keine freiwillige Bewegung möglich, auch nicht durch Dash. Action und Bonus Action bleiben vollständig verfügbar; die Reaction ist ab dem Austritt regulär verfügbar. Der Austritt allein gewährt weder Advantage noch Surprise. Freiwilliges Betreten oder erneutes Betreten im Kampf ist grundsätzlich nicht möglich.\n\nDie beschriebenen Storyereignisse der Session 3 sind geplant, nicht als bereits ausgespielt bestätigt.",
       "category": "Kampagnen-Lore",
       "location": "Hufweide",
       "sceneIds": [
@@ -2943,7 +2943,7 @@
             },
             {
               "type": "character",
-              "text": "Aelyssra (Mauro) und Cranio Sakral (Res) befinden sich weiterhin in der Sphäre. Sie nehmen den Kampf ausserhalb wahr und können eingreifen, wenn sie es für richtig halten.\nAustritt: auf ein Feld innerhalb von 5 ft um den Träger der Sphäre. Danach kein Movement mehr; Action und Bonus Action bleiben verfügbar."
+              "text": "Aelyssra (Mauro) und Cranio Sakral (Res) befinden sich weiterhin in der Sphäre. Sie nehmen den Kampf ausserhalb wahr und können nach ihrer Rückkehr an den Spieltisch gemäss der bestätigten Sphärenmechanik eingreifen.\nFreiwilliger Sphärenaustritt im Kampf: Nur für Spieler, die wieder am Tisch anwesend sind. Der Spieler wählt die Kampfrunde und tritt zu Beginn seines eigenen Zuges auf einem freien Feld innerhalb von 5 ft. um die aktuelle Position der Sphäre aus (beim Träger oder dort, wo sich die Sphäre befindet). Im Austrittszug ist keine freiwillige Bewegung möglich, auch nicht durch Dash. Action und Bonus Action bleiben vollständig verfügbar; die Reaction ist ab dem Austritt regulär verfügbar. Der Austritt allein gewährt weder Advantage noch Surprise. Freiwilliges Betreten oder erneutes Betreten im Kampf ist grundsätzlich nicht möglich."
             },
             {
               "type": "character",
@@ -3210,7 +3210,7 @@
     {
       "title": "Sphäre – Mechanik",
       "location": "Hufweide",
-      "text": "Kosten und Voraussetzungen des Betretens sowie Grenzen der Selbstkontrolle im Inneren noch nicht näher festgelegt. Die Regeln für den freiwilligen Austritt im Kampf sind bestätigt."
+      "text": "Bestätigt: Zweck als Freeze Zone, story- und anwesenheitsbezogener Zugang, freiwilliges Betreten im Kampf grundsätzlich unmöglich; Austrittsregeln im Kampf vollständig bestätigt (siehe Welt & Lore). Noch offen: konkrete Kosten/Voraussetzungen des Betretens ausserhalb des Kampfes, soweit relevant, und Grenzen der Selbstkontrolle im Inneren."
     },
     {
       "title": "Hufweide – noch nicht definierte Details",
