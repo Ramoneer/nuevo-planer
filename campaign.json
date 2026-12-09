@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · NPC-Orts- und Gruppenzuordnung",
+  "updated": "09.12.2026 · Session 3: Ti und Verbindung zur Sphäre",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -10,6 +10,40 @@
           "title": "1 · Einstieg: laufender Wal-Kampf",
           "encounterId": "wal",
           "encounterSceneId": "s3-wal"
+        },
+        {
+          "id": "s3-ti-sphere",
+          "title": "Bei Tis Anschluss · Verbindung zur Sphäre",
+          "blocks": [
+            {
+              "type": "character",
+              "text": "Ti (Titianella) spürt, dass Person X die Sphäre (das mysteriöse Obsidian-Objekt) bei sich trägt. Sie ist stark an dem Objekt interessiert und verspürt ebenfalls einen Beschützerinstinkt ihm gegenüber."
+            },
+            {
+              "type": "open",
+              "text": "Person X = die Person, welche die Sphäre zu diesem Zeitpunkt trägt."
+            },
+            {
+              "type": "narrative",
+              "text": "Ein weiteres Mal spürt die gesamte Gruppe die Macht der Sphäre und ihre Verbindung zu ihr."
+            },
+            {
+              "type": "music",
+              "text": "Pocket Bard – «Das Portal»"
+            },
+            {
+              "type": "narrative",
+              "text": "Die Sphäre zieht die Gruppe erneut in sich hinein.\nIm Inneren sehen sie wieder das weisse Licht, das aus der über ihnen schwebenden Sphäre dringt und ihre im Kreis versammelten Gesichter leicht erhellt. Ein Gefühl von Zusammenhalt und Macht umströmt sie."
+            },
+            {
+              "type": "character",
+              "text": "Dieses Mal können die Charaktere die Sphäre aus eigenem Willen verlassen und wieder betreten."
+            },
+            {
+              "type": "gm",
+              "text": "Innerhalb der Sphäre haben die Charaktere nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht an der Session anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus."
+            }
+          ]
         },
         {
           "id": "s3-wal-rettung",
