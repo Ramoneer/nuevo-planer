@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Hufweide-Lore erweitert",
+  "updated": "09.12.2026 · Lore zum Karmanischen Reich ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2576,6 +2576,10 @@
       "title": "Ziegenherde",
       "text": "Mögliche Begegnung mit einem schlafenden Zyklopen.",
       "location": "Hufweide"
+    },
+    {
+      "title": "Karmanisches Reich",
+      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier."
     }
   ],
   "lore": [
@@ -2653,6 +2657,12 @@
     {
       "title": "Das mysteriöse Objekt – bisherige Beschreibung",
       "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen."
+    },
+    {
+      "title": "Das Karmanische Reich",
+      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.",
+      "category": "Völker & Reiche",
+      "location": "Karmanisches Reich"
     }
   ],
   "encounters": [
