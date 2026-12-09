@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · 2014-Regelwerk-Verweise ergänzt",
+  "updated": "09.12.2026 · Aelyssra Charakterbogen importiert",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -15,7 +15,7 @@
             },
             {
               "type": "character",
-              "text": "Aellyssra (Mauro) und Cranio Sakral (Res) befinden sich weiterhin in der Sphäre. Sie nehmen den Kampf ausserhalb wahr und können eingreifen, wenn sie es für richtig halten.\nAustritt: auf ein Feld innerhalb von 5 ft um den Träger der Sphäre. Danach kein Movement mehr; Action und Bonus Action bleiben verfügbar."
+              "text": "Aelyssra (Mauro) und Cranio Sakral (Res) befinden sich weiterhin in der Sphäre. Sie nehmen den Kampf ausserhalb wahr und können eingreifen, wenn sie es für richtig halten.\nAustritt: auf ein Feld innerhalb von 5 ft um den Träger der Sphäre. Danach kein Movement mehr; Action und Bonus Action bleiben verfügbar."
             },
             {
               "type": "character",
@@ -225,7 +225,7 @@
             },
             {
               "type": "character",
-              "text": "Aellyssra und Cranio Sakral befinden sich in der Sphäre. Sie nehmen die Umgebung wahr und können eingreifen. Austritt innerhalb von 5 ft um den Träger; danach keine Bewegung, aber Action und Bonus Action. Ti beobachtet und kann jederzeit eingreifen."
+              "text": "Aelyssra und Cranio Sakral befinden sich in der Sphäre. Sie nehmen die Umgebung wahr und können eingreifen. Austritt innerhalb von 5 ft um den Träger; danach keine Bewegung, aber Action und Bonus Action. Ti beobachtet und kann jederzeit eingreifen."
             },
             {
               "type": "loot",
@@ -348,8 +348,251 @@
       "text": "Tili"
     },
     {
-      "title": "Aellyssra",
-      "text": ""
+      "title": "Aelyssra",
+      "text": "Fairy · Warlock 2 – The Genie (Dao) · Hermit · Neutral Good",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "15"
+          ],
+          [
+            "Max. HP",
+            "16"
+          ],
+          [
+            "Initiative",
+            "+4"
+          ],
+          [
+            "Passive Perception",
+            "13"
+          ],
+          [
+            "Passive Insight",
+            "13"
+          ],
+          [
+            "Passive Investigation",
+            "12"
+          ],
+          [
+            "Spell Save DC",
+            "14"
+          ],
+          [
+            "Spell Attack",
+            "+6"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "30 ft."
+          ],
+          [
+            "Flying",
+            "30 ft."
+          ],
+          [
+            "Hit Dice",
+            "2d8"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "9",
+            "−1"
+          ],
+          [
+            "DEX",
+            "18",
+            "+4"
+          ],
+          [
+            "CON",
+            "16",
+            "+3"
+          ],
+          [
+            "INT",
+            "10",
+            "+0"
+          ],
+          [
+            "WIS",
+            "16",
+            "+3"
+          ],
+          [
+            "CHA",
+            "18",
+            "+4"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR −1 · DEX +4 · CON +3 · INT +0 · WIS +5 (P) · CHA +6 (P)"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Investigation +2 · Medicine +5 · Nature +2 · Religion +2"
+              ],
+              [
+                "Weitere Skills",
+                "Acrobatics +4 · Animal Handling +3 · Arcana +0 · Athletics −1 · Deception +4 · History +0 · Insight +3 · Intimidation +4 · Perception +3 · Performance +4 · Persuasion +4 · Sleight of Hand +4 · Stealth +4 · Survival +3"
+              ],
+              [
+                "Proficiencies",
+                "Light Armor · Simple Weapons · Herbalism Kit"
+              ],
+              [
+                "Sprachen",
+                "Common · Elvish · Primordial"
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Genie's Wrath (Dao)",
+                "Bei einem Treffer einmal pro eigenem Zug zusätzlich 2 Bludgeoning Damage. · TCoE"
+              ],
+              [
+                "Bottled Respite",
+                "1 / Long Rest; Eintritt per Action, bis zu 4 Stunden im Gefäss, vorzeitiger Austritt per Bonus Action oder bei Tod/Zerstörung des Gefässes. · TCoE"
+              ],
+              [
+                "Agonizing Blast",
+                "+4 Schaden auf Eldritch Blast. · PHB 110"
+              ],
+              [
+                "Repelling Blast",
+                "Bei Treffer mit Eldritch Blast bis zu 10 ft. geradlinig wegstossen. · PHB"
+              ],
+              [
+                "Fairy",
+                "Small · Fey · Flight 30 ft. (nicht mit Medium oder Heavy Armor). · MotM 13"
+              ],
+              [
+                "Fairy Magic",
+                "CHA; Druidcraft; Faerie Fire ab Level 3, Enlarge/Reduce ab Level 5. · MotM 13"
+              ],
+              [
+                "Eldritch Blast",
+                "+6, 1d10+4 Force"
+              ],
+              [
+                "Quarterstaff",
+                "+1, 1d6−1 Bludgeoning (Versatile)"
+              ],
+              [
+                "Unarmed Strike",
+                "+1, 0 Bludgeoning (laut Export)"
+              ],
+              [
+                "Resistenzen / Immunitäten",
+                "Keine im Bogen eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Spells · 2 Pact Slots (Grad 1)",
+            "rows": [
+              [
+                "Eldritch Blast · Cantrip",
+                "+6 · 1 Action · 120 ft. · PHB 237"
+              ],
+              [
+                "Toll the Dead · Cantrip",
+                "WIS DC 14 · 1 Action · 60 ft. · XGtE 169"
+              ],
+              [
+                "Druidcraft · Cantrip",
+                "1 Action · 30 ft. · PHB 236"
+              ],
+              [
+                "Comprehend Languages · Grad 1",
+                "1 Action · Self · 1 Stunde · PHB 224"
+              ],
+              [
+                "Hellish Rebuke · Grad 1",
+                "DEX DC 14 · 1 Reaction · 60 ft. · PHB 250"
+              ],
+              [
+                "Hex · Grad 1",
+                "1 Bonus Action · 90 ft. · Concentration bis 1 Stunde · PHB 251"
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & Aussehen",
+            "rows": [
+              [
+                "Aelyssra – Die kleine Botanikerin des Dao",
+                "Weiblich, 27 Jahre, 32 cm, ca. 1,4 kg. Blasse Haut, gelblich-goldene Augen, lange grüne Haare."
+              ],
+              [
+                "Persönlichkeit",
+                "Freundlich, neugierig, naturverbunden. Seltene Blumen sind ihr wichtiger als Gold oder Artefakte. Sie sammelt Samen möglichst ohne Pflanzen zu beschädigen und dokumentiert Entdeckungen in einem Pflanzenbuch."
+              ],
+              [
+                "Die Blume zwischen den Steinen",
+                "Mit 23 Jahren hörte sie von einer seltenen, nur kurz blühenden Blume und wollte sie finden. Der vorliegende Export endet an dieser Stelle."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Ausrüstung",
+                "Leather, 2 Daggers, Quarterstaff, Backpack, Blanket, Common Clothes, Herbalism Kit, Staff, Book, Ink, Ink Pen, 10 Parchment, Little Bag of Sand, Small Knife."
+              ],
+              [
+                "Geld",
+                "5 GP · 2 SP"
+              ],
+              [
+                "Traglast",
+                "39 lb. getragen · 135 lb. Encumbered · 270 lb. Push/Drag/Lift"
+              ],
+              [
+                "Attuned Magic Items",
+                "Keine im Bogen eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF, Level 2. Aktuelle HP nicht eingetragen."
+              ],
+              [
+                "2014-Regelbasis",
+                "Der Export verwendet auch neuere Begriffe (z. B. Topple beim Quarterstaff). Nicht als 2014-Regel übernommen; angegebene Charakterwerte bleiben unverändert."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168091509",
+          "source": "Originalbogen · D&D Beyond"
+        }
+      ]
     },
     {
       "title": "Gizmo",
@@ -512,7 +755,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "Klassen, Spezies und weitere Charakterwerte fehlen in verfügbarer Referenz."
+      "text": "Aelyssra: Level-2-PDF übernommen. Für die übrigen acht Charaktere fehlen vollständige Charakterbögen."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014)",
