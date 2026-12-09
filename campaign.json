@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Gizmo und Cranio Sakral importiert",
+  "updated": "09.12.2026 · Homebrew-Regelstandard ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -844,7 +844,7 @@
               ],
               [
                 "Regelprüfung",
-                "2024-Duplikate ausgeschlossen; Quick Clothier (DDBD) bis zur Freigabe nicht übernommen."
+                "2024-Duplikate nicht als aktive Alternativen übernommen. Quick Clothier (DDBD, laut Export: Grad 1, 1 Action, Touch, 24 Stunden) separat als ungeklärte Zusatzoption erfasst; mögliche Homebrew-/Sonderregel, Freigabe offen."
               ]
             ]
           },
@@ -1203,7 +1203,7 @@
               ],
               [
                 "Regelprüfung",
-                "2024-Duplikate nicht übernommen. Protection from Evil and Good ist nur mit PHB-2024 gelistet; Buzzing Bee nur mit DDBD. Beide bis zur Klärung nicht als verfügbare Zauber übernommen."
+                "2024-Duplikate nicht als aktive Alternativen übernommen. Separat zur Klärung: Protection from Evil and Good (PHB-2024 309) und Buzzing Bee (DDBD; Grad 1, 1 Action, 120 ft., Concentration bis 1 Minute). Mögliche Sonderoptionen; nicht automatisch als vorbereitet gewertet."
               ]
             ]
           },
@@ -1250,7 +1250,7 @@
               ],
               [
                 "Regelbasis",
-                "2014-Quellen und Originalwerte aus dem Bogen übernommen; 2024-Zauber separat ausgeschlossen."
+                "2014-Grundregelwerk mit kampagnenspezifischem Homebrew. Originalwerte unverändert; abweichende Zauberoptionen separat gekennzeichnet."
               ]
             ]
           }
@@ -1472,7 +1472,7 @@
     },
     {
       "title": "Pablo der Vogelmann",
-      "text": ""
+      "text": "Komplett eigene Homebrew-Klasse; Klassenname und Mechaniken folgen mit dem Charakterbogen."
     }
   ],
   "npcs": [],
@@ -1610,6 +1610,6 @@
       "text": "4 von 9 Charakterbögen übernommen. Die übrigen vollständigen Bögen fehlen noch."
     }
   ],
-  "ruleset": "Dungeons & Dragons 5e (2014)",
-  "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Offizielle Buchquelle angeben; Seitenzahlen und direkte Statblock-URLs nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine Änderung der Begegnungsmechanik."
+  "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
+  "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Homebrew-Klassen, Zauber, Gegenstände und Regeln aus bestätigten Kampagneninformationen oder Charakterbögen übernehmen und als Homebrew kennzeichnen. Unklare oder abweichende Regeln nicht eigenmächtig korrigieren oder verwerfen, sondern zur Prüfung markieren. 2024-Duplikate nicht automatisch als gültige Alternativen übernehmen. Buchquellen und Seitenzahlen nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine eigenständige Änderung der Begegnungsmechanik."
 }
