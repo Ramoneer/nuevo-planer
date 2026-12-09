@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Welt & Lore erweitert",
+  "updated": "09.12.2026 · Encounter-Zuordnung zu Akt I und Hufweide",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -2807,11 +2807,15 @@
           "label": "Volo’s Guide to Monsters – digitales Regelwerk",
           "url": "https://www.dndbeyond.com/sources/dnd/vgtm"
         }
-      ]
+      ],
+      "act": "I",
+      "location": "Hufweide"
     },
     {
       "title": "Zentaurengrab",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "act": "I",
+      "location": "Hufweide"
     },
     {
       "title": "Schlafender Zyklop",
@@ -2822,19 +2826,27 @@
           "url": "https://www.dndbeyond.com/monsters?filter-search=Cyclops",
           "source": "Monster Manual (2014)"
         }
-      ]
+      ],
+      "act": "I",
+      "location": "Hufweide"
     },
     {
       "title": "Dämonen-/Teufelsschlachtfeld",
-      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten."
+      "text": "Siehe Session 3 (aktuelle Planung); Session 2 bleibt als Referenz erhalten.",
+      "act": "I",
+      "location": "Hufweide"
     },
     {
       "title": "Erste Spuren des Befalls",
-      "text": "Optional: Pony oder Pferd mit fleischlichem Wachstum; noch keine grössere Gefahr. Siehe Session 3."
+      "text": "Optional: Pony oder Pferd mit fleischlichem Wachstum; noch keine grössere Gefahr. Siehe Session 3.",
+      "act": "I",
+      "location": "Hufweide"
     },
     {
       "title": "Mysteriöses Objekt",
-      "text": "Mögliche Interaktion auf der Hufebene; Details offen. Siehe Session 3."
+      "text": "Mögliche Interaktion auf der Hufebene; Details offen. Siehe Session 3.",
+      "act": "I",
+      "location": "Hufweide"
     }
   ],
   "ideas": [
@@ -2870,5 +2882,7 @@
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
-  "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Homebrew-Klassen, Zauber, Gegenstände und Regeln aus bestätigten Kampagneninformationen oder Charakterbögen übernehmen und als Homebrew kennzeichnen. Unklare oder abweichende Regeln nicht eigenmächtig korrigieren oder verwerfen, sondern zur Prüfung markieren. 2024-Duplikate nicht automatisch als gültige Alternativen übernehmen. Buchquellen und Seitenzahlen nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine eigenständige Änderung der Begegnungsmechanik."
+  "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Homebrew-Klassen, Zauber, Gegenstände und Regeln aus bestätigten Kampagneninformationen oder Charakterbögen übernehmen und als Homebrew kennzeichnen. Unklare oder abweichende Regeln nicht eigenmächtig korrigieren oder verwerfen, sondern zur Prüfung markieren. 2024-Duplikate nicht automatisch als gültige Alternativen übernehmen. Buchquellen und Seitenzahlen nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine eigenständige Änderung der Begegnungsmechanik.",
+  "currentAct": "I",
+  "encounterPolicy": "Bei jedem Encounter Akt (römische Ziffer) und Ort als eigene Felder act und location hinterlegen. Bei neuen Encounters den tatsächlich zugehörigen Akt und Ort aus der Planung übernehmen; unbekannte Angaben als offen kennzeichnen. Alle bisherigen Encounters gehören zu Akt I, Hufweide."
 }
