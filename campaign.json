@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Wissensabgleich: Sphäre, Orte, Karte und offene Fragen",
+  "updated": "09.12.2026 · Gizmo als aktueller Sphärenträger bestätigt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -17,11 +17,7 @@
           "blocks": [
             {
               "type": "character",
-              "text": "Ti (Titianella) spürt, dass Person X die Sphäre (das mysteriöse Obsidian-Objekt) bei sich trägt. Sie ist stark an dem Objekt interessiert und verspürt ebenfalls einen Beschützerinstinkt ihm gegenüber."
-            },
-            {
-              "type": "open",
-              "text": "Person X = die Person, welche die Sphäre zu diesem Zeitpunkt trägt."
+              "text": "Ti (Titianella) spürt, dass Gizmo die Sphäre (das mysteriöse Obsidian-Objekt) bei sich trägt. Sie ist stark an dem Objekt interessiert und verspürt ebenfalls einen Beschützerinstinkt ihm gegenüber."
             },
             {
               "type": "narrative",
@@ -1011,6 +1007,15 @@
                 "2024-Waffenmeisterschaften Slow, Nick und Vex nicht übernommen; Charakterwerte unverändert. Subklasse noch nicht angegeben. Firearms-Proficiency laut Export, Einsatz nach SL-Freigabe."
               ]
             ]
+          },
+          {
+            "title": "Kampagnenbezug · Sphäre",
+            "rows": [
+              [
+                "Aktueller Kampagnenstand",
+                "Gizmo trägt die Sphäre (das mysteriöse Obsidian-Objekt)."
+              ]
+            ]
           }
         ]
       },
@@ -1276,7 +1281,7 @@
             "rows": [
               [
                 "Akt I · Hufweide · Session 3 (Planung)",
-                "Ti beobachtet zunächst den Wal-Kampf von ausserhalb und kann jederzeit eingreifen. Beim Anschluss an die Gruppe spürt sie, wer die Sphäre trägt, und verspürt starkes Interesse sowie einen Beschützerinstinkt. Der konkrete Träger ist offen."
+                "Ti beobachtet zunächst den Wal-Kampf von ausserhalb und kann jederzeit eingreifen. Beim Anschluss an die Gruppe spürt sie, dass Gizmo die Sphäre trägt, und verspürt starkes Interesse sowie einen Beschützerinstinkt."
               ],
               [
                 "Verbindung zur Sphäre",
@@ -2820,7 +2825,7 @@
     },
     {
       "title": "Das mysteriöse Objekt – bisherige Beschreibung",
-      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nNeue vorgesehene Mechanik: Die Charaktere können die Sphäre aus eigenem Willen verlassen und wieder betreten. Im Inneren haben sie nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nDiese neuen Ereignisse sind für Session 3 vorgesehen, nicht als bereits ausgespielt bestätigt. Die genaue Identität des Trägers beim Anschluss von Ti und die allgemeinen Aktionskosten der neuen Mechanik sind noch nicht festgelegt.",
+      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktueller Träger der Sphäre: Gizmo.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nNeue vorgesehene Mechanik: Die Charaktere können die Sphäre aus eigenem Willen verlassen und wieder betreten. Im Inneren haben sie nicht immer die Kontrolle über sich selbst. Ist ein Spieler nicht anwesend, befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nDiese neuen Ereignisse sind für Session 3 vorgesehen, nicht als bereits ausgespielt bestätigt. Die allgemeinen Aktionskosten der neuen Mechanik sind noch nicht festgelegt.",
       "category": "Kampagnen-Lore",
       "location": "Hufweide",
       "sceneIds": [
@@ -3199,9 +3204,9 @@
       "location": "Karmanisches Reich"
     },
     {
-      "title": "Sphäre – Träger und neue Mechanik",
+      "title": "Sphäre – Mechanik",
       "location": "Hufweide",
-      "text": "Wer trägt die Sphäre, wenn Ti zur Gruppe stösst? Gelten die bisherigen Kampfregeln beim Austritt (innerhalb 5 ft. vom Träger, danach kein Movement, Action und Bonus Action verfügbar) auch nach dem neuen freiwilligen Betreten/Verlassen? Kosten und Voraussetzungen des Betretens sowie Grenzen der Selbstkontrolle im Inneren noch nicht näher festgelegt."
+      "text": "Gelten die bisherigen Kampfregeln beim Austritt (innerhalb 5 ft. vom Träger, danach kein Movement, Action und Bonus Action verfügbar) auch nach dem neuen freiwilligen Betreten/Verlassen? Kosten und Voraussetzungen des Betretens sowie Grenzen der Selbstkontrolle im Inneren noch nicht näher festgelegt."
     },
     {
       "title": "Hufweide – noch nicht definierte Details",
@@ -3223,5 +3228,6 @@
   "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
   "namingPolicy": "Die Region heisst ausschliesslich Hufweide.",
   "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden.",
-  "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären."
+  "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären.",
+  "currentSphereBearer": "Gizmo"
 }
