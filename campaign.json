@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Ti: Level 2 bestätigt, neuer Charakterbogen ausstehend",
+  "updated": "09.12.2026 · Charakterreferenz auf SL-Grundwerte priorisiert; Tillys zweite Expertise bewusst offen",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -314,7 +314,7 @@
               ],
               [
                 "Expertise",
-                "Deception +7. Zweite Expertise-Auswahl nicht ersichtlich."
+                "Deception +7. Zweite Expertise bewusst offen gelassen (SL, 09.12.2026)."
               ],
               [
                 "Weitere Skills",
@@ -343,7 +343,7 @@
             "rows": [
               [
                 "Expertise · PHB 96",
-                "Doppelter Proficiency Bonus bei zwei gewählten Proficiencies; im Export nur Deception eindeutig markiert."
+                "Doppelter Proficiency Bonus bei zwei gewählten Proficiencies; im Export nur Deception eindeutig markiert. Zweite Expertise bewusst offen gelassen; nicht als dringende Rückfrage behandeln."
               ],
               [
                 "Sneak Attack · PHB 96",
@@ -3228,7 +3228,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel / Flugentwicklung in Ausarbeitung, Untamed Echo vom Spieler soweit fertig ausgearbeitet – vollständige Regelreferenz und Surge-Tabelle für den Planer noch beschaffen, Wind Caller), Ti (Level 2 bestätigt; aktualisiertes PDF mit HP und Zauberliste ausstehend; Level-3-Fähigkeiten derzeit nicht aktiv), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
+      "text": "9 von 9 Charakterbögen übernommen. Fokus: Grundattribute, Skills, Saving Throws, Passive-Werte, AC, HP, Bewegung, Resistenzen und überblicksrelevante Fähigkeiten. Ti: Level 2 bestätigt; aktualisierter Bogen für die Werte ausstehend. Pablo: Flugentwicklung in Ausarbeitung (derzeit flugunfähig). Weitere Detailfragen bewusst nachrangig und in den Charaktereinträgen dokumentiert: Tilly (zweite Expertise bewusst offen), Sunny (abweichende Unarmed-Strike-Angabe), Ti (Zauberliste ausstehend), Pablo (vollständige Untamed-Echo-Referenz und Wind Caller). Keine eigenständige Ergänzung."
     },
     {
       "title": "Inkarnate – Kartenanpassungen",
@@ -3266,5 +3266,6 @@
   "namingPolicy": "Die Region heisst ausschliesslich Hufweide.",
   "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden.",
   "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären.",
-  "currentSphereBearer": "Gizmo"
+  "currentSphereBearer": "Gizmo",
+  "characterPolicy": "Spielercharaktere sind eine SL-Schnellreferenz, kein Ersatz für den Charakterbogen. Priorität: Grundattribute und Modifikatoren, Skills und Proficiencies/Expertise, Saving Throws, passive Werte, AC, HP, Initiative, Bewegung, Sinne, Resistenzen sowie kurze Übersicht der besonderen Fähigkeiten. Ausführliche Actions, Spells, Ausrüstung und Detailregeln nachrangig aufklappbar erhalten; fehlende Details nicht routinemässig einzeln abfragen, ausser sie sind für die Session oder Grundwerte relevant. Bestehende Charakterinformationen nicht löschen; unbekannte Werte offen lassen."
 }
