@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Sphärenmechanik: Zweck und Kampfregeln bestätigt",
+  "updated": "09.12.2026 · Grung-Kampfstand Ende Session 2 und mögliche Polymorph-Handlungen ergänzt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2939,7 +2939,7 @@
           "blocks": [
             {
               "type": "narrative",
-              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs."
+              "text": "Der Kampf gegen die Grung beim lebenden Wal läuft bereits. Schauplatz: kleiner Bach nördlich des Unterschlupfs.\n\nBestätigter Stand Ende Session 2: Der violette Anführer und mindestens einer der beiden roten Beschützer leben noch. Die genaue Anzahl der übrigen überlebenden oder besiegten Grung ist unbekannt. Der Kampf nähert sich stark dem Ende; die Grung sind bereits sehr niedergeschlagen."
             },
             {
               "type": "character",
@@ -2980,11 +2980,11 @@
             },
             {
               "type": "gm",
-              "text": "In der ersten Kampfrunde soll der Häuptling unbedingt einen Trank einsetzen und versuchen, einen Spielercharakter zu verwandeln. Da der Kampf bereits läuft: bisherigen Einsatzstand berücksichtigen. Zweck: Hinweis, dass auch der Wal vorübergehend in ein anderes Tier verwandelt werden könnte."
+              "text": "Geplant für die Fortsetzung in Session 3: Der Grung-Anführer greift angesichts der aussichtslosen Lage zu drastischen Mitteln und setzt eines der Polymorph-Mittel ein.\nMögliche Variante A: Er verwandelt sich selbst in ein flugfähiges Wesen, um zu fliehen, und verliert dabei die übrigen Tränke.\nMögliche Variante B: Er setzt einen Trank ein, um einen Spielercharakter zu verwandeln.\nWelche Variante eintritt, bleibt offen. Bisheriger Zweck des Polymorph-Einsatzes: Hinweis auf eine mögliche Rettung des Wals durch Verwandlung."
             },
             {
               "type": "open",
-              "text": "Noch offen: tatsächlicher Stand der Kampfrunden und der Tränke; genaue Aufhebung der Verwandlung."
+              "text": "Noch offen: genaue Zahl der überlebenden Grung, bisheriger Verbrauch und aktueller Bestand der Tränke; konkrete Polymorph-Variante und genaue Aufhebung der Verwandlung."
             }
           ]
         },
