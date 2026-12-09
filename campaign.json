@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Hex-Reiseregeln und situative Reisezeit bestätigt",
+  "updated": "09.12.2026 · Bedarfsorientierte Weltenplanung und aktuelle regionale Schwerpunkte",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2774,6 +2774,11 @@
       "title": "Rosstrunk",
       "location": "Hufweide",
       "text": "See auf der Hufweide, in dem sich der Aglior sammelt, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet."
+    },
+    {
+      "title": "Novelia",
+      "location": "Nuevo",
+      "text": "Stadt, die voraussichtlich in absehbarer Zeit für die Kampagne relevant wird. Genauere Lage, regionale Zugehörigkeit und weitere Angaben noch nicht erfasst."
     }
   ],
   "lore": [
@@ -3261,7 +3266,7 @@
   "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
   "namingPolicy": "Die Region heisst ausschliesslich Hufweide.",
   "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden.",
-  "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären.",
+  "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären. Die Kampagnenwelt wird bedarfsorientiert vertieft: Der Kontinent und zahlreiche Ortsnamen sind auf der Weltkarte bereits angelegt. Detailarbeit konzentriert sich auf den aktuellen Aufenthaltsort und wahrscheinliche kurzfristige Reiseziele; andere Orte werden nur mit bereits bekannten Angaben erfasst. Der SL nennt Orte, Städte oder Reiche, die anschliessend mit gezielten, einzeln gestellten Fragen in angemessener Tiefe erschlossen werden. Bewusst offene Details nicht unnötig erneut abfragen; keine eigenen Welt- oder Storyinhalte ergänzen. Aktuelle Schwerpunkte: Hufweide (höchste unmittelbare Relevanz), Novelia (voraussichtlich in absehbarer Zeit relevant), Karmanisches Reich (relevanter regionaler Kontext). Die Prioritäten folgen der tatsächlichen Entwicklung der Sandbox und stellen keine festgelegte Reiseroute dar.",
   "currentSphereBearer": "Gizmo",
   "characterPolicy": "Spielercharaktere sind eine SL-Schnellreferenz, kein Ersatz für den Charakterbogen. Priorität: Grundattribute und Modifikatoren, Skills und Proficiencies/Expertise, Saving Throws, passive Werte, AC, HP, Initiative, Bewegung, Sinne, Resistenzen sowie kurze Übersicht der besonderen Fähigkeiten. Ausführliche Actions, Spells, Ausrüstung und Detailregeln nachrangig aufklappbar erhalten; fehlende Details nicht routinemässig einzeln abfragen, ausser sie sind für die Session oder Grundwerte relevant. Bestehende Charakterinformationen nicht löschen; unbekannte Werte offen lassen."
 }
