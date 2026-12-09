@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Aelyssra Charakterbogen importiert",
+  "updated": "09.12.2026 · Al’lalaria Naïlo Charakterbogen importiert",
   "sessions": [
     {
       "title": "Session 3 · Hufebene",
@@ -611,8 +611,335 @@
       "text": ""
     },
     {
-      "title": "Al Lalaria Nilo",
-      "text": ""
+      "title": "Al'lalaria Naïlo",
+      "text": "Wood Elf · Druid 2 – Circle of Stars · Custom Background",
+      "sheet": {
+        "stats": [
+          [
+            "AC",
+            "13"
+          ],
+          [
+            "Max. HP",
+            "16"
+          ],
+          [
+            "Initiative",
+            "+3"
+          ],
+          [
+            "Passive Perception",
+            "15"
+          ],
+          [
+            "Passive Insight",
+            "13"
+          ],
+          [
+            "Passive Investigation",
+            "13"
+          ],
+          [
+            "Spell Save DC",
+            "13"
+          ],
+          [
+            "Spell Attack",
+            "+5"
+          ],
+          [
+            "Proficiency",
+            "+2"
+          ],
+          [
+            "Walking",
+            "35 ft."
+          ],
+          [
+            "Darkvision",
+            "60 ft."
+          ],
+          [
+            "Hit Dice",
+            "2d8"
+          ]
+        ],
+        "abilities": [
+          [
+            "STR",
+            "6",
+            "−2"
+          ],
+          [
+            "DEX",
+            "17",
+            "+3"
+          ],
+          [
+            "CON",
+            "14",
+            "+2"
+          ],
+          [
+            "INT",
+            "16",
+            "+3"
+          ],
+          [
+            "WIS",
+            "17",
+            "+3"
+          ],
+          [
+            "CHA",
+            "10",
+            "+0"
+          ]
+        ],
+        "details": [
+          {
+            "title": "Saving Throws & Skills",
+            "rows": [
+              [
+                "Saving Throws",
+                "STR −2 · DEX +3 · CON +2 · INT +5 (P) · WIS +5 (P) · CHA +0"
+              ],
+              [
+                "Skills mit Proficiency",
+                "Nature +5 · Perception +5 · Survival +5"
+              ],
+              [
+                "Weitere Skills",
+                "Acrobatics +3 · Animal Handling +3 · Arcana +3 · Athletics −2 · Deception +0 · History +3 · Insight +3 · Intimidation +0 · Investigation +3 · Medicine +3 · Performance +0 · Persuasion +0 · Religion +3 · Sleight of Hand +3 · Stealth +3"
+              ],
+              [
+                "Defenses",
+                "Immun gegen magischen Schlaf; Advantage auf Saves gegen Charmed."
+              ],
+              [
+                "Armor / Tools",
+                "Light Armor · Medium Armor · Shields · Herbalism Kit"
+              ],
+              [
+                "Weapons",
+                "Club, Dagger, Dart, Javelin, Longbow, Longsword, Mace, Quarterstaff, Scimitar, Shortbow, Shortsword, Sickle, Sling, Spear"
+              ],
+              [
+                "Sprachen",
+                "Common · Druidic · Elvish"
+              ]
+            ]
+          },
+          {
+            "title": "Fähigkeiten & Angriffe",
+            "rows": [
+              [
+                "Wild Shape · PHB 66",
+                "2 / Short Rest · Action · bekannte Beasts bis CR 1/4 ohne Flug- oder Schwimmgeschwindigkeit · 1 Stunde; vorzeitige Rückkehr per Bonus Action oder bei Bewusstlosigkeit, 0 HP oder Tod."
+              ],
+              [
+                "Star Map · TCoE 38",
+                "Guidance und Guiding Bolt; Guiding Bolt stets vorbereitet und 2 kostenlose Anwendungen pro Long Rest."
+              ],
+              [
+                "Starry Form · TCoE 38",
+                "Bonus Action, verbraucht eine Wild Shape-Nutzung; 10 Minuten, Licht 10 ft. hell + 10 ft. dämmrig; endet bei freiwilliger Beendigung, Incapacitated, Tod oder erneuter Nutzung."
+              ],
+              [
+                "Archer",
+                "Fernkampf-Zauberangriff bei Aktivierung und als Bonus Action, 60 ft., 1d8+3 Radiant Damage."
+              ],
+              [
+                "Chalice",
+                "Bei einem Heilzauber zusätzlich 1d8+3 HP für sich selbst oder eine Kreatur innerhalb 30 ft."
+              ],
+              [
+                "Dragon",
+                "Bei INT-/WIS-Checks und CON-Saves für Konzentration kann ein d20-Ergebnis von 9 oder weniger als 10 behandelt werden."
+              ],
+              [
+                "Wood Elf · BR 23–24",
+                "Medium · Darkvision 60 ft. · Fey Ancestry · Trance 4 Stunden · Keen Senses · Elf Weapon Training · Fleet of Foot 35 ft. · Mask of the Wild (Verstecken bei leichter Verdeckung, Details im Regelwerk)."
+              ],
+              [
+                "Spellcasting",
+                "WIS; Ritual Casting für vorbereitete Druid-Spells mit Ritual-Tag; druidic focus."
+              ],
+              [
+                "Produce Flame",
+                "+5 · 1d8 Fire"
+              ],
+              [
+                "Unarmed Strike",
+                "+0 · 0 Bludgeoning (laut Export)"
+              ]
+            ]
+          },
+          {
+            "title": "Spells · 3 Slots (Grad 1)",
+            "rows": [
+              [
+                "Guidance · Cantrip",
+                "PHB 248 · Star Map, im Export doppelt gelistet · Touch · Concentration bis 1 min."
+              ],
+              [
+                "Produce Flame · Cantrip",
+                "PHB 269 · 1 Action · Self · 10 min."
+              ],
+              [
+                "Guiding Bolt · Grad 1",
+                "PHB 248 · stets vorbereitet · +5 · 120 ft. · 2 kostenlose Nutzungen pro Long Rest, auch mit Slots wirkbar."
+              ],
+              [
+                "Weitere Zauber",
+                "Die folgenden 2014-kompatiblen Zauber sind im Export aufgelistet, aber nicht als vorbereitet markiert."
+              ],
+              [
+                "Goodberry",
+                "PHB 246 · 1 Action · Touch"
+              ],
+              [
+                "Cure Wounds",
+                "PHB 230 · 1 Action · Touch"
+              ],
+              [
+                "Speak with Animals [R]",
+                "PHB 277 · 1 Action · Self · 10 min."
+              ],
+              [
+                "Create or Destroy Water",
+                "PHB 229 · 1 Action · 30 ft."
+              ],
+              [
+                "Healing Word",
+                "PHB 250 · Bonus Action · 60 ft."
+              ],
+              [
+                "Animal Friendship",
+                "PHB 212 · WIS DC 13 · 30 ft."
+              ],
+              [
+                "Charm Person",
+                "PHB 221 · WIS DC 13 · 30 ft."
+              ],
+              [
+                "Detect Magic [R]",
+                "PHB 231 · Concentration bis 10 min."
+              ],
+              [
+                "Detect Poison and Disease [R]",
+                "PHB 231 · Concentration bis 10 min."
+              ],
+              [
+                "Entangle",
+                "PHB 238 · STR DC 13 · 90 ft. · Concentration bis 1 min."
+              ],
+              [
+                "Faerie Fire",
+                "PHB 239 · DEX DC 13 · 60 ft. · Concentration bis 1 min."
+              ],
+              [
+                "Fog Cloud",
+                "PHB 243 · 120 ft. · Concentration bis 1 Stunde"
+              ],
+              [
+                "Jump",
+                "PHB 254 · 1 Action · Touch · 1 min."
+              ],
+              [
+                "Longstrider",
+                "PHB 256 · 1 Action · Touch · 1 Stunde"
+              ],
+              [
+                "Purify Food and Drink [R]",
+                "PHB 270 · 10 ft."
+              ],
+              [
+                "Thunderwave",
+                "PHB 282 · CON DC 13 · Self / 15-ft. Cube"
+              ],
+              [
+                "Absorb Elements",
+                "EE 150 · Reaction · Self · 1 Runde"
+              ],
+              [
+                "Beast Bond",
+                "EE 150 · Touch · Concentration bis 10 min."
+              ],
+              [
+                "Earth Tremor",
+                "EE 155 · DEX DC 13 · 10 ft."
+              ],
+              [
+                "Ice Knife",
+                "EE 157 · +5 / DEX DC 13 · 60 ft."
+              ],
+              [
+                "Snare",
+                "XGtE 165 · DEX DC 13 · 1 min. Casting Time · Touch · 8 Stunden"
+              ],
+              [
+                "Regelprüfung",
+                "2024-Duplikate nicht übernommen. Protection from Evil and Good ist nur mit PHB-2024 gelistet; Buzzing Bee nur mit DDBD. Beide bis zur Klärung nicht als verfügbare Zauber übernommen."
+              ]
+            ]
+          },
+          {
+            "title": "Hintergrund & SL-Notizen",
+            "rows": [
+              [
+                "Hintergrund",
+                "Custom Background; keine weitere Biografie, Ausrichtung oder Angaben zum Aussehen im Export."
+              ],
+              [
+                "Notizen aus dem Charakterbogen",
+                "Starke Ebenen-Stürme vor 3–4 Monaten; seitdem Illusionen/Manifestationen und ein Drang zu reisen. Was zieht den Charakter wohin? Reisezeit ca. 3–4 Wochen. Treffen auf der grünen Ebene, Sturm, Schutz bei einem Hügel mit grossem Stein. Session 1: nur vorhandene Ausrüstung; Session 2: als Gruppe überleben."
+              ]
+            ]
+          },
+          {
+            "title": "Ausrüstung",
+            "rows": [
+              [
+                "Inventar",
+                "Leather, Scimitar, Wooden Spear, Backpack, Sprig of Mistletoe, Bedroll, Mess Kit, 9 Rations, 50 ft. Hempen Rope, Tinderbox, 10 Torches, Waterskin."
+              ],
+              [
+                "Geld",
+                "0 CP / SP / EP / GP / PP"
+              ],
+              [
+                "Traglast",
+                "72 lb. getragen. Encumbered und Push/Drag/Lift stehen im Export auf 0 lb.; auffällig, nicht als gültige Grenzwerte übernommen."
+              ],
+              [
+                "Attuned Magic Items",
+                "Keine eingetragen."
+              ]
+            ]
+          },
+          {
+            "title": "Quellen & Regelprüfung",
+            "rows": [
+              [
+                "Stand",
+                "D&D Beyond PDF, Level 2. Current HP nicht eingetragen."
+              ],
+              [
+                "Regelbasis",
+                "2014-Quellen und Originalwerte aus dem Bogen übernommen; 2024-Zauber separat ausgeschlossen."
+              ]
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": "Charakterbogen auf D&D Beyond öffnen",
+          "url": "https://www.dndbeyond.com/characters/168091809",
+          "source": "Charakter-ID aus dem PDF-Dateinamen; Zugriff nicht geprüft."
+        }
+      ]
     },
     {
       "title": "Cranio Sakral",
@@ -755,7 +1082,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "Aelyssra: Level-2-PDF übernommen. Für die übrigen acht Charaktere fehlen vollständige Charakterbögen."
+      "text": "2 von 9 Charakterbögen übernommen. Die übrigen vollständigen Bögen fehlen noch."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014)",
