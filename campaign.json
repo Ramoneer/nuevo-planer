@@ -1,5 +1,5 @@
 {
-  "updated": "09.12.2026 · Pablo: Flügelmechanik in Ausarbeitung; Schlachtfeld: Regelwerkverweise ergänzt",
+  "updated": "09.12.2026 · Pablo: Flugstatus und Ausarbeitungsstand Untamed Echo bestätigt",
   "sessions": [
     {
       "title": "Session 3 · Hufweide",
@@ -2328,7 +2328,7 @@
           ],
           [
             "Flying",
-            "30 ft. (Bogen; strittig)"
+            "Derzeit grundsätzlich flugunfähig (Homebrew)"
           ],
           [
             "Hit Dice",
@@ -2423,6 +2423,10 @@
               [
                 "Tides of Chaos",
                 "2 / Long Rest · No Action. Wilde Magie bis an ihre Grenzen treiben, um Erfolg zu erzwingen; die Macht hat ihren Preis. Genaue Auslösung, Würfelmechanik, Preis und Surge-Tabelle im PDF nicht definiert; separate Homebrew-Referenz erforderlich."
+              ],
+              [
+                "Ausarbeitungsstand",
+                "Die Spezialisierung inklusive Wild-Magic-Surge-Tabelle ist laut SL vom Spieler bereits soweit ausgearbeitet. Die vollständige Regelreferenz und Tabelle liegen für den Planer noch nicht vor; keine eigenständige Ergänzung."
               ]
             ]
           },
@@ -2439,7 +2443,7 @@
               ],
               [
                 "Aarakocra · MotM 6",
-                "Medium · Humanoid · Walking 30 ft. · Standardflug laut Bogen 30 ft., nicht mit Medium oder Heavy Armor. Flugregel aufgrund Hintergrund und SL-Notiz ungeklärt (siehe unten)."
+                "Medium · Humanoid · Walking 30 ft. · Reguläre Flugbewegung derzeit nicht verfügbar (bestätigt); zukünftige Flügelmechanik in Ausarbeitung."
               ],
               [
                 "Wind Caller · MotM 6",
@@ -2475,12 +2479,16 @@
             "title": "Homebrew · Flügel (in Ausarbeitung)",
             "rows": [
               [
-                "Widerspruch",
-                "Statblock nennt 30 ft. Flying; Hintergrund beschreibt Pablo als flugunfähig. Seite 3 enthält einen ausdrücklichen Vorschlag zur Absprache mit dem DM."
+                "Bestätigter Ausgangszustand",
+                "Pablo ist grundsätzlich flugunfähig. Die reguläre Flugbewegung von 30 ft. aus dem PDF gilt nicht."
               ],
               [
                 "Vorgeschlagene Ersatzregel (nicht bestätigt)",
                 "Keine Aarakocra-Flugbewegung. Kein Fallschaden; Landung auf den Füssen. 1 / Short Rest per Flügelschlag bis zu 15 ft. weit oder 10 ft. hoch abstossen."
+              ],
+              [
+                "Mögliche Entwicklung",
+                "Im Verlauf der Kampagne kann Pablo voraussichtlich das Fliegen wieder erlernen; bereits auf niedrigen Stufen sind möglicherweise kurze Flugphasen vorgesehen. Konkrete Stufen, Dauer und Mechanik sind noch nicht festgelegt."
               ]
             ]
           },
@@ -3211,7 +3219,7 @@
     },
     {
       "title": "Charaktere",
-      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel in Ausarbeitung, detaillierte Untamed-Echo-Mechaniken / Surge-Tabelle, Wind Caller), Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
+      "text": "9 von 9 Charakterbögen übernommen. Offene Punkte: Pablo (Flügelregel / Flugentwicklung in Ausarbeitung, Untamed Echo vom Spieler soweit fertig ausgearbeitet – vollständige Regelreferenz und Surge-Tabelle für den Planer noch beschaffen, Wind Caller), Ti (Zauberliste, Fighting Style, Expertise; Level 3 laut PDF), Tilly (zweite Expertise), Sunny (abweichende Unarmed-Strike-Angabe). Weitere Auffälligkeiten in den Charakterdetails."
     },
     {
       "title": "Inkarnate – Kartenanpassungen",
