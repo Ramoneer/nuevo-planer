@@ -1,6 +1,29 @@
 {
-  "updated": "09.12.2026 · Session 3 vorbereitet – noch nicht begonnen",
+  "updated": "10.12.2026 · Session 3 nachbereitet · Session 4 offen",
   "sessions": [
+    {
+      "title": "Session 4 · Hufweide",
+      "act": "I",
+      "location": "Hufweide",
+      "status": "preparing",
+      "text": "VORBEREITUNG · Sandbox, keine festgelegte Route oder Handlung. Die Gruppe lagert am kleinen Fluss nördlich des Unterschlupfs. Session 3 endete ohne Long Rest; Session 4 beginnt voraussichtlich nach der Long Rest am nächsten Morgen. Cranio trägt die Sphäre. Aelyssra befindet sich darin (Mauro ging früher); Gizmo wird zwischen den Sessions ebenfalls hineingehen, da Chucky in Session 4 abwesend ist. Al'lalaria hatte zuletzt 1 HP. Der Rabe bleibt bei der Gruppe. Reiseabsicht und Ziel zu Beginn der Session klären. Die Gruppe kann die Hufweide in dieser Session nicht verlassen (mehrere Reisetage bis mindestens etwa eine Woche je nach Route).",
+      "scenes": [
+        {
+          "id": "s4-start",
+          "title": "1 · Ausgangslage und freie Entscheidung",
+          "blocks": [
+            {
+              "type": "gm",
+              "text": "Long Rest zu Beginn voraussichtlich als abgeschlossen behandeln; am Ende von Session 3 ausdrücklich noch nicht durchgeführt. Reiseabsicht und nächste Schritte erfragen. Kurze, flexibel einsetzbare optionale Ereignisse/Encounters für die Hufweide vorbereiten. Keine vorgegebene Handlung und keine neu erfundenen Inhalte."
+            },
+            {
+              "type": "character",
+              "text": "Cranio Sakral trägt die Sphäre. Aelyssra ist darin; Gizmo geht vor Session 4 hinein. Al'lalaria Naïlo: zuletzt 1 HP vor Long Rest."
+            }
+          ]
+        }
+      ]
+    },
     {
       "title": "Session 3 · Hufweide",
       "text": "VORBEREITET · Session 3 hat noch nicht begonnen. Geplanter Einstieg: Fortsetzung des in Session 2 begonnenen Wal-Kampfes. Danach freies Spiel; optionale Begegnungen stehen im Sandbox-Schnellzugriff zur Verfügung, ohne feste Reihenfolge.",
@@ -229,7 +252,7 @@
   "characters": [
     {
       "title": "Matilda (Tilly) Aster",
-      "text": "Lightfoot Halfling · Rogue 2 · Charlatan",
+      "text": "Lightfoot Halfling · Rogue 2 · Charlatan\n\nSession 3: Arcana Check zur Aufnahme Al'lalarias in die Sphäre.",
       "sheet": {
         "stats": [
           [
@@ -451,7 +474,7 @@
     },
     {
       "title": "Aelyssra",
-      "text": "Fairy · Warlock 2 – The Genie (Dao) · Hermit · Neutral Good",
+      "text": "Fairy · Warlock 2 – The Genie (Dao) · Hermit · Neutral Good\n\nSession 3: Beteiligte sich an der Verfolgung des Grung-Anführers und nahm den letzten Polymorph-Trank ab, der für den Wal verbraucht wurde. Aktuell in der Sphäre, da Mauro früher gehen musste.",
       "sheet": {
         "stats": [
           [
@@ -698,7 +721,7 @@
     },
     {
       "title": "Gizmo",
-      "text": "Kobold · Artificer 2 · Criminal / Spy · Chaotic Evil",
+      "text": "Kobold · Artificer 2 · Criminal / Spy · Chaotic Evil\n\nSession 3: Verrostetes Kurzschwert erbeutet; Arcana Check zur Aufnahme Al'lalarias in die Sphäre; ermittelte die Trankwirkung und verwandelte damit den Wal. Chucky fehlt in Session 4, deshalb geht Gizmo im Übergang in die Sphäre.",
       "sheet": {
         "stats": [
           [
@@ -1034,7 +1057,7 @@
     },
     {
       "title": "Titianella \"Ti\"",
-      "text": "Tabaxi · Bard 2 (bestätigt; aktualisierter Bogen ausstehend) · Entertainer · Chaotic Neutral",
+      "text": "Tabaxi · Bard 2 (bestätigt; aktualisierter Bogen ausstehend) · Entertainer · Chaotic Neutral\n\nSession 3: Der Gruppe beigetreten; Cranios Javelin traf sie durch eine Natural 1. Kleine Auseinandersetzung; Vorstellung in der Sphäre. Auf Reisen; möchte Herkunft bewusst nicht preisgeben.",
       "sheet": {
         "stats": [
           [
@@ -1558,7 +1581,7 @@
     },
     {
       "title": "Rodrik Häberle",
-      "text": "Variant Human · Fighter 2 · Custom Background\nHerkunftsort: Schürfingen, Karmanisches Reich.",
+      "text": "Variant Human · Fighter 2 · Custom Background\nHerkunftsort: Schürfingen, Karmanisches Reich.\n\nSession 3: Richtete den von Pablo stabilisierten Grung wegen dessen Zugehörigkeit zu den sklavenhaltenden Grung hin. Arcana Check zur Aufnahme Al'lalarias in die Sphäre.",
       "sheet": {
         "stats": [
           [
@@ -1756,7 +1779,7 @@
     },
     {
       "title": "Al'lalaria Naïlo",
-      "text": "Wood Elf · Druid 2 – Circle of Stars · Custom Background",
+      "text": "Wood Elf · Druid 2 – Circle of Stars · Custom Background\n\nSession 3: Gestorben, durch die Sphäre wiederbelebt. Zuletzt 1 HP; noch keine Long Rest. Max. HP im Charakterbogen unverändert.",
       "sheet": {
         "stats": [
           [
@@ -2087,7 +2110,7 @@
     },
     {
       "title": "Cranio Sakral",
-      "text": "Tabaxi · Barbarian 2 · Athlete",
+      "text": "Tabaxi · Barbarian 2 · Athlete\n\nSession 3: Tötete den in einen Giant Toad verwandelten Grung-Anführer. Traf Ti mit Javelin bei Natural 1. Aktueller Träger der Sphäre.",
       "sheet": {
         "stats": [
           [
@@ -2293,7 +2316,7 @@
     },
     {
       "title": "Pablo der Vogelmann",
-      "text": "Aarakocra · Sorcerer 2 – Untamed Echo (Wild Magic MM, Homebrew) · Escaped Curiosity · Chaotic Good",
+      "text": "Aarakocra · Sorcerer 2 – Untamed Echo (Wild Magic MM, Homebrew) · Escaped Curiosity · Chaotic Good\n\nSession 3: Stabilisierte einen Grung, der anschliessend von Rodrik hingerichtet wurde. Arcana Check zur Aufnahme Al'lalarias in die Sphäre.",
       "sheet": {
         "stats": [
           [
@@ -2675,6 +2698,14 @@
       "groups": [
         "Königlicher Rat"
       ]
+    },
+    {
+      "title": "Rabe (verwandelter Wal)",
+      "location": "Hufweide",
+      "groups": [
+        "Begleiter der Gruppe"
+      ],
+      "text": "Der in Session 3 gerettete Wal, nun ein Rabe mit einzelnen bläulichen Federn und dunkelblauem Schnabel. Aussergewöhnlich intelligent; erinnert sich an seine ursprüngliche Existenz und erkennt die Gruppe als seine Retter. Bleibt bei ihr. Bei 0 HP nimmt er wieder seine Walgestalt an. Die Sphäre leuchtet in seiner Nähe schwach bläulich. Statblock: Rabe der Wasserebene (Arbeitstitel, siehe Statblocks). Die genaue Herkunft ist unter verborgenem Weltwissen hinterlegt."
     }
   ],
   "places": [
@@ -2764,7 +2795,7 @@
     {
       "title": "Bach mit dem gestrandeten Wal",
       "location": "Hufweide",
-      "text": "Kleiner Bach nördlich der Höhle unter Hinkelstein. Hier liegt der lebende Wal, bei dem der Kampf gegen die Grung bereits läuft.",
+      "text": "Kleiner Bach nördlich der Höhle unter Hinkelstein. Schauplatz des abgeschlossenen Grung-Kampfes und der Rettung des Wals, der nun als Rabe die Gruppe begleitet. Aktueller Lagerplatz am Ende von Session 3; noch keine Long Rest.",
       "sceneIds": [
         "s3-wal",
         "s3-wal-rettung",
@@ -2866,8 +2897,8 @@
       "text": "Das Skript zu Session 1 beschreibt einen Sturm mit farbigem Wetterleuchten, wechselnden Eiswinden und warmen Böen, unnatürlichen Wolkenformen und Erschütterungen.\n\nAls mögliche individuelle Survival-Ereignisse sind unter anderem ein stehenbleibender Blitz, vom Himmel fallende Fische und ein Wal, fliehende Zentauren, ein wärmender Sonnenstrahl, ein Insektenschwarm, ein Riese aus einer Erdspalte und ein landender Pegasus vorgesehen.\n\nZum geplanten Höhepunkt gehören ein rotgoldener Drache, Tore mit kämpfenden Dämonen und Teufeln, ein gigantisches Auge sowie ein Feuerblitztornado, der sich in einen Wasserstrudel verwandelt.\n\nDiese Angaben stammen aus dem Session-1-Skript. Nicht jedes mögliche Ereignis ist als tatsächlich erlebt bestätigt."
     },
     {
-      "title": "Das mysteriöse Objekt – bisherige Beschreibung",
-      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktueller Träger der Sphäre: Gizmo.\n\nAktuelle Planung – Session 3: Ti verspürt beim Anschluss an die Gruppe ein starkes Interesse und einen Beschützerinstinkt gegenüber der Sphäre. Die Gruppe spürt erneut die Macht und Verbindung zum Objekt. Die Sphäre zieht die Gruppe in sich hinein; weisses Licht der über ihnen schwebenden Sphäre erhellt die im Kreis versammelten Gesichter. Ein Gefühl von Zusammenhalt und Macht entsteht.\n\nBestätigte Homebrew-Regel – Sphäre:\nDie Sphäre dient neben ihrem Storyzweck vor allem als Freeze Zone für abwesende Spieler der neunköpfigen Gruppe. Betreten und Verlassen sind an Storymomente oder die Anwesenheit der Spieler gebunden; sie sollen nicht als frei verfügbare taktische Kampffähigkeit genutzt werden. Im Inneren haben die Charaktere nicht immer die Kontrolle über sich selbst. Bei Abwesenheit des Spielers befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nFreiwilliger Sphärenaustritt im Kampf: Nur für Spieler, die wieder am Tisch anwesend sind. Der Spieler wählt die Kampfrunde und tritt zu Beginn seines eigenen Zuges auf einem freien Feld innerhalb von 5 ft. um die aktuelle Position der Sphäre aus (beim Träger oder dort, wo sich die Sphäre befindet). Im Austrittszug ist keine freiwillige Bewegung möglich, auch nicht durch Dash. Action und Bonus Action bleiben vollständig verfügbar; die Reaction ist ab dem Austritt regulär verfügbar. Der Austritt allein gewährt weder Advantage noch Surprise. Freiwilliges Betreten oder erneutes Betreten im Kampf ist grundsätzlich nicht möglich.\n\nDie beschriebenen Storyereignisse der Session 3 sind geplant, nicht als bereits ausgespielt bestätigt.",
+      "title": "Die Sphäre",
+      "text": "Im Session-1-Skript erscheint ein Objekt, das wie ein perfekter Stein oder ein übergrosses Ei aus Obsidian oder Vulkanglas aussieht. Leicht silberne Nebelstreifen bewegen sich über das Objekt. Die Charaktere verspüren den Drang, es zu beschützen.\n\nIn der Nähe von Energie einer fernen Ebene verfärben sich die Nebelstrudel orangerot und bewegen sich schneller. Das Objekt beginnt zu schweben. Im Skript erleben die Charaktere danach eine dunkle, stille Umgebung und das Gefühl, für den Schutz des Objekts verantwortlich zu sein.\n\nWas das Objekt ist und ob es gut oder böse ist, bleibt offen. Seine genaue Natur und die weiteren Interaktionen werden nicht vorweggenommen.\n\nAktueller Träger der Sphäre: Cranio Sakral.\n\nBestätigte Ereignisse – Session 3: Al'lalaria starb und wurde innerhalb der Sphäre mit 1 HP wiederbelebt. Die Sphäre verbrauchte dabei ihre gesamte Energie und sah danach wie ein nackter Obsidianstein aus. In der Nähe des Wals leuchtete sie schwach bläulich. Die Gruppe erkennt darin einen Zusammenhang mit Energie fremder Existenzebenen; weitere Kräfte sind ihr unbekannt. Aelyssra befindet sich am Ende der Session darin, Gizmo folgt vor Session 4.\n\nBestätigte Homebrew-Regel – Sphäre:\nDie Sphäre dient neben ihrem Storyzweck vor allem als Freeze Zone für abwesende Spieler der neunköpfigen Gruppe. Betreten und Verlassen sind an Storymomente oder die Anwesenheit der Spieler gebunden; sie sollen nicht als frei verfügbare taktische Kampffähigkeit genutzt werden. Im Inneren haben die Charaktere nicht immer die Kontrolle über sich selbst. Bei Abwesenheit des Spielers befinden sich Körper und Geist seines Charakters im Ruhemodus.\n\nFreiwilliger Sphärenaustritt im Kampf: Nur für Spieler, die wieder am Tisch anwesend sind. Der Spieler wählt die Kampfrunde und tritt zu Beginn seines eigenen Zuges auf einem freien Feld innerhalb von 5 ft. um die aktuelle Position der Sphäre aus (beim Träger oder dort, wo sich die Sphäre befindet). Im Austrittszug ist keine freiwillige Bewegung möglich, auch nicht durch Dash. Action und Bonus Action bleiben vollständig verfügbar; die Reaction ist ab dem Austritt regulär verfügbar. Der Austritt allein gewährt weder Advantage noch Surprise. Freiwilliges Betreten oder erneutes Betreten im Kampf ist grundsätzlich nicht möglich.",
       "category": "Kampagnen-Lore",
       "location": "Hufweide",
       "sceneIds": [
@@ -2954,12 +2985,27 @@
       "text": "Novellia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellia. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.",
       "location": "Novellia",
       "category": "Geografie & Reisen"
+    },
+    {
+      "title": "Die Sphäre – verborgenes Weltwissen",
+      "category": "Verborgenes Weltwissen",
+      "text": "NUR SPIELLEITUNG. Die Gruppe schützt die Sphäre und die Sphäre schützt die Gruppe. Al'lalarias Wiederbelebung war eine Machtdemonstration, kein verlässlich wiederholbarer Standardmechanismus. Sie soll die Wertschätzung für die Sphäre und den Schutzinstinkt stärken. Die genauen Kräfte, Kosten und Grenzen bleiben offen.\n\nDie Sphäre leuchtet oder entwickelt eine Aura in der Nähe mächtiger Wesen und Dinge fremder Existenzebenen. Aus toten extraplanaren Wesen kann sie selbstständig Energie aufnehmen (Session 1: toter Nachtmahr). Lebende Wesen können sie stärken, wenn sie aussergewöhnlich mächtig sind und tatsächlich Energie in sie channeln. Die blosse Nähe ist kein garantierter Energiegewinn. Der Tod des Wals hätte die Sphäre erheblich gestärkt. Auch der verwandelte Rabe kann durch seine Herkunft ein schwaches Leuchten auslösen."
+    },
+    {
+      "title": "Herkunft des Wals / Raben",
+      "category": "Verborgenes Weltwissen",
+      "text": "NUR SPIELLEITUNG. Der Wal stammt aus einer nicht näher definierten, eigenständigen Unterwasserebene im Multiversum der Kampagne, nicht zwingend aus der klassischen elementaren Ebene des Wassers. Er war schon als Wal intelligenter als ein gewöhnliches Tier. Als vorläufiger Hintergrund: möglicherweise Teil einer königlichen Familie dieser Ebene. Name der Ebene und genaue Stellung bleiben offen. Bei der Verwandlung hat er alle Erinnerungen behalten. Die Gruppe kennt diesen Hintergrund noch nicht."
+    },
+    {
+      "title": "Kampagnenstruktur – Sandbox und Sphäre",
+      "category": "Kampagnenstruktur",
+      "text": "SL-KONZEPT. Die freie Sandbox und die Entscheidungen der Gruppe stehen im Vordergrund. Die Sphäre ist ein optionaler Anreiz zur Welterkundung und roter Faden der Hintergrundgeschichte, kein Handlungszwang. Machtorte, Ebenenbrüche und Ebenenkonvergenzorte, an denen die Ebenenbarrieren schwach sind und andere Ebenen auf die aktuelle Ebene drücken, sind zentrale Points of Interest. Durch das Aufsuchen dieser Orte kann die Sphäre stärker werden, damit auch die Gruppe stärken und die Hintergrundgeschichte weiterentwickeln. Die Gruppe entscheidet frei, wie intensiv sie sich damit befasst. Die konkrete Geschichte und Entwicklung der Sphäre werden später mit dem SL vertieft."
     }
   ],
   "encounters": [
     {
       "title": "Wal und sechs Grung",
-      "text": "In Session 2 begonnener, noch nicht abgeschlossener Kampf beim gestrandeten Wal. Fortsetzung für Session 3 vorbereitet; Session 3 hat noch nicht begonnen.",
+      "text": "ABGESCHLOSSEN · Session 3. Alle sechs Grung sind tot. Der Wal wurde mit dem letzten Polymorph-Trank in einen Raben verwandelt und begleitet die Gruppe. Drei Tränke verbraucht; Gizmo erbeutete ein verrostetes Kurzschwert. Ursprüngliche Encounter-Szenen bleiben als historische Vorbereitung erhalten.",
       "links": [
         {
           "label": "Grung – Monstersuche (Legacy auswählen)",
@@ -2984,7 +3030,7 @@
       "act": "I",
       "location": "Hufweide",
       "id": "wal",
-      "status": "active",
+      "status": "completed",
       "scenes": [
         {
           "id": "s3-wal",
@@ -3200,7 +3246,7 @@
     },
     {
       "title": "Mysteriöses Objekt",
-      "text": "Mögliche weitere Interaktion mit dem mysteriösen Obsidian-Objekt. Die neue Verbindung und Sphärenmechanik sind in Session 3 konkret vorgesehen; darüber hinausgehende optionale Interaktionen bleiben offen.",
+      "text": "Die Sphäre (auch Stein/Obsidianstein). Die Wiederbelebung und der Energieverlust in Session 3 sind eingetreten. Weitere optionale Interaktionen bleiben offen; siehe Welt & Lore. Historische Szenen bleiben unverändert.",
       "act": "I",
       "location": "Hufweide",
       "id": "object",
@@ -3240,11 +3286,6 @@
   ],
   "open": [
     {
-      "title": "Wal",
-      "text": "Belohnung für die Rettung klären.",
-      "location": "Hufweide"
-    },
-    {
       "title": "Schlachtfeld",
       "text": "Loot-Stufen 10/15/20 bestätigt. Weitere Loot-Details und Objekt-Interaktion klären.",
       "location": "Hufweide"
@@ -3265,25 +3306,172 @@
     {
       "title": "Sphäre – Mechanik",
       "location": "Hufweide",
-      "text": "Bestätigt: Zweck als Freeze Zone, story- und anwesenheitsbezogener Zugang, freiwilliges Betreten im Kampf grundsätzlich unmöglich; Austrittsregeln im Kampf vollständig bestätigt (siehe Welt & Lore). Noch offen: konkrete Kosten/Voraussetzungen des Betretens ausserhalb des Kampfes, soweit relevant, und Grenzen der Selbstkontrolle im Inneren."
+      "text": "Bestätigt: Zweck als Freeze Zone, story- und anwesenheitsbezogener Zugang, freiwilliges Betreten im Kampf grundsätzlich unmöglich; Austrittsregeln im Kampf vollständig bestätigt (siehe Welt & Lore). Noch offen: konkrete Kosten/Voraussetzungen des Betretens ausserhalb des Kampfes, soweit relevant, und Grenzen der Selbstkontrolle im Inneren. Die Wiederbelebung ist keine jederzeit abrufbare Standardfähigkeit. Weitere Kräfte, konkrete Grenzen und Hintergrundgeschichte werden später vertieft."
     },
     {
       "title": "Hufweide – noch nicht definierte Details",
       "location": "Hufweide",
       "text": "Die Anzahl der Zentaurenstämme ist bewusst noch nicht festgelegt. Die grosse Zusammenkunft findet ungefähr einmal pro Jahr an wechselnden Orten statt (vorläufige Festlegung). Konkrete Versammlungsorte sind nicht definiert."
+    },
+    {
+      "title": "Rabe – Herkunft",
+      "location": "Hufweide",
+      "text": "Name und Details der eigenständigen Unterwasserebene sowie die genaue Stellung in der möglicherweise königlichen Familie bleiben bewusst offen."
+    },
+    {
+      "title": "Session 4 – Sandbox-Vorbereitung",
+      "location": "Hufweide",
+      "text": "Kurze, flexibel einsetzbare Ereignisse und Encounters entlang möglicher Reiserouten vorbereiten; keine festgelegte Route, keine neuen Storyinhalte ohne SL-Vorgabe."
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
   "referencePolicy": "Offizielle D&D Beyond Quellen der 2014er Regelbasis bevorzugen; bei mehreren Fassungen Legacy bzw. 2014 auswählen. Homebrew-Klassen, Zauber, Gegenstände und Regeln aus bestätigten Kampagneninformationen oder Charakterbögen übernehmen und als Homebrew kennzeichnen. Unklare oder abweichende Regeln nicht eigenmächtig korrigieren oder verwerfen, sondern zur Prüfung markieren. 2024-Duplikate nicht automatisch als gültige Alternativen übernehmen. Buchquellen und Seitenzahlen nur bei verifizierter Zuordnung. Links unterhalb des relevanten Blocks; keine eigenständige Änderung der Begegnungsmechanik.",
   "currentAct": "I",
   "encounterPolicy": "Bei jedem Encounter Akt (römische Ziffer) und Ort als eigene Felder act und location hinterlegen. Bei neuen Encounters den tatsächlich zugehörigen Akt und Ort aus der Planung übernehmen; unbekannte Angaben als offen kennzeichnen. Alle bisherigen Encounters gehören zu Akt I, Hufweide.",
-  "currentSession": "Session 3 · Hufweide",
+  "currentSession": "Session 4 · Hufweide",
   "currentLocation": "Hufweide",
   "sandboxPolicy": "Aktuelle Session enthält nur konkret vorbereiteten Ablauf. Optionale Encounters werden zentral mit id, act, location, status und scenes gepflegt. Session-Szenen können via encounterId und encounterSceneId auf die Originalblöcke verweisen. Historische Session-Skripte bleiben unverändert. Statuswerte: available, preparing, active, completed, unavailable. Statusannahmen vor Session bestätigen. Ortsbezogene NPCs, Orte, Lore und Hinweise nur bei expliziter Zuordnung oder bestehendem Regionsbezug anzeigen; unzugeordnete Inhalte bleiben allgemein auffindbar.",
   "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
-  "namingPolicy": "Die Region heisst ausschliesslich Hufweide.",
+  "namingPolicy": "Die Region heisst ausschliesslich Hufweide. Die Sphäre ist der einheitliche Name für dasselbe Objekt, das auch Stein, Obsidianstein oder mysteriöses Objekt genannt wird. Historische Skripte behalten ihre ursprüngliche Wortwahl.",
   "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden.",
   "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären. Die Kampagnenwelt wird bedarfsorientiert vertieft: Der Kontinent und zahlreiche Ortsnamen sind auf der Weltkarte bereits angelegt. Detailarbeit konzentriert sich auf den aktuellen Aufenthaltsort und wahrscheinliche kurzfristige Reiseziele; andere Orte werden nur mit bereits bekannten Angaben erfasst. Der SL nennt Orte, Städte oder Reiche, die anschliessend mit gezielten, einzeln gestellten Fragen in angemessener Tiefe erschlossen werden. Bewusst offene Details nicht unnötig erneut abfragen; keine eigenen Welt- oder Storyinhalte ergänzen. Aktuelle Schwerpunkte: Hufweide (höchste unmittelbare Relevanz), Novellia (voraussichtlich in absehbarer Zeit relevant), Karmanisches Reich (relevanter regionaler Kontext). Die Prioritäten folgen der tatsächlichen Entwicklung der Sandbox und stellen keine festgelegte Reiseroute dar.",
-  "currentSphereBearer": "Gizmo",
-  "characterPolicy": "Spielercharaktere sind eine SL-Schnellreferenz, kein Ersatz für den Charakterbogen. Priorität: Grundattribute und Modifikatoren, Skills und Proficiencies/Expertise, Saving Throws, passive Werte, AC, HP, Initiative, Bewegung, Sinne, Resistenzen sowie kurze Übersicht der besonderen Fähigkeiten. Ausführliche Actions, Spells, Ausrüstung und Detailregeln nachrangig aufklappbar erhalten; fehlende Details nicht routinemässig einzeln abfragen, ausser sie sind für die Session oder Grundwerte relevant. Bestehende Charakterinformationen nicht löschen; unbekannte Werte offen lassen."
+  "currentSphereBearer": "Cranio Sakral",
+  "characterPolicy": "Spielercharaktere sind eine SL-Schnellreferenz, kein Ersatz für den Charakterbogen. Priorität: Grundattribute und Modifikatoren, Skills und Proficiencies/Expertise, Saving Throws, passive Werte, AC, HP, Initiative, Bewegung, Sinne, Resistenzen sowie kurze Übersicht der besonderen Fähigkeiten. Ausführliche Actions, Spells, Ausrüstung und Detailregeln nachrangig aufklappbar erhalten; fehlende Details nicht routinemässig einzeln abfragen, ausser sie sind für die Session oder Grundwerte relevant. Bestehende Charakterinformationen nicht löschen; unbekannte Werte offen lassen.",
+  "sessionArchive": [
+    {
+      "title": "Session 3 · Hufweide",
+      "act": "I",
+      "location": "Hufweide",
+      "status": "completed",
+      "text": "TATSÄCHLICHER VERLAUF · Session 3 abgeschlossen. Das ursprüngliche Skript bleibt unverändert.",
+      "blocks": [
+        {
+          "type": "narrative",
+          "text": "Grung-Encounter: Der Anführer verwendete zwei Polymorph-Tränke, um zuerst seinen letzten Bewacher und dann sich selbst in Giant Toads zu verwandeln. Er versuchte zu fliehen. Ti, Aelyssra, Gizmo und Cranio verfolgten ihn; Cranio tötete ihn. Alle Grung sind tot. Pablo stabilisierte einen überlebenden Grung; Rodrik richtete ihn wegen der Sklavenhaltung der Grung hin. Die Spined Devils hatten keinen weiteren Einfluss; das Schlachtfeld wurde nicht erneut besucht."
+        },
+        {
+          "type": "character",
+          "text": "Ti konzentrierte sich während des Kampfes auf den Anführer. Cranio traf sie durch eine Natural 1 mit seinem Javelin, worauf es zu einer kleinen Auseinandersetzung kam. In der Sphäre stellte sich Ti der Gruppe vor. Sie ist auf Reisen, möchte aber ihre Herkunft bewusst nicht preisgeben; ansonsten hat sie wenig erzählt."
+        },
+        {
+          "type": "character",
+          "text": "Al'lalaria Naïlo ging während des Kampfes zu Boden und starb nach unglücklichen Würfen. Gizmo, Pablo, Tilly und Rodrik führten die Arcana Checks durch und brachten sich und Al'lalaria in die Sphäre. Durch Berührung der Sphäre gelangten auch die beiden Tabaxi und Aelyssra hinein. Im Kreis sah die Gruppe, wie die Energie der Sphäre in Al'lalarias Brust sank. Auf der realen Ebene erwachte sie mit 1 HP. Die Sphäre war danach ausgelaugt und sah wie ein nackter Obsidianstein aus."
+        },
+        {
+          "type": "loot",
+          "text": "Aelyssra nahm dem toten Anführer den letzten Polymorph-Trank ab. Gizmo nahm einem Grung ein verrostetes Kurzschwert ab. Kein weiteres nennenswertes Loot. Alle drei Polymorph-Tränke sind verbraucht."
+        },
+        {
+          "type": "narrative",
+          "text": "Gizmo ermittelte durch Checks die Wirkung des Tranks. Die Gruppe diskutierte: Wal zurücklassen; Wal töten und die Sphäre mit seiner Ebenenenergie stärken; Wal verwandeln. Sie entschied sich für die Verwandlung. Gizmo goss den letzten Trank in das Blasloch. Der Wal wurde zum Raben, flog zunächst davon und kehrte zurück. Er erkennt die Gruppe als seine Retter und bleibt bei ihr. Bläuliche Federn, dunkelblauer Schnabel. Der Stein hatte in der Nähe des Wals schwach bläulich geleuchtet."
+        },
+        {
+          "type": "gm",
+          "text": "Das Töten des Wals hätte die Sphäre erheblich gestärkt. Der Rabe behält seine Erinnerungen und extraplanare Herkunft; die Sphäre würde auch in seiner Nähe schwach leuchten. Die Herkunft bleibt verborgenes Weltwissen (siehe Welt & Lore)."
+        },
+        {
+          "type": "character",
+          "text": "Sessionende am kleinen Fluss: Cranio trägt die Sphäre. Aelyssra befindet sich darin, da Mauro früher gehen musste. Gizmo geht im Übergang vor Session 4 ebenfalls hinein, da Chucky abwesend ist. Al'lalaria zuletzt 1 HP. Keine Long Rest durchgeführt. Kein festes Reiseziel vereinbart."
+        }
+      ]
+    }
+  ],
+  "statblocks": [
+    {
+      "title": "Rabe der Wasserebene",
+      "id": "raven",
+      "location": "Hufweide",
+      "category": "Homebrew",
+      "text": "Arbeitstitel · Tiny Beast · Gesinnung nicht definiert · Homebrew auf Basis des Raven (D&D 5e, 2014).\nErscheinung: einzelne bläuliche Federn und dunkelblauer Schnabel. Verhalten: aussergewöhnlich intelligent, behält Erinnerungen, bleibt bei seinen Rettern.",
+      "statblock": {
+        "abilities": [
+          [
+            "STR",
+            "2",
+            "−4"
+          ],
+          [
+            "DEX",
+            "14",
+            "+2"
+          ],
+          [
+            "CON",
+            "8",
+            "−1"
+          ],
+          [
+            "INT",
+            "10",
+            "+0"
+          ],
+          [
+            "WIS",
+            "12",
+            "+1"
+          ],
+          [
+            "CHA",
+            "6",
+            "−2"
+          ]
+        ],
+        "stats": [
+          [
+            "Armor Class",
+            "12"
+          ],
+          [
+            "Hit Points",
+            "1 (1d4 − 1)"
+          ],
+          [
+            "Speed",
+            "10 ft., fly 50 ft."
+          ],
+          [
+            "Skills",
+            "Perception +3"
+          ],
+          [
+            "Passive Perception",
+            "13"
+          ],
+          [
+            "Languages",
+            "—"
+          ],
+          [
+            "Challenge",
+            "0 (10 XP)"
+          ],
+          [
+            "Proficiency Bonus",
+            "+2"
+          ]
+        ],
+        "traits": [
+          [
+            "Mimicry",
+            "The raven can mimic simple sounds it has heard. A creature that hears the sounds can tell they are imitations with a successful DC 10 Wisdom (Insight) check."
+          ],
+          [
+            "Polymorphed Form",
+            "If the raven drops to 0 hit points, it reverts to its original whale form."
+          ],
+          [
+            "Planar Origin",
+            "Despite its transformation, the raven retains its original extraplanar origin. When brought close to the obsidian stone, the stone emits a faint bluish glow."
+          ]
+        ],
+        "actions": [
+          [
+            "Beak",
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1 piercing damage."
+          ]
+        ]
+      },
+      "notes": "Bestätigter Statblock aus der Nachbereitung; INT 10 war ursprünglich als vorläufiger Wert markiert. Der Arbeitstitel bezeichnet keine festgelegte offizielle Wasserebene."
+    }
+  ]
 }
