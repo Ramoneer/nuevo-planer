@@ -1,5 +1,5 @@
 {
-  "updated": "10.12.2026 · Session 3: Wal-Kampf",
+  "updated": "10.12.2026 · Weltgeschichte Erda, Velumtenor und Nuevo",
   "sessions": [
     {
       "title": "Session 4 · Hufweide",
@@ -2711,7 +2711,14 @@
   "places": [
     {
       "title": "Nuevo",
-      "text": "Nuevo ist der Kontinent, auf dem die Kampagne spielt, auf einer fernen, riesigen Welt in einer anderen Existenzebene als Erda. Verschiedene kleinere Völker bewohnen diese wilden, gefährlichen und fantastischen Lande. Vor 800 Jahren landeten die aus Erda geflohenen Erdanier mit ihrer Weltenstadt auf Nuevo. Die Stadt und das Ereignis werden Sternenfall genannt."
+      "text": "Nuevo ist der Kontinent auf Velumtenor, auf dem die Kampagne spielt, nicht der Name der Welt oder Existenzebene. Verschiedene einheimische Völker bewohnen diese wilden, gefährlichen, wunderschönen und fantastischen Lande. Vor dem Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos.\n\nVor rund 800 Jahren landete die aus Erda geflohene Weltenstadt im Nordosten Nuevos. Seit etwa 300 Jahren breiten sich Teile der erdanischen Bevölkerung über den Kontinent aus. Das Verhältnis zu den Ureinwohnern ist gemischt und regional unterschiedlich.",
+      "location": "Velumtenor",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Nuevo – Kontinent und Ureinwohner"
+        }
+      ]
     },
     {
       "title": "Hufweide",
@@ -2759,8 +2766,14 @@
     },
     {
       "title": "Karmanisches Reich",
-      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nKönigsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Amethyst-Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.\n\nDer Amethyst-Orden, benannt nach dem violetten Edelstein, ist der Hüter des Rechts im Karmanischen Reich. Sein Oberhaupt ist Valdemar Kupfinger, Hüter der Gerechtigkeit.\n\nGerechtigkeit ist stark\nEin hungernder Dieb, der aus Not jemandem etwas stiehlt, begeht dennoch eine Straftat und wird gleich behandelt wie jemand, der sich nicht in einer Notlage befindet.\n\nGerechtigkeit ist blind\nRitter des Amethyst-Ordens haben kein Recht, sich durch ihre Handlungen unnötig zu bereichern. Das Durchsetzen der Gerechtigkeit ist Reichtum genug. Dennoch werden fortgeschrittene Mitglieder reichlich entlohnt, wohnen fürstlich und verfügen über die beste im Karmanischen Reich verfügbare Ausrüstung.\n\nGerechtigkeit ist demütig\nNiemand ausser dem Königshaus ist von der gerechten Hand des Amethyst-Ordens ausgenommen.\n\nArchitektur und Erscheinungsbild\nDie Farbe Rot ist im Reich besonders beliebt. Die Dächer der meisten Häuser bestehen aus roten Ziegeln. Armeen und Wachen sind ebenfalls rot geschmückt.\n\nOrtschaften und Regionen: Karburg, Karbrücken, Schürfingen, Tiefengraben, Helle Eisenerzberge, Dunkle Eisenerzberge.",
-      "location": "Nuevo"
+      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nVelumtenor besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nKönigsfamilie Karmin\nDas Karmanische Reich steht unter der Herrschaft der Königsfamilie Karmin. König Holber Karmin und Königin Lissarella stehen an ihrer Spitze. Prinz Germhar ist der Bruder des Königs.\n\nKöniglicher Rat – Reihenfolge nach Wichtigkeit\n1. Prinz Germhar – Reichtumsverwalter.\n2. Kassra Lenzer – Meisterin der Arkanjagd (anti-magischer Verbund; Hexenjäger und Inquisitoren).\n3. Valdemar Kupfinger – Hüter der Gerechtigkeit, Oberhaupt des Amethyst-Ordens.\n4. Erika Falbert – Baumeisterin, zuständig für Bergbau und Infrastruktur.\n\nDer Amethyst-Orden, benannt nach dem violetten Edelstein, ist der Hüter des Rechts im Karmanischen Reich. Sein Oberhaupt ist Valdemar Kupfinger, Hüter der Gerechtigkeit.\n\nGerechtigkeit ist stark\nEin hungernder Dieb, der aus Not jemandem etwas stiehlt, begeht dennoch eine Straftat und wird gleich behandelt wie jemand, der sich nicht in einer Notlage befindet.\n\nGerechtigkeit ist blind\nRitter des Amethyst-Ordens haben kein Recht, sich durch ihre Handlungen unnötig zu bereichern. Das Durchsetzen der Gerechtigkeit ist Reichtum genug. Dennoch werden fortgeschrittene Mitglieder reichlich entlohnt, wohnen fürstlich und verfügen über die beste im Karmanischen Reich verfügbare Ausrüstung.\n\nGerechtigkeit ist demütig\nNiemand ausser dem Königshaus ist von der gerechten Hand des Amethyst-Ordens ausgenommen.\n\nArchitektur und Erscheinungsbild\nDie Farbe Rot ist im Reich besonders beliebt. Die Dächer der meisten Häuser bestehen aus roten Ziegeln. Armeen und Wachen sind ebenfalls rot geschmückt.\n\nOrtschaften und Regionen: Karburg, Karbrücken, Schürfingen, Tiefengraben, Helle Eisenerzberge, Dunkle Eisenerzberge.\n\nDas Reich weiss um den Ewigen Krieg im Nordosten Nuevos. Seine Haltung zu Sternenfall ist ambivalent: Der Sternenfall verursachte den vollständigen Ebenenbruch; zugleich trägt die Stadt die Hauptlast der Verteidigung des Kontinents.",
+      "location": "Nuevo",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Erdanier und Ureinwohner – Verhältnis und Identität"
+        }
+      ]
     },
     {
       "title": "Karburg",
@@ -2810,63 +2823,304 @@
     {
       "title": "Novellia",
       "location": "Nuevo",
-      "text": "Novellia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellia. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen."
+      "text": "Novellia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellia. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.\n\nNovellia steht für den Neuanfang der ausgewanderten Erdanier und die Vereinigung beziehungsweise das Zusammenkommen mit den Ureinwohnern Nuevos.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Novellia – Gründung und Entwicklung"
+        },
+        {
+          "section": "lore",
+          "title": "Erdanier und Ureinwohner – Verhältnis und Identität"
+        }
+      ]
     },
     {
       "title": "Sternenfall",
       "location": "Nuevo",
-      "text": "Weltenstadt und ehemalige Metropole der erdanischen Zivilisation, mit der die Erdanier vor 800 Jahren aus Erda flohen und auf Nuevo landeten. Sternenfall bezeichnet sowohl die Stadt als auch das Ereignis. Nicht identisch mit der später gegründeten Stadt Novellia."
+      "text": "Weltenstadt und ehemalige Metropole der erdanischen Zivilisation, mit der die Erdanier vor rund 800 Jahren aus Erda flohen. Sie fiel auf Velumtenor vom Himmel und kam nach einer langen Schleifspur im Nordosten Nuevos am Fusse von Erdas Rast zum Stillstand. Der beschädigte Hauptkern blieb intakt; ganze Stadtteile liegen entlang der Schleifspur. Die Stadt wurde wiederaufgebaut und führt die Verteidigung im Ewigen Krieg an. Sternenfall bezeichnet Stadt und Ereignis; nicht identisch mit Novellia.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Sternenfall – Ankunft der Weltenstadt"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Zerstörung, Schleifspur und Wiederaufbau"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Verlust von Wissen und Technologie"
+        },
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        }
+      ]
     },
     {
       "title": "Nordöstliches Tor",
       "location": "Nuevo",
-      "text": "Nordöstlich der Weltenstadt Sternenfall gelegen. Beim Durchbruch der Ebenenbarriere während der Flucht aus Erda geöffnet; die Barriere ist dort vollständig zerbrochen. Das Böse strömt hindurch in den nordöstlichen Bereich oberhalb von Nuevo."
+      "text": "Nordöstlich der Weltenstadt Sternenfall gelegen. Beim Durchbruch der Ebenenbarriere Velumtenors während der Flucht aus Erda geöffnet; die Barriere ist dort vollständig zerbrochen. Dunkle Mächte strömen weiterhin hindurch. Der Ewige Krieg dauert an.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Das nordöstliche Tor und der Verteidigungskrieg"
+        },
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        }
+      ]
+    },
+    {
+      "title": "Velumtenor",
+      "text": "Die aktuelle Welt und Existenzebene. Nuevo ist der bisher für die Kampagne relevante Kontinent. Velumtenor besitzt seit jeher schwache Ebenenbarrieren und wiederkehrende Konvergenzstürme.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Velumtenor – Welt und Existenzebene"
+        }
+      ]
+    },
+    {
+      "title": "Erdas Rast",
+      "text": "Gewaltiger Berg, an dessen Fusse die Weltenstadt Sternenfall nach ihrem Sturz und der Schleifbewegung zum Stillstand kam.",
+      "location": "Nuevo",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Sternenfall – Ankunft der Weltenstadt"
+        }
+      ]
+    },
+    {
+      "title": "Schleifspur des Sternenfalls",
+      "text": "Entlang der Schleifspur der Weltenstadt liegen bis heute abgerissene, teilweise im Boden steckende Stadtteile der ursprünglichen Metropole. Einzelne Bereiche könnten intakt und begehbar sein. Kein Eigenname festgelegt; die Bezeichnung ist beschreibend.",
+      "location": "Nuevo",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Sternenfall – Zerstörung, Schleifspur und Wiederaufbau"
+        }
+      ]
+    },
+    {
+      "title": "Nordosten Nuevos – Gebiet des Ewigen Krieges",
+      "text": "Geografisch noch nicht benanntes Gebiet im Nordosten Nuevos, in dem der Ewige Krieg zwischen den von Sternenfall angeführten Verteidigern und den eindringenden dunklen Mächten stattfindet. Die Bezeichnung ist beschreibend, kein festgelegter Ortsname.",
+      "location": "Nuevo",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        }
+      ]
     }
   ],
   "lore": [
     {
       "title": "Existenzebenen – Planes of Existence",
-      "text": "Das Universum besteht aus unzähligen Existenzebenen (Planes of Existence), darunter die Ebenen der verschiedenen Elemente, des Lichts, der Dunkelheit sowie die verschiedenen Höllen. Gewisse Ebenen sind über Portale und andere Wege miteinander verbunden. Die meisten sind jedoch durch eine Art Barriere voneinander getrennt."
+      "text": "Das Universum besteht aus unzähligen Existenzebenen (Planes of Existence), darunter die Ebenen der verschiedenen Elemente, des Lichts, der Dunkelheit sowie die verschiedenen Höllen. Gewisse Ebenen sind über Portale und andere Wege miteinander verbunden. Die meisten sind jedoch durch eine Art Barriere voneinander getrennt.\n\nDas Multiversum umfasst auch verschiedene Himmel. Erda und Velumtenor bezeichnen jeweils eine Welt und ihre Existenzebene. Nuevo ist ein Kontinent auf Velumtenor.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Velumtenor – Welt und Existenzebene"
+        }
+      ]
     },
     {
       "title": "Erda – Höhepunkt der Zivilisation",
-      "text": "Erda war eine von vielen Arten von Leben besiedelte Existenzebene. Ihre Zivilisation erreichte den Zenit der magischen und technischen Möglichkeiten innerhalb der Fantasy- und D&D-Regeln.\n\nZu ihren Errungenschaften gehörten fliegende Städte, Unterwasserstädte, Portale zwischen Städten und Kontinenten, mechanische Kampfmaschinen und magische Relikte, welche die Realität nach ihren Vorstellungen beugten. Die Bewohner begannen, wie die Götter selbst zu leben."
+      "text": "Erda bezeichnet die ursprüngliche Welt und Existenzebene. Ihre Einwohner verstanden sich als ein gemeinsames Volk, die Erdanier, ungeachtet ihrer verschiedenen Spezies. Grundlegende interne Konflikte waren weitgehend überwunden; vereinzelte Intrigen und Kämpfe blieben möglich, sind für die Weltgeschichte aber nicht zentral.\n\nÜber mehrere Jahrtausende widmeten sich die Erdanier dem Fortschritt von Technik, Magie und Glauben. Sie erreichten den Zenit der magisch-technischen Möglichkeiten innerhalb der D&D-Fantasy-Massstäbe. Zu ihren Errungenschaften gehörten fliegende Schiffe und Städte, Unterwasserstädte, Portale zwischen Städten und Kontinenten, mechanische Kampfmaschinen, lebenserhaltende und heilende Maschinen sowie magische Relikte, welche die Realität nach ihren Vorstellungen beugten. Sie arbeiteten an den Grenzen ihrer Sterblichkeit; ob sie Unsterblichkeit erreichten, ist nicht definiert. In gewisser Weise lebten sie wie Götter.\n\nIhr Wohlstand und ihr Wissen weckten das Interesse der dunklen Mächte.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Erda – Reisen im Multiversum"
+        },
+        {
+          "section": "lore",
+          "title": "Erda – Krieg, Untergang und Flucht"
+        }
+      ]
     },
     {
       "title": "Erda – Krieg, Untergang und Flucht",
-      "text": "Der gewaltige Reichtum und das Wissen der Zivilisation zogen böse Mächte an. Über viele Jahrtausende kämpfte die Bevölkerung Erdas gegen eine Übermacht dunkler Mächte, die zunehmend die Oberhand gewann.\n\nDie Weisesten und Mächtigsten planten deshalb die Flucht von Erda. So viele Teile der Bevölkerung wie möglich versammelten sich in der gewaltigen Metropole, dem Herzen ihrer Zivilisation.\n\nWährend der finalen Schlacht wurde die Stadt durch ein magisches Ritual aus der Realität ihrer Ebene entankert und durch Zeit und Raum geschleudert. Das Ritual konnte in den letzten Stunden nicht vollständig fehlerfrei durchgeführt werden.\n\nDie Erdanier flohen mit dieser Weltenstadt aus der Existenzebene Erda. Durch das missglückte Fluchtritual durchbrachen sie die bereits schwache Barriere der anderen Existenzebene, auf der Nuevo liegt."
+      "text": "Über viele Jahrtausende kämpften die Erdanier gegen die dunklen Mächte. Trotz weiterhin hohen technologischen Standards verfiel die Zivilisation zunehmend. Als die Erdanier erkannten, dass ihr Untergang unausweichlich war, verlagerten sie den Fokus vom Sieg auf die Rettung möglichst grosser Teile ihrer Bevölkerung, Technologie und Zivilisation.\n\nSie konzentrierten diese in einer gewaltigen Metropole, dem Herzen ihrer Zivilisation. Als letzter Rettungsversuch sollte ein magisches Ritual die gesamte Stadt von Erda entankern und an einen anderen Ort beziehungsweise auf eine andere Existenzebene versetzen.\n\nWährend des endgültigen Kampfes gegen das Böse wurden Teile des Rituals unter Zeitdruck und in der Not fehlerhaft durchgeführt. Die Stadt wurde durch Zeit und Raum geschleudert und gelangte nach Velumtenor, dessen Ebenenbarriere sie im Nordosten Nuevos vollständig durchbrach. Ob Velumtenor bewusst als Ziel gewählt wurde oder seine schwachen Ebenenbarrieren für die Landung ausschlaggebend waren, bleibt offen.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Erda – Höhepunkt der Zivilisation"
+        },
+        {
+          "section": "lore",
+          "title": "Die dunklen Mächte"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Ankunft der Weltenstadt"
+        },
+        {
+          "section": "open",
+          "title": "Erda und Velumtenor – bewusst offene Weltgeschichte"
+        }
+      ]
     },
     {
       "title": "Nuevo – Kontinent und Ureinwohner",
-      "text": "Nuevo ist der Kontinent, auf dem die Kampagne spielt, auf einer fernen, riesigen Welt in einer anderen Existenzebene als Erda. Verschiedene kleinere Völker bewohnen diese noch wilden, gefährlichen, aber auch wunderschönen und fantastischen Lande."
+      "text": "Nuevo ist der Kontinent auf Velumtenor, auf dem die Kampagne spielt, nicht der Name der Welt oder Existenzebene. Verschiedene einheimische Völker bewohnen diese wilden, gefährlichen, wunderschönen und fantastischen Lande. Vor dem Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos.\n\nVor rund 800 Jahren landete die aus Erda geflohene Weltenstadt im Nordosten Nuevos. Seit etwa 300 Jahren breiten sich Teile der erdanischen Bevölkerung über den Kontinent aus. Das Verhältnis zu den Ureinwohnern ist gemischt und regional unterschiedlich.",
+      "category": "Geografie & Reisen",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Velumtenor – Welt und Existenzebene"
+        },
+        {
+          "section": "lore",
+          "title": "Historische Zeitlinie"
+        },
+        {
+          "section": "places",
+          "title": "Nuevo"
+        }
+      ]
     },
     {
       "title": "Ebenenbarrieren, Intrusionen und Machtorte",
-      "text": "Auf Nuevo sind die Barrieren zu anderen Existenzebenen besonders schwach. Deshalb kommt es immer wieder zu Intrusionen aus anderen Ebenen.\n\nEs gibt verschiedene Machtorte, an denen die Barrieren besonders schwach sind und sich andere Existenzebenen regelrecht physisch und magisch manifestieren."
+      "text": "Velumtenor besitzt seit jeher besonders schwache Barrieren gegenüber anderen Existenzebenen. Andere Ebenen beeinflussen die Welt durch Intrusionen; Konvergenzstürme gab es bereits vor dem Sternenfall, sowohl lokal als auch grossflächig.\n\nEs gibt verschiedene Machtorte, an denen die Barrieren besonders schwach sind und sich andere Existenzebenen physisch und magisch manifestieren. Der vollständige Ebenenbruch im Nordosten Nuevos entstand erst durch den Sternenfall. Bei manchen Konvergenzstürmen gelangen auch Bedrohungen aus dem Nordosten in andere Gebiete des Kontinents.",
+      "category": "Kosmologie",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Velumtenor – Welt und Existenzebene"
+        },
+        {
+          "section": "lore",
+          "title": "Konvergenzsturm – Beobachtete und mögliche Phänomene"
+        },
+        {
+          "section": "lore",
+          "title": "Kampagnenstruktur – Sandbox und Sphäre"
+        }
+      ]
     },
     {
       "title": "Sternenfall – Ankunft der Weltenstadt",
-      "text": "Vor 800 Jahren flohen die Erdanier mit ihrer Weltenstadt durch ein missglücktes Ritual aus der Existenzebene Erda. Dabei durchbrachen sie die bereits schwache Ebenenbarriere der anderen Existenzebene, auf der Nuevo liegt. Die Stadt krachte in die neue Ebene und kam auf Nuevo am Fusse eines gewaltigen Berges zum Stillstand. Die Ureinwohner nannten die Weltenstadt Sternenfall; auch das Ereignis trägt diesen Namen.\n\nBeim Durchbruch öffnete sich das nordöstliche Tor. Dort ist die Ebenenbarriere vollständig zerbrochen."
+      "text": "Vor rund 800 Jahren flohen die Erdanier mit ihrer gewaltigen Weltenstadt aus Erda. Das fehlerhafte Entankerungsritual führte sie nach Velumtenor. Die Stadt durchbrach die bereits schwache Ebenenbarriere im Nordosten Nuevos vollständig, fiel vom Himmel und schlitterte über weite Teile des Landes, bis sie am Fusse des gewaltigen Berges Erdas Rast zum Stillstand kam.\n\nDie Ureinwohner nannten das Ereignis und die Weltenstadt Sternenfall. Der Durchbruch öffnete das nordöstliche Tor. Der Sternenfall ist nicht die Ursache der ursprünglich schwachen Barrieren oder aller Konvergenzstürme Velumtenors.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Erda – Krieg, Untergang und Flucht"
+        },
+        {
+          "section": "lore",
+          "title": "Velumtenor – Welt und Existenzebene"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Zerstörung, Schleifspur und Wiederaufbau"
+        },
+        {
+          "section": "lore",
+          "title": "Das nordöstliche Tor und der Verteidigungskrieg"
+        },
+        {
+          "section": "lore",
+          "title": "Historische Zeitlinie"
+        },
+        {
+          "section": "places",
+          "title": "Sternenfall"
+        },
+        {
+          "section": "places",
+          "title": "Erdas Rast"
+        }
+      ]
     },
     {
       "title": "Das nordöstliche Tor und der Verteidigungskrieg",
-      "text": "Beim Durchbruch der Ebenenbarriere durch die aus Erda fliehende Weltenstadt öffnete sich nordöstlich der Weltenstadt das nordöstliche Tor. Die Barriere ist dort vollständig zerbrochen; durch das Tor strömen weiterhin die Mächte des Bösen in den nordöstlichen Bereich oberhalb von Nuevo.\n\nZusätzlich verhielten sich die Regeln der Magie auf der neuen Existenzebene anders als auf Erda. Die Neuankömmlinge mussten deshalb den grössten Teil ihrer Ressourcen in die Verteidigung der Weltenstadt investieren.\n\n500 Jahre bekämpften sie die dunklen Mächte, bis sich die Situation stabilisierte. Die Invasion aus dem Nordosten dauert weiterhin an."
+      "text": "Beim Durchbruch der Ebenenbarriere während der Flucht aus Erda öffnete sich nordöstlich der Weltenstadt das nordöstliche Tor. Die Barriere ist dort vollständig zerbrochen. Durch das Tor drängen dunkle Mächte weiterhin in den Nordosten Nuevos.\n\nDie Magie verhielt sich auf Velumtenor anders als auf Erda; die Neuankömmlinge mussten den grössten Teil ihrer Ressourcen in Wiederaufbau und Verteidigung investieren. Nach etwa 500 Jahren stabilisierte sich die Situation so weit, dass Teile der Bevölkerung auswandern konnten. Der Krieg endete nicht: Er dauert bis heute als Ewiger Krieg an.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Sternenfall – Ankunft der Weltenstadt"
+        },
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        },
+        {
+          "section": "places",
+          "title": "Nordöstliches Tor"
+        }
+      ]
     },
     {
       "title": "Die Ausbreitung der Neuankömmlinge",
-      "text": "Erst nach 500 Jahren Verteidigung begann sich die Bevölkerung auszubreiten. Sie bestand hauptsächlich aus Menschen, Elfen und Zwergen sowie zu kleineren Teilen aus Halblingen, Orks, Gnomen, Dragonborn und Tieflingen.\n\nSüden: Die naturliebenden Völker, angeführt von den weisen Elfen, zogen in Richtung der blühenden Wälder und Wiesen.\n\nNorden: Die eifrigen Zwerge und andere tüftelnde Spezies zogen in die kalten, aber erzreichen Berge.\n\nDie Menschen und andere Völker suchten ihr Glück am anderen Horizont, weg von der anhaltenden Invasion aus dem Nordosten."
+      "text": "Nach etwa 500 Jahren Verteidigung, also vor rund 300 Jahren, konnte sich ein Teil der erdanischen Bevölkerung über Nuevo ausbreiten. In Sternenfall gibt es alle möglichen D&D-Spezies, hauptsächlich aber Menschen, Elfen, Zwerge und ihnen nahestehende Völker; zu weiteren Gruppen zählen nach den bisherigen Notizen Halblinge, Orks, Gnome, Dragonborn und Tieflinge.\n\nZwerge zogen insbesondere in die kalten, bodenschatzreichen Gebirge. Sie isolierten sich zunehmend, treiben aufgrund ihrer Bodenschätze jedoch Handel mit dem ganzen Kontinent, besonders auch mit Sternenfall.\n\nElfen und andere naturverbundene Völker zogen vor allem in die grossen Wälder im Süden und Südosten, wo sie eigene Städte aufbauten. Dazu zählen insbesondere Waldelfen und möglicherweise waldverbundene Gnome.\n\nReise- und erkundungsfreudige Völker, vor allem Menschen, breiteten sich über ganz Nuevo aus. Novellia im Westen steht für den Neuanfang und das Zusammenkommen mit den Ureinwohnern.\n\nDie meisten ausgewanderten Gruppen verstehen sich heute als eigenständige Völker. Mit räumlicher Nähe zu Sternenfall ist eine stärkere Verbundenheit wahrscheinlich; konkrete politische Bindungen bleiben offen.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        },
+        {
+          "section": "lore",
+          "title": "Erdanier und Ureinwohner – Verhältnis und Identität"
+        },
+        {
+          "section": "lore",
+          "title": "Novellia – Gründung und Entwicklung"
+        },
+        {
+          "section": "lore",
+          "title": "Historische Zeitlinie"
+        }
+      ]
     },
     {
       "title": "Magie – Gesetzmässigkeiten der Ebenen",
-      "text": "Die Regeln der Magie verhalten sich nicht auf jeder Existenzebene gleich. Die Neuankömmlinge mussten nach dem Sternenfall feststellen, dass sich die Magie auf ihrer neuen Ebene anders verhielt als auf Erda. Konkrete Unterschiede wurden noch nicht näher definiert."
+      "text": "Die Regeln der Magie verhalten sich nicht auf jeder Existenzebene gleich. Die Neuankömmlinge mussten nach dem Sternenfall feststellen, dass sich die Magie auf ihrer neuen Ebene anders verhielt als auf Erda. Konkrete Unterschiede wurden noch nicht näher definiert.\n\nDiese neue Ebene heisst Velumtenor. Die veränderten magischen Gesetzmässigkeiten gehören zu den Ursachen des bis heute anhaltenden Wissens- und Technologieverlusts Sternenfalls.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Velumtenor – Welt und Existenzebene"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Verlust von Wissen und Technologie"
+        }
+      ]
     },
     {
       "title": "Götter, Titanen und Glauben",
-      "text": "Mächtige Wesen, Titanen und Götter wandeln auf dieser magischen Welt. Je mehr Macht und/oder Glauben in einem Wesen steckt, desto mächtiger kann es sein.\n\nEin Wesen mit gewaltiger Stärke und Wissen kann selbst ohne Gläubige eine Art Gottheit sein. Umgekehrt kann ein gewöhnlicher Mensch durch den Glauben vieler Anhänger zu Stärke und Macht gelangen.\n\nGlauben und Macht stehen in einem ewigen Vortex. Wer Glauben und Macht vereint, kann zu einer wahren Gottheit aufsteigen.\n\nDa sich viele Gläubige aus der Weltenstadt nun auf dieser Existenzebene befinden, manifestieren sich durch ihren Glauben auch ihre alten Götter auf dieser Ebene."
+      "text": "Mächtige Wesen, Titanen und Götter wandeln auf dieser magischen Welt. Je mehr Macht und/oder Glauben in einem Wesen steckt, desto mächtiger kann es sein.\n\nEin Wesen mit gewaltiger Stärke und Wissen kann selbst ohne Gläubige eine Art Gottheit sein. Umgekehrt kann ein gewöhnlicher Mensch durch den Glauben vieler Anhänger zu Stärke und Macht gelangen.\n\nGlauben und Macht stehen in einem ewigen Vortex. Wer Glauben und Macht vereint, kann zu einer wahren Gottheit aufsteigen.\n\nDa sich viele Gläubige aus der Weltenstadt nun auf Velumtenor befinden, manifestieren sich durch ihren Glauben auch ihre alten Götter auf Velumtenor."
     },
     {
       "title": "Historische Zeitlinie",
-      "text": "Vor dem Sternenfall: Erda erreicht den magisch-technischen Zenit; jahrtausendelanger Krieg gegen dunkle Mächte; Vorbereitung der Flucht.\n\nVor 800 Jahren: Missglücktes Fluchtritual der Erdanier aus Erda, Durchbruch der Ebenenbarriere und Öffnung des nordöstlichen Tors; Landung der Weltenstadt auf Nuevo. Stadt und Ereignis heissen Sternenfall.\n\nVor 800 bis 300 Jahren: 500 Jahre Verteidigung der Weltenstadt.\n\nVor rund 300 Jahren: Stabilisierung der Situation und Beginn der Ausbreitung der Neuankömmlinge; erdanische Entdecker gründen Novellia am westlichen Ende von Nuevo.\n\nGegenwart: Die Invasion aus dem Nordosten dauert an.\n\nDie Angabe von rund 300 Jahren ergibt sich rechnerisch aus den festgelegten 800 und 500 Jahren."
+      "text": "Vor dem Krieg auf Erda: Die Erdanier überwinden grundlegende interne Konflikte; mehrere Jahrtausende magisch-technischer, wissenschaftlicher und religiöser Entwicklung; Reisen im Multiversum. Wohlstand und Fortschritt wecken zunehmend das Interesse dunkler Mächte.\n\nVor dem Sternenfall: Jahrtausendelanger Krieg und Niedergang Erdas; Konzentration von Bevölkerung, Wissen und Technologie in einer Metropole; fehlerhaftes Entankerungsritual während des endgültigen Kampfes.\n\nVor rund 800 Jahren: Durchbruch der Ebenenbarriere Velumtenors im Nordosten Nuevos, Öffnung des nordöstlichen Tors, Sturz und Schleifspur der Weltenstadt bis Erdas Rast. Stadt und Ereignis heissen Sternenfall. Beginn des Wiederaufbaus und der Verteidigung.\n\nVor rund 800 bis 300 Jahren: Verteidigung bis zur Stabilisierung nach etwa 500 Jahren.\n\nVor rund 300 Jahren: Beginn der stärkeren Ausbreitung der Neuankömmlinge, Gründung Novellias im Westen.\n\nGegenwart: Ewiger Krieg im Nordosten, fortschreitender Wissens- und Technologieverlust Sternenfalls, überwiegend eigenständige Nachfahren der ausgewanderten Erdanier und gemischte Beziehungen zu den Ureinwohnern.\n\nKonvergenzstürme und schwache Ebenenbarrieren existierten auf Velumtenor bereits vor dem Sternenfall. Die rund 300 Jahre ergeben sich aus 800 minus 500.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Sternenfall – Ankunft der Weltenstadt"
+        },
+        {
+          "section": "lore",
+          "title": "Die Ausbreitung der Neuankömmlinge"
+        },
+        {
+          "section": "lore",
+          "title": "Nuevo – Kontinent und Ureinwohner"
+        },
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        }
+      ]
     },
     {
       "title": "Hufweide – Landschaft und Reise",
@@ -2894,7 +3148,13 @@
     },
     {
       "title": "Konvergenzsturm – Beobachtete und mögliche Phänomene",
-      "text": "Das Skript zu Session 1 beschreibt einen Sturm mit farbigem Wetterleuchten, wechselnden Eiswinden und warmen Böen, unnatürlichen Wolkenformen und Erschütterungen.\n\nAls mögliche individuelle Survival-Ereignisse sind unter anderem ein stehenbleibender Blitz, vom Himmel fallende Fische und ein Wal, fliehende Zentauren, ein wärmender Sonnenstrahl, ein Insektenschwarm, ein Riese aus einer Erdspalte und ein landender Pegasus vorgesehen.\n\nZum geplanten Höhepunkt gehören ein rotgoldener Drache, Tore mit kämpfenden Dämonen und Teufeln, ein gigantisches Auge sowie ein Feuerblitztornado, der sich in einen Wasserstrudel verwandelt.\n\nDiese Angaben stammen aus dem Session-1-Skript. Nicht jedes mögliche Ereignis ist als tatsächlich erlebt bestätigt."
+      "text": "Das Skript zu Session 1 beschreibt einen Sturm mit farbigem Wetterleuchten, wechselnden Eiswinden und warmen Böen, unnatürlichen Wolkenformen und Erschütterungen.\n\nAls mögliche individuelle Survival-Ereignisse sind unter anderem ein stehenbleibender Blitz, vom Himmel fallende Fische und ein Wal, fliehende Zentauren, ein wärmender Sonnenstrahl, ein Insektenschwarm, ein Riese aus einer Erdspalte und ein landender Pegasus vorgesehen.\n\nZum geplanten Höhepunkt gehören ein rotgoldener Drache, Tore mit kämpfenden Dämonen und Teufeln, ein gigantisches Auge sowie ein Feuerblitztornado, der sich in einen Wasserstrudel verwandelt.\n\nDiese Angaben stammen aus dem Session-1-Skript. Nicht jedes mögliche Ereignis ist als tatsächlich erlebt bestätigt.\n\nKonvergenzstürme sind ein bereits vor dem historischen Sternenfall bestehendes Phänomen Velumtenors. Sie können lokal begrenzt oder weit ausgedehnt auftreten.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Ebenenbarrieren, Intrusionen und Machtorte"
+        }
+      ]
     },
     {
       "title": "Die Sphäre",
@@ -2908,9 +3168,15 @@
     },
     {
       "title": "Das Karmanische Reich",
-      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nNuevo besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.",
+      "text": "Geschichte und Zivilisation\nVor der Ankunft der Erdanier beim Sternenfall war das Karmanische Reich die fortschrittlichste Zivilisation Nuevos. Sein technischer Entwicklungsstand entspricht ungefähr dem späten Mittelalter, mit Rittern und Königreichen.\n\nWirtschaft und Reichtum\nDas Karmanische Reich ist stark im Bergbau verwurzelt. Sein Reichtum beruht auf den Erträgen der angrenzenden Eisenerzberge.\n\nBevölkerung und Mentalität\nDie Karmanier sind gegenüber Fremden eher abweisend eingestellt.\n\nArkanophobie\nVelumtenor besitzt seit jeher sehr schwache Ebenenbarrieren. Wiederkehrende Intrusionen fremder, bösartiger Kräfte aus anderen Existenzebenen beeinflussten die Welt. Die Karmanier können Magie nicht von diesen Intrusionen unterscheiden und betrachten sie deshalb als etwas Böses. Sie sind stark arkanophob und dulden keine Magier.\n\nDas Reich weiss um den Ewigen Krieg im Nordosten Nuevos. Seine Haltung zu Sternenfall ist ambivalent: Der Sternenfall verursachte den vollständigen Ebenenbruch; zugleich trägt die Stadt die Hauptlast der Verteidigung des Kontinents.",
       "category": "Völker & Reiche",
-      "location": "Karmanisches Reich"
+      "location": "Karmanisches Reich",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Erdanier und Ureinwohner – Verhältnis und Identität"
+        }
+      ]
     },
     {
       "title": "Karmanisches Reich – Königsfamilie und Rat",
@@ -2982,9 +3248,19 @@
     },
     {
       "title": "Novellia – Gründung und Entwicklung",
-      "text": "Novellia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellia. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.",
+      "text": "Novellia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellia. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.\n\nNovellia steht für den Neuanfang der ausgewanderten Erdanier und die Vereinigung beziehungsweise das Zusammenkommen mit den Ureinwohnern Nuevos.",
       "location": "Novellia",
-      "category": "Geografie & Reisen"
+      "category": "Geografie & Reisen",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Die Ausbreitung der Neuankömmlinge"
+        },
+        {
+          "section": "places",
+          "title": "Novellia"
+        }
+      ]
     },
     {
       "title": "Die Sphäre – verborgenes Weltwissen",
@@ -2999,7 +3275,212 @@
     {
       "title": "Kampagnenstruktur – Sandbox und Sphäre",
       "category": "Kampagnenstruktur",
-      "text": "SL-KONZEPT. Die freie Sandbox und die Entscheidungen der Gruppe stehen im Vordergrund. Die Sphäre ist ein optionaler Anreiz zur Welterkundung und roter Faden der Hintergrundgeschichte, kein Handlungszwang. Machtorte, Ebenenbrüche und Ebenenkonvergenzorte, an denen die Ebenenbarrieren schwach sind und andere Ebenen auf die aktuelle Ebene drücken, sind zentrale Points of Interest. Durch das Aufsuchen dieser Orte kann die Sphäre stärker werden, damit auch die Gruppe stärken und die Hintergrundgeschichte weiterentwickeln. Die Gruppe entscheidet frei, wie intensiv sie sich damit befasst. Die konkrete Geschichte und Entwicklung der Sphäre werden später mit dem SL vertieft."
+      "text": "SL-KONZEPT. Die freie Sandbox und die Entscheidungen der Gruppe stehen im Vordergrund. Die Sphäre ist ein optionaler Anreiz zur Welterkundung und roter Faden der Hintergrundgeschichte, kein Handlungszwang. Machtorte, Ebenenbrüche und Ebenenkonvergenzorte, an denen die Ebenenbarrieren schwach sind und andere Ebenen auf Velumtenor drücken, sind zentrale Points of Interest. Durch das Aufsuchen dieser Orte kann die Sphäre stärker werden, damit auch die Gruppe stärken und die Hintergrundgeschichte weiterentwickeln. Die Gruppe entscheidet frei, wie intensiv sie sich damit befasst. Die konkrete Geschichte und Entwicklung der Sphäre werden später mit dem SL vertieft.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Ebenenbarrieren, Intrusionen und Machtorte"
+        }
+      ]
+    },
+    {
+      "title": "Velumtenor – Welt und Existenzebene",
+      "text": "Velumtenor ist der verbindliche Name der heutigen Welt und Existenzebene (ein Wort). Nuevo ist ausschliesslich der Name des Kontinents, auf dem die Kampagne spielt, sowie der Kampagnenname. Erda bezeichnet die ursprüngliche Welt und Existenzebene der Erdanier; eine begriffliche Unterscheidung zwischen Welt und Ebene ist hier nicht erforderlich.\n\nVelumtenor besitzt seit jeher besonders schwache Barrieren gegenüber anderen Existenzebenen. Andere Ebenen beeinflussten diese Welt bereits lange vor dem Sternenfall. Konvergenzstürme traten wiederholt auf, teils lokal begrenzt, teils grossflächig. Der Sternenfall verursachte einen zusätzlichen, vollständigen Bruch der Ebenenbarriere im Nordosten Nuevos, nicht aber die grundsätzliche Schwäche der Ebenenbarrieren.\n\nNamensinspiration: lateinisch velum tenue (dünner Schleier). Velumtenor ist der ausdrücklich festgelegte Eigenname, keine wörtliche lateinische Übersetzung.",
+      "category": "Kosmologie",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Ebenenbarrieren, Intrusionen und Machtorte"
+        },
+        {
+          "section": "lore",
+          "title": "Nuevo – Kontinent und Ureinwohner"
+        },
+        {
+          "section": "lore",
+          "title": "Magie – Gesetzmässigkeiten der Ebenen"
+        },
+        {
+          "section": "lore",
+          "title": "Existenzebenen – Planes of Existence"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Ankunft der Weltenstadt"
+        },
+        {
+          "section": "places",
+          "title": "Velumtenor"
+        },
+        {
+          "section": "open",
+          "title": "Erda und Velumtenor – bewusst offene Weltgeschichte"
+        }
+      ]
+    },
+    {
+      "title": "Erda – Reisen im Multiversum",
+      "text": "Die Erdanier kannten den Aufbau des Multiversums bereits vor dem Krieg und reisten zwischen Existenzebenen. Eine geringe Ausbreitung auf anderen Ebenen ist möglich, aber nicht näher festgelegt. Erda blieb ihre zentrale Heimat, da die Lebensbedingungen dort so hervorragend waren.\n\nVermutlich erregten sie durch einen kleineren, bisher nicht definierten Zwischenfall erstmals die Aufmerksamkeit dunkler Mächte. Über lange Zeit verstärkte sich deren Interesse, bis es zum Angriff kam.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Erda – Höhepunkt der Zivilisation"
+        },
+        {
+          "section": "lore",
+          "title": "Die dunklen Mächte"
+        }
+      ]
+    },
+    {
+      "title": "Die dunklen Mächte",
+      "text": "Die dunklen Mächte sind bisher nicht als konkretes Volk, einzelne Fraktion oder klar benannte Wesenheit definiert. Das Böse im Multiversum strebt nach eigener Bereicherung und danach, sich am Guten zu vergehen. Erdas Wohlstand und Fortschritt machten die Welt zu einem Ziel.\n\nOb die dunklen Mächte, die Erda angriffen, mit jenen identisch sind, die heute durch das nordöstliche Tor auf Velumtenor eindringen, bleibt ausdrücklich offen. Der erste Zwischenfall sowie die genaue Natur und Bezeichnung der Mächte sind nicht festgelegt.",
+      "category": "Kosmologie",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Erda – Reisen im Multiversum"
+        },
+        {
+          "section": "lore",
+          "title": "Erda – Krieg, Untergang und Flucht"
+        },
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        },
+        {
+          "section": "open",
+          "title": "Erda und Velumtenor – bewusst offene Weltgeschichte"
+        }
+      ]
+    },
+    {
+      "title": "Sternenfall – Zerstörung, Schleifspur und Wiederaufbau",
+      "text": "Die gewaltige Metropole erinnert in ihrem Aufbau an eine Warhammer-40k-Hive-City (SL-Referenz, kein Bestandteil der Weltgeschichte). Bei der Landung wurde sie zu grossen Teilen zerstört; der Hauptkern blieb intakt, war aber schwer erschüttert und beschädigt. Ganze abgerissene Stadtteile liegen bis heute entlang der Schleifspur, teils in der Erde steckend. Einzelne Bereiche darin könnten noch intakt und begehbar sein; konkrete Bereiche sind nicht definiert.\n\nDie erste Zeit und die ersten Jahre nach der Landung waren dem Wiederaufbau gewidmet. Viel wichtige Technologie ging bereits beim Aufprall verloren.",
+      "category": "Geschichte",
+      "location": "Sternenfall",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Sternenfall – Ankunft der Weltenstadt"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Verlust von Wissen und Technologie"
+        },
+        {
+          "section": "places",
+          "title": "Schleifspur des Sternenfalls"
+        },
+        {
+          "section": "places",
+          "title": "Sternenfall"
+        }
+      ]
+    },
+    {
+      "title": "Sternenfall – Verlust von Wissen und Technologie",
+      "text": "Der Verlust von Wissen und Technologie ist ein bis heute fortschreitender Niedergang, nicht bloss ein einmaliger Rückschlag. Ursachen sind die Zerstörung wichtiger Geräte und Infrastruktur beim Sternenfall, der Tod zentraler Wissensträger bei der Landung, Wissensverlust über die folgenden Jahrhunderte, andere magische Gesetzmässigkeiten auf Velumtenor und die dauerhafte Konzentration Sternenfalls auf den Kampf gegen die dunklen Mächte.\n\nSternenfall setzt weiterhin einen grossen Teil seiner Ressourcen für die Verteidigung im Nordosten ein. Welche Technologien oder Kenntnisse konkret erhalten sind, bleibt offen.",
+      "category": "Geschichte",
+      "location": "Sternenfall",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Sternenfall – Zerstörung, Schleifspur und Wiederaufbau"
+        },
+        {
+          "section": "lore",
+          "title": "Magie – Gesetzmässigkeiten der Ebenen"
+        },
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        },
+        {
+          "section": "places",
+          "title": "Sternenfall"
+        }
+      ]
+    },
+    {
+      "title": "Der Ewige Krieg",
+      "text": "Der Ewige Krieg ist der bis heute andauernde Konflikt im Nordosten Nuevos. Dort kämpfen Halbgötter, Götter, Drachen und andere ausserordentlich mächtige Wesen beständig gegeneinander. Auf der verteidigenden Seite stehen unter Führung Sternenfalls die Erdanier, welche die durch das nordöstliche Tor eindringenden dunklen Mächte zurückhalten. Die genaue Zuordnung einzelner Wesen zu den Seiten bleibt offen.\n\nDie Verteidigung schützt den übrigen Kontinent, bindet jedoch weiterhin Ressourcen und trägt zum fortschreitenden Wissens- und Technologieverlust Sternenfalls bei. Der Ewige Krieg bezeichnet den Konflikt; der geografische Name des betroffenen Gebietes ist noch nicht definiert.",
+      "category": "Geschichte",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Die dunklen Mächte"
+        },
+        {
+          "section": "lore",
+          "title": "Sternenfall – Verlust von Wissen und Technologie"
+        },
+        {
+          "section": "lore",
+          "title": "Das nordöstliche Tor und der Verteidigungskrieg"
+        },
+        {
+          "section": "lore",
+          "title": "Erdanier und Ureinwohner – Verhältnis und Identität"
+        },
+        {
+          "section": "lore",
+          "title": "Die Ausbreitung der Neuankömmlinge"
+        },
+        {
+          "section": "lore",
+          "title": "Historische Zeitlinie"
+        },
+        {
+          "section": "places",
+          "title": "Nordosten Nuevos – Gebiet des Ewigen Krieges"
+        },
+        {
+          "section": "places",
+          "title": "Sternenfall"
+        },
+        {
+          "section": "places",
+          "title": "Nordöstliches Tor"
+        },
+        {
+          "section": "open",
+          "title": "Erda und Velumtenor – bewusst offene Weltgeschichte"
+        }
+      ]
+    },
+    {
+      "title": "Erdanier und Ureinwohner – Verhältnis und Identität",
+      "text": "Grössere oder reisefreudigere einheimische Völker Nuevos, darunter das Karmanische Reich, wissen um den Ewigen Krieg. Lokal lebende Völker können weniger über die Ereignisse ausserhalb ihrer Region wissen.\n\nDas Verhältnis zu Sternenfall ist ambivalent: Der Sternenfall ist für den vollständigen Ebenenbruch verantwortlich, aus dem grosse Bedrohungen hervorgehen. Manche dieser Bedrohungen erreichen bei Konvergenzstürmen auch andere Teile Nuevos. Gleichzeitig erkennen die Völker an, dass Sternenfall die Hauptlast der Verteidigung des Kontinents trägt.\n\nDie Nachfahren der Erdanier werden von Ureinwohnern teilweise noch als Neuankömmlinge und mit Skepsis betrachtet. Es bestehen aber auch viele positive Kontakte. Ihre Herkunft aus Erda wird mit der Zeit zunehmend Teil der Geschichte statt bestimmender Bestandteil ihrer heutigen Identität. Regionale Unterschiede, konkrete politische und kulturelle Beziehungen bleiben für spätere Vertiefung offen.",
+      "category": "Völker & Reiche",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        },
+        {
+          "section": "lore",
+          "title": "Die Ausbreitung der Neuankömmlinge"
+        },
+        {
+          "section": "lore",
+          "title": "Das Karmanische Reich"
+        },
+        {
+          "section": "places",
+          "title": "Karmanisches Reich"
+        },
+        {
+          "section": "places",
+          "title": "Novellia"
+        },
+        {
+          "section": "open",
+          "title": "Erda und Velumtenor – bewusst offene Weltgeschichte"
+        }
+      ]
     }
   ],
   "encounters": [
@@ -3322,6 +3803,32 @@
       "title": "Session 4 – Sandbox-Vorbereitung",
       "location": "Hufweide",
       "text": "Kurze, flexibel einsetzbare Ereignisse und Encounters entlang möglicher Reiserouten vorbereiten; keine festgelegte Route, keine neuen Storyinhalte ohne SL-Vorgabe."
+    },
+    {
+      "title": "Erda und Velumtenor – bewusst offene Weltgeschichte",
+      "text": "Natur, Name und genaue Identität der dunklen Mächte; möglicher erster Zwischenfall mit Erda; ob die Mächte auf Erda und Velumtenor identisch sind; ob Velumtenor bewusst als Fluchtziel gewählt wurde; tatsächlich erreichte Grenzen der Sterblichkeit; geografischer Name des Gebiets des Ewigen Krieges; konkrete erhaltene Technologien und begehbare Ruinenteile; regionale kulturelle und politische Beziehungen der ausgewanderten Völker zu Sternenfall und den Ureinwohnern. Für spätere Vertiefung, nicht eigenständig ergänzen.",
+      "related": [
+        {
+          "section": "lore",
+          "title": "Velumtenor – Welt und Existenzebene"
+        },
+        {
+          "section": "lore",
+          "title": "Die dunklen Mächte"
+        },
+        {
+          "section": "lore",
+          "title": "Erda – Krieg, Untergang und Flucht"
+        },
+        {
+          "section": "lore",
+          "title": "Der Ewige Krieg"
+        },
+        {
+          "section": "lore",
+          "title": "Erdanier und Ureinwohner – Verhältnis und Identität"
+        }
+      ]
     }
   ],
   "ruleset": "Dungeons & Dragons 5e (2014) als Grundregelwerk, ergänzt durch kampagnenspezifisches Homebrew",
@@ -3332,7 +3839,7 @@
   "currentLocation": "Hufweide",
   "sandboxPolicy": "Aktuelle Session enthält nur konkret vorbereiteten Ablauf. Optionale Encounters werden zentral mit id, act, location, status und scenes gepflegt. Session-Szenen können via encounterId und encounterSceneId auf die Originalblöcke verweisen. Historische Session-Skripte bleiben unverändert. Statuswerte: available, preparing, active, completed, unavailable. Statusannahmen vor Session bestätigen. Ortsbezogene NPCs, Orte, Lore und Hinweise nur bei expliziter Zuordnung oder bestehendem Regionsbezug anzeigen; unzugeordnete Inhalte bleiben allgemein auffindbar.",
   "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
-  "namingPolicy": "Die Region heisst ausschliesslich Hufweide. Die Sphäre ist der einheitliche Name für dasselbe Objekt, das auch Stein, Obsidianstein oder mysteriöses Objekt genannt wird. Historische Skripte behalten ihre ursprüngliche Wortwahl.",
+  "namingPolicy": "Die Region heisst ausschliesslich Hufweide. Die Sphäre ist der einheitliche Name für dasselbe Objekt, das auch Stein, Obsidianstein oder mysteriöses Objekt genannt wird. Historische Skripte behalten ihre ursprüngliche Wortwahl. Velumtenor ist der verbindliche Name der aktuellen Welt und Existenzebene; Nuevo bezeichnet den Kontinent und die Kampagne. Erda ist die ursprüngliche Welt und Existenzebene.",
   "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden.",
   "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären. Die Kampagnenwelt wird bedarfsorientiert vertieft: Der Kontinent und zahlreiche Ortsnamen sind auf der Weltkarte bereits angelegt. Detailarbeit konzentriert sich auf den aktuellen Aufenthaltsort und wahrscheinliche kurzfristige Reiseziele; andere Orte werden nur mit bereits bekannten Angaben erfasst. Der SL nennt Orte, Städte oder Reiche, die anschliessend mit gezielten, einzeln gestellten Fragen in angemessener Tiefe erschlossen werden. Bewusst offene Details nicht unnötig erneut abfragen; keine eigenen Welt- oder Storyinhalte ergänzen. Aktuelle Schwerpunkte: Hufweide (höchste unmittelbare Relevanz), Novellia (voraussichtlich in absehbarer Zeit relevant), Karmanisches Reich (relevanter regionaler Kontext). Die Prioritäten folgen der tatsächlichen Entwicklung der Sandbox und stellen keine festgelegte Reiseroute dar.",
   "currentSphereBearer": "Cranio Sakral",
