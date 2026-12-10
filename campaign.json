@@ -1,5 +1,5 @@
 {
-  "updated": "10.12.2026 · Weltgeschichte Erda, Velumtenor und Nuevo",
+  "updated": "10.12.2026 · Novellin: Namenskorrektur",
   "sessions": [
     {
       "title": "Session 4 · Hufweide",
@@ -2821,13 +2821,13 @@
       "text": "See auf der Hufweide, in dem sich der Aglior sammelt, bevor er weiter zur westlichen Küste fliesst und ins Meer mündet."
     },
     {
-      "title": "Novellia",
+      "title": "Novellin",
       "location": "Nuevo",
-      "text": "Novellia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellia. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.\n\nNovellia steht für den Neuanfang der ausgewanderten Erdanier und die Vereinigung beziehungsweise das Zusammenkommen mit den Ureinwohnern Nuevos.",
+      "text": "Novellin liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellin. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellin wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.\n\nNovellin steht für den Neuanfang der ausgewanderten Erdanier und die Vereinigung beziehungsweise das Zusammenkommen mit den Ureinwohnern Nuevos.",
       "related": [
         {
           "section": "lore",
-          "title": "Novellia – Gründung und Entwicklung"
+          "title": "Novellin – Gründung und Entwicklung"
         },
         {
           "section": "lore",
@@ -2838,7 +2838,7 @@
     {
       "title": "Sternenfall",
       "location": "Nuevo",
-      "text": "Weltenstadt und ehemalige Metropole der erdanischen Zivilisation, mit der die Erdanier vor rund 800 Jahren aus Erda flohen. Sie fiel auf Velumtenor vom Himmel und kam nach einer langen Schleifspur im Nordosten Nuevos am Fusse von Erdas Rast zum Stillstand. Der beschädigte Hauptkern blieb intakt; ganze Stadtteile liegen entlang der Schleifspur. Die Stadt wurde wiederaufgebaut und führt die Verteidigung im Ewigen Krieg an. Sternenfall bezeichnet Stadt und Ereignis; nicht identisch mit Novellia.",
+      "text": "Weltenstadt und ehemalige Metropole der erdanischen Zivilisation, mit der die Erdanier vor rund 800 Jahren aus Erda flohen. Sie fiel auf Velumtenor vom Himmel und kam nach einer langen Schleifspur im Nordosten Nuevos am Fusse von Erdas Rast zum Stillstand. Der beschädigte Hauptkern blieb intakt; ganze Stadtteile liegen entlang der Schleifspur. Die Stadt wurde wiederaufgebaut und führt die Verteidigung im Ewigen Krieg an. Sternenfall bezeichnet Stadt und Ereignis; nicht identisch mit Novellin.",
       "related": [
         {
           "section": "lore",
@@ -3060,7 +3060,7 @@
     },
     {
       "title": "Die Ausbreitung der Neuankömmlinge",
-      "text": "Nach etwa 500 Jahren Verteidigung, also vor rund 300 Jahren, konnte sich ein Teil der erdanischen Bevölkerung über Nuevo ausbreiten. In Sternenfall gibt es alle möglichen D&D-Spezies, hauptsächlich aber Menschen, Elfen, Zwerge und ihnen nahestehende Völker; zu weiteren Gruppen zählen nach den bisherigen Notizen Halblinge, Orks, Gnome, Dragonborn und Tieflinge.\n\nZwerge zogen insbesondere in die kalten, bodenschatzreichen Gebirge. Sie isolierten sich zunehmend, treiben aufgrund ihrer Bodenschätze jedoch Handel mit dem ganzen Kontinent, besonders auch mit Sternenfall.\n\nElfen und andere naturverbundene Völker zogen vor allem in die grossen Wälder im Süden und Südosten, wo sie eigene Städte aufbauten. Dazu zählen insbesondere Waldelfen und möglicherweise waldverbundene Gnome.\n\nReise- und erkundungsfreudige Völker, vor allem Menschen, breiteten sich über ganz Nuevo aus. Novellia im Westen steht für den Neuanfang und das Zusammenkommen mit den Ureinwohnern.\n\nDie meisten ausgewanderten Gruppen verstehen sich heute als eigenständige Völker. Mit räumlicher Nähe zu Sternenfall ist eine stärkere Verbundenheit wahrscheinlich; konkrete politische Bindungen bleiben offen.",
+      "text": "Nach etwa 500 Jahren Verteidigung, also vor rund 300 Jahren, konnte sich ein Teil der erdanischen Bevölkerung über Nuevo ausbreiten. In Sternenfall gibt es alle möglichen D&D-Spezies, hauptsächlich aber Menschen, Elfen, Zwerge und ihnen nahestehende Völker; zu weiteren Gruppen zählen nach den bisherigen Notizen Halblinge, Orks, Gnome, Dragonborn und Tieflinge.\n\nZwerge zogen insbesondere in die kalten, bodenschatzreichen Gebirge. Sie isolierten sich zunehmend, treiben aufgrund ihrer Bodenschätze jedoch Handel mit dem ganzen Kontinent, besonders auch mit Sternenfall.\n\nElfen und andere naturverbundene Völker zogen vor allem in die grossen Wälder im Süden und Südosten, wo sie eigene Städte aufbauten. Dazu zählen insbesondere Waldelfen und möglicherweise waldverbundene Gnome.\n\nReise- und erkundungsfreudige Völker, vor allem Menschen, breiteten sich über ganz Nuevo aus. Novellin im Westen steht für den Neuanfang und das Zusammenkommen mit den Ureinwohnern.\n\nDie meisten ausgewanderten Gruppen verstehen sich heute als eigenständige Völker. Mit räumlicher Nähe zu Sternenfall ist eine stärkere Verbundenheit wahrscheinlich; konkrete politische Bindungen bleiben offen.",
       "category": "Geschichte",
       "related": [
         {
@@ -3073,7 +3073,7 @@
         },
         {
           "section": "lore",
-          "title": "Novellia – Gründung und Entwicklung"
+          "title": "Novellin – Gründung und Entwicklung"
         },
         {
           "section": "lore",
@@ -3101,7 +3101,7 @@
     },
     {
       "title": "Historische Zeitlinie",
-      "text": "Vor dem Krieg auf Erda: Die Erdanier überwinden grundlegende interne Konflikte; mehrere Jahrtausende magisch-technischer, wissenschaftlicher und religiöser Entwicklung; Reisen im Multiversum. Wohlstand und Fortschritt wecken zunehmend das Interesse dunkler Mächte.\n\nVor dem Sternenfall: Jahrtausendelanger Krieg und Niedergang Erdas; Konzentration von Bevölkerung, Wissen und Technologie in einer Metropole; fehlerhaftes Entankerungsritual während des endgültigen Kampfes.\n\nVor rund 800 Jahren: Durchbruch der Ebenenbarriere Velumtenors im Nordosten Nuevos, Öffnung des nordöstlichen Tors, Sturz und Schleifspur der Weltenstadt bis Erdas Rast. Stadt und Ereignis heissen Sternenfall. Beginn des Wiederaufbaus und der Verteidigung.\n\nVor rund 800 bis 300 Jahren: Verteidigung bis zur Stabilisierung nach etwa 500 Jahren.\n\nVor rund 300 Jahren: Beginn der stärkeren Ausbreitung der Neuankömmlinge, Gründung Novellias im Westen.\n\nGegenwart: Ewiger Krieg im Nordosten, fortschreitender Wissens- und Technologieverlust Sternenfalls, überwiegend eigenständige Nachfahren der ausgewanderten Erdanier und gemischte Beziehungen zu den Ureinwohnern.\n\nKonvergenzstürme und schwache Ebenenbarrieren existierten auf Velumtenor bereits vor dem Sternenfall. Die rund 300 Jahre ergeben sich aus 800 minus 500.",
+      "text": "Vor dem Krieg auf Erda: Die Erdanier überwinden grundlegende interne Konflikte; mehrere Jahrtausende magisch-technischer, wissenschaftlicher und religiöser Entwicklung; Reisen im Multiversum. Wohlstand und Fortschritt wecken zunehmend das Interesse dunkler Mächte.\n\nVor dem Sternenfall: Jahrtausendelanger Krieg und Niedergang Erdas; Konzentration von Bevölkerung, Wissen und Technologie in einer Metropole; fehlerhaftes Entankerungsritual während des endgültigen Kampfes.\n\nVor rund 800 Jahren: Durchbruch der Ebenenbarriere Velumtenors im Nordosten Nuevos, Öffnung des nordöstlichen Tors, Sturz und Schleifspur der Weltenstadt bis Erdas Rast. Stadt und Ereignis heissen Sternenfall. Beginn des Wiederaufbaus und der Verteidigung.\n\nVor rund 800 bis 300 Jahren: Verteidigung bis zur Stabilisierung nach etwa 500 Jahren.\n\nVor rund 300 Jahren: Beginn der stärkeren Ausbreitung der Neuankömmlinge, Gründung Novellins im Westen.\n\nGegenwart: Ewiger Krieg im Nordosten, fortschreitender Wissens- und Technologieverlust Sternenfalls, überwiegend eigenständige Nachfahren der ausgewanderten Erdanier und gemischte Beziehungen zu den Ureinwohnern.\n\nKonvergenzstürme und schwache Ebenenbarrieren existierten auf Velumtenor bereits vor dem Sternenfall. Die rund 300 Jahre ergeben sich aus 800 minus 500.",
       "category": "Geschichte",
       "related": [
         {
@@ -3247,9 +3247,9 @@
       ]
     },
     {
-      "title": "Novellia – Gründung und Entwicklung",
-      "text": "Novellia liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellia. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellia wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.\n\nNovellia steht für den Neuanfang der ausgewanderten Erdanier und die Vereinigung beziehungsweise das Zusammenkommen mit den Ureinwohnern Nuevos.",
-      "location": "Novellia",
+      "title": "Novellin – Gründung und Entwicklung",
+      "text": "Novellin liegt am westlichen Ende von Nuevo. Nachdem die Erdanier nach 500 Jahren Verteidigung ihrer Weltenstadt Sternenfall mit der Ausbreitung beginnen konnten, reisten erdanische Entdecker und nach neuen Horizonten suchende Völker dorthin und gründeten eine kleine Stadt.\n\nSeit etwa 300 Jahren wächst Novellin. Die Einwohnerzahl wird vorerst auf rund 35'000 festgelegt; trotz dieser Grösse befindet sich die Stadt noch stark im Aufbau. Ureinwohner aus aller Welt und Neuankömmlinge aus Erda kommen hier zusammen. Die junge, noch im Aufbau befindliche Stadt ist von unterschiedlichen Kulturen, Energie und aufstrebenden jungen Familien geprägt. Sie entwickelt sich möglicherweise über die nächsten Jahrhunderte zu einer bedeutenden Metropole Nuevos.\n\nEs gibt keine klare Herrscherstruktur; verschiedene Akteure ringen um Rang und Einfluss. Konkrete Fraktionen und einflussreiche Persönlichkeiten sind noch nicht ausgearbeitet. Novellin wird voraussichtlich in absehbarer Zeit für die Kampagne relevant. Die genauere geografische Lage und regionale Zugehörigkeit bleiben offen.\n\nNovellin steht für den Neuanfang der ausgewanderten Erdanier und die Vereinigung beziehungsweise das Zusammenkommen mit den Ureinwohnern Nuevos.",
+      "location": "Novellin",
       "category": "Geografie & Reisen",
       "related": [
         {
@@ -3258,7 +3258,7 @@
         },
         {
           "section": "places",
-          "title": "Novellia"
+          "title": "Novellin"
         }
       ]
     },
@@ -3474,7 +3474,7 @@
         },
         {
           "section": "places",
-          "title": "Novellia"
+          "title": "Novellin"
         },
         {
           "section": "open",
@@ -3839,9 +3839,9 @@
   "currentLocation": "Hufweide",
   "sandboxPolicy": "Aktuelle Session enthält nur konkret vorbereiteten Ablauf. Optionale Encounters werden zentral mit id, act, location, status und scenes gepflegt. Session-Szenen können via encounterId und encounterSceneId auf die Originalblöcke verweisen. Historische Session-Skripte bleiben unverändert. Statuswerte: available, preparing, active, completed, unavailable. Statusannahmen vor Session bestätigen. Ortsbezogene NPCs, Orte, Lore und Hinweise nur bei expliziter Zuordnung oder bestehendem Regionsbezug anzeigen; unzugeordnete Inhalte bleiben allgemein auffindbar.",
   "notePolicy": "Schnellnotizen und lokale Encounter-Statusänderungen werden mit Session/Akt/Ort erfasst und nach der Session als Text exportiert; erst nach redaktioneller Übernahme in GitHub Teil des zentralen Kampagnenstands. Keine ungefragten Story-Ergänzungen.",
-  "namingPolicy": "Die Region heisst ausschliesslich Hufweide. Die Sphäre ist der einheitliche Name für dasselbe Objekt, das auch Stein, Obsidianstein oder mysteriöses Objekt genannt wird. Historische Skripte behalten ihre ursprüngliche Wortwahl. Velumtenor ist der verbindliche Name der aktuellen Welt und Existenzebene; Nuevo bezeichnet den Kontinent und die Kampagne. Erda ist die ursprüngliche Welt und Existenzebene.",
+  "namingPolicy": "Die Region heisst ausschliesslich Hufweide. Die Sphäre ist der einheitliche Name für dasselbe Objekt, das auch Stein, Obsidianstein oder mysteriöses Objekt genannt wird. Historische Skripte behalten ihre ursprüngliche Wortwahl. Velumtenor ist der verbindliche Name der aktuellen Welt und Existenzebene; Nuevo bezeichnet den Kontinent und die Kampagne. Erda ist die ursprüngliche Welt und Existenzebene. Die Stadt heisst ausschliesslich Novellin.",
   "npcPolicy": "NPCs nach location (Ort/Region) und groups (bestätigte Gruppierungen) einordnen. Mehrere bestätigte Gruppenzugehörigkeiten sind möglich; ein NPC bleibt ein einziger Datensatz. Unbekannte Zuordnungen nicht erfinden.",
-  "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären. Die Kampagnenwelt wird bedarfsorientiert vertieft: Der Kontinent und zahlreiche Ortsnamen sind auf der Weltkarte bereits angelegt. Detailarbeit konzentriert sich auf den aktuellen Aufenthaltsort und wahrscheinliche kurzfristige Reiseziele; andere Orte werden nur mit bereits bekannten Angaben erfasst. Der SL nennt Orte, Städte oder Reiche, die anschliessend mit gezielten, einzeln gestellten Fragen in angemessener Tiefe erschlossen werden. Bewusst offene Details nicht unnötig erneut abfragen; keine eigenen Welt- oder Storyinhalte ergänzen. Aktuelle Schwerpunkte: Hufweide (höchste unmittelbare Relevanz), Novellia (voraussichtlich in absehbarer Zeit relevant), Karmanisches Reich (relevanter regionaler Kontext). Die Prioritäten folgen der tatsächlichen Entwicklung der Sandbox und stellen keine festgelegte Reiseroute dar.",
+  "knowledgePolicy": "Aktuelle bestätigte Weltinformationen zentral pflegen. Geplante Szenen und Ideen ausdrücklich vom tatsächlichen Spielverlauf trennen. Alte Session-Skripte unverändert belassen. Unklare Regeln, Namen und Zuordnungen als offen kennzeichnen und beim SL klären. Die Kampagnenwelt wird bedarfsorientiert vertieft: Der Kontinent und zahlreiche Ortsnamen sind auf der Weltkarte bereits angelegt. Detailarbeit konzentriert sich auf den aktuellen Aufenthaltsort und wahrscheinliche kurzfristige Reiseziele; andere Orte werden nur mit bereits bekannten Angaben erfasst. Der SL nennt Orte, Städte oder Reiche, die anschliessend mit gezielten, einzeln gestellten Fragen in angemessener Tiefe erschlossen werden. Bewusst offene Details nicht unnötig erneut abfragen; keine eigenen Welt- oder Storyinhalte ergänzen. Aktuelle Schwerpunkte: Hufweide (höchste unmittelbare Relevanz), Novellin (voraussichtlich in absehbarer Zeit relevant), Karmanisches Reich (relevanter regionaler Kontext). Die Prioritäten folgen der tatsächlichen Entwicklung der Sandbox und stellen keine festgelegte Reiseroute dar.",
   "currentSphereBearer": "Cranio Sakral",
   "characterPolicy": "Spielercharaktere sind eine SL-Schnellreferenz, kein Ersatz für den Charakterbogen. Priorität: Grundattribute und Modifikatoren, Skills und Proficiencies/Expertise, Saving Throws, passive Werte, AC, HP, Initiative, Bewegung, Sinne, Resistenzen sowie kurze Übersicht der besonderen Fähigkeiten. Ausführliche Actions, Spells, Ausrüstung und Detailregeln nachrangig aufklappbar erhalten; fehlende Details nicht routinemässig einzeln abfragen, ausser sie sind für die Session oder Grundwerte relevant. Bestehende Charakterinformationen nicht löschen; unbekannte Werte offen lassen.",
   "sessionArchive": [
