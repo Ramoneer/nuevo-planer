@@ -26,7 +26,7 @@ function renderWorldMap(m){
  const shell=el('article');shell.className='worldmap';m.append(shell);
  shell.append(el('h2','Weltkarte · Nuevo'),el('p','Velumtenor · Version 13 · 1 Hex ≈ 1 Reisetag zu Fuss bei normalen Bedingungen.','muted'));
  const bar=el('div',null,'scene-index'), view=el('div',null,'map-viewport'), stage=el('div',null,'map-stage'), img=el('img');img.alt='Originalkarte Nuevo';img.draggable=false;stage.append(img);view.append(stage);shell.append(bar,view);
- let zoom=1,grid=false,drag=null,showPins=true;const sources=['Nuevo_13_ohne_Raster.webp','Nuevo_13_Mit_Raster.webp'],keys=['nuevo-map-plain-v1','nuevo-map-grid-v1'];
+ let zoom=1,grid=false,drag=null,showPins=true;const sources=['Nuevo_13_ohne_Raster.jpg','Nuevo_13_Mit_Raster.jpg'],keys=['nuevo-map-plain-v1','nuevo-map-grid-v1'];
  const status=el('p','','muted');shell.append(status);
  const btn=(label,fn)=>{const b=el('button',label);b.onclick=fn;bar.append(b);return b};
  const zoomLabel=btn('100 %',()=>setZoom(1));function setZoom(z){const old=zoom;zoom=Math.max(1,Math.min(8,z));const x=(view.scrollLeft+view.clientWidth/2)/old,y=(view.scrollTop+view.clientHeight/2)/old;stage.style.width=(zoom*100)+'%';zoomLabel.textContent=Math.round(zoom*100)+' %';view.scrollLeft=x*zoom-view.clientWidth/2;view.scrollTop=y*zoom-view.clientHeight/2}
